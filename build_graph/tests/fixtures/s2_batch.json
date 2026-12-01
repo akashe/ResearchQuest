@@ -1,0 +1,3917 @@
+{
+ "ids": [
+  "2611.01335",
+  "2611.02857",
+  "2611.03530",
+  "2611.04241",
+  "2611.06732",
+  "2611.08469",
+  "2611.08657",
+  "2611.08904",
+  "2611.11533",
+  "2611.11658",
+  "2611.12491",
+  "2611.12603",
+  "2611.13487",
+  "2611.13564",
+  "2611.14949",
+  "2104.02754",
+  "2302.09019"
+ ],
+ "response": [
+  {
+   "paperId": "470374be380c11ca8d1a369b9c30f0de93481fc9",
+   "externalIds": {
+    "ArXiv": "2611.01335",
+    "CorpusId": 295501849
+   },
+   "url": "https://www.semanticscholar.org/paper/470374be380c11ca8d1a369b9c30f0de93481fc9",
+   "title": "When does off-block Hessian curvature help an optimization step?",
+   "year": 2026,
+   "citationCount": 0,
+   "openAccessPdf": {
+    "url": "",
+    "status": null,
+    "license": null,
+    "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2611.01335, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+   },
+   "publicationDate": "2026-10-31",
+   "authors": [
+    {
+     "authorId": "2386626494",
+     "name": "M. Bolshim"
+    },
+    {
+     "authorId": "2526013217",
+     "name": "Alexander Kugaevskikh Itmo University"
+    },
+    {
+     "authorId": "2526015822",
+     "name": "Saint Petersburg"
+    },
+    {
+     "authorId": "6983197",
+     "name": "Russia"
+    }
+   ],
+   "references": [
+    {
+     "paperId": "2ceac35b27fc854f87441cfaf3ae6f574d44db5b"
+    },
+    {
+     "paperId": "6cd9ded22c7a0b3a275140cd6e3b9fee05ee3630"
+    },
+    {
+     "paperId": "57c304a27b5541cb3ba3cc54e3b7170226d26d1e"
+    },
+    {
+     "paperId": "9727acf48848d9e296e835bb7714bc82e07bf5c2"
+    },
+    {
+     "paperId": "8d33e51b04449dd50f33966be4ba83335825df75"
+    },
+    {
+     "paperId": "bf3003f300afa2d0db4895bfe97423170b854eb9"
+    },
+    {
+     "paperId": "71f759120082cdfc8660fc5a95227bb19177e14f"
+    },
+    {
+     "paperId": "948722639f1ed2386e6ff39d2d6b25ea11a7f179"
+    },
+    {
+     "paperId": "6cb35dd6e1338faa0c3d6a6b0020bbcbcc18653d"
+    },
+    {
+     "paperId": "32131451ee2b01790b52e8e2bd01c5f139e486a1"
+    },
+    {
+     "paperId": "84f6ab620eb7b112e5b2ca64b305970894e679c1"
+    },
+    {
+     "paperId": "371dd7b5b74016b4880baad0be374b7692d3c27d"
+    },
+    {
+     "paperId": "2ad7d5aec1e72abb0be74954d2fc8a242fea390c"
+    },
+    {
+     "paperId": "1480446723a1aefc26ebb0e6f105c35ab52ddb42"
+    },
+    {
+     "paperId": "323a292a58909ecd10f78d1d51173b7cd1eaf949"
+    },
+    {
+     "paperId": "20438e2a38a0c4723fbd9de50b44b7335f6f43cb"
+    },
+    {
+     "paperId": "55d5edd470907e2c46d6a7b1cf77d125f18e0369"
+    },
+    {
+     "paperId": "f05cb7b147f4c0ad913aa35c45fae27473b732a8"
+    },
+    {
+     "paperId": "e495612653904beca446fb313cd315536793df4c"
+    },
+    {
+     "paperId": "0679950558d72791f16031dd08c39367d8dd47b8"
+    },
+    {
+     "paperId": "aaed2a884af95852580fdedda4ea768f2effeb46"
+    },
+    {
+     "paperId": "8151fbde700614ab25d6165b9ce5f76456c180d4"
+    },
+    {
+     "paperId": "cb4dc7277d1c8c3bc76dd7425eb1cc7cbaf99487"
+    },
+    {
+     "paperId": "189ef6bea81fe8ee3ed3214b9394f7e2027eff98"
+    },
+    {
+     "paperId": "981ce6b655cc06416ff6bf7fac8c6c2076fd7fac"
+    },
+    {
+     "paperId": "de49c292a461f665ccec30e8157ba1c5e03b51a4"
+    },
+    {
+     "paperId": "4c46347fbc272b21468efe3d9af34b4b2bad6684"
+    },
+    {
+     "paperId": "ffa94bba647817fa5e8f8d3250fc977435b5ca76"
+    },
+    {
+     "paperId": "c6867b6b564462d6b902f68e0bfa58f4717ca1cc"
+    },
+    {
+     "paperId": "2c924b7fbf3db631b8e7c68839f1955dc96e4520"
+    },
+    {
+     "paperId": "55a51cdee751bf986075cf220169679a9eb4ef33"
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": null
+    }
+   ]
+  },
+  {
+   "paperId": "db14e922717716864d3fa675fe57b334d82632b8",
+   "externalIds": {
+    "ArXiv": "2611.02857",
+    "CorpusId": 295504017
+   },
+   "url": "https://www.semanticscholar.org/paper/db14e922717716864d3fa675fe57b334d82632b8",
+   "title": "Solv3R: 3D Looped Transformer as a Multi-view Solver",
+   "year": 2026,
+   "citationCount": 2,
+   "openAccessPdf": {
+    "url": "",
+    "status": null,
+    "license": null,
+    "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2611.02857, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+   },
+   "publicationDate": "2026-11-02",
+   "authors": [
+    {
+     "authorId": "2016481042",
+     "name": "Jeong-gi Kwak"
+    },
+    {
+     "authorId": "1796480",
+     "name": "Andrea Tagliasacchi"
+    },
+    {
+     "authorId": "2459246259",
+     "name": "Sho Kagami"
+    },
+    {
+     "authorId": "3070071",
+     "name": "Yuki Ono"
+    },
+    {
+     "authorId": "2269773232",
+     "name": "Kwang Moo Yi"
+    }
+   ],
+   "references": [
+    {
+     "paperId": "f52116cd440dca78099c35e2550ac51f643bb576"
+    },
+    {
+     "paperId": "af465dbce015cedae87c38a42fed106530b8232a"
+    },
+    {
+     "paperId": "b7ebdbb14c186853ba18dd801436506d4e46d9eb"
+    },
+    {
+     "paperId": "33710d5c6614459416a626908acf4d2dafe383bd"
+    },
+    {
+     "paperId": "95e1ccdeac8692dd9aad70bf41001549886c769f"
+    },
+    {
+     "paperId": "112384b794ee1968988244b41875a6ebb6772cc1"
+    },
+    {
+     "paperId": "604bad5ab13027248625fdb18f0a65c12c543c86"
+    },
+    {
+     "paperId": "cc70d7d0a99bb9ce958416d7a80e0c48e316c554"
+    },
+    {
+     "paperId": "bb9e448f42dd3a84afa2a2d11b28289f1c9fc8d6"
+    },
+    {
+     "paperId": "ec2982331d588edc49210f8c98872a6425eb5b1d"
+    },
+    {
+     "paperId": "eccbf484dedac4f747785d9e0316f366642405c2"
+    },
+    {
+     "paperId": "1f3bd5a4f6f50498576cad759c0eb60ade6b66d5"
+    },
+    {
+     "paperId": "b198dcd32654c146bc089db83b54228330d7fd6a"
+    },
+    {
+     "paperId": "407d3d2b74361808fdfc5ebf0a435962cd7da8ae"
+    },
+    {
+     "paperId": "bdc42352b968f52386fb09d1b43db9d8816fe083"
+    },
+    {
+     "paperId": "857d470233260aeef1b79a219f6c8874939aecc4"
+    },
+    {
+     "paperId": "c63e899c59c822b7fb20a26f8cc7584f3d296de0"
+    },
+    {
+     "paperId": "05fb16e34aec7ba88b6a92dd782e52edd685211f"
+    },
+    {
+     "paperId": "8fbfef893c78989432a30ed2c0bbd58139bcbfbe"
+    },
+    {
+     "paperId": "9ec519b7879c5d24a21d6336ea827d4472766be4"
+    },
+    {
+     "paperId": "15ccf77ecd201c5ef5bc8761b42cd3329d37c84c"
+    },
+    {
+     "paperId": "d58457a1aa8df12e95ab9abef4bc27acb96e9484"
+    },
+    {
+     "paperId": "4f87f0845675d97d27594294e120d30d9005334f"
+    },
+    {
+     "paperId": "3b21ada2c5463c607863966da8c5883aa2bbc662"
+    },
+    {
+     "paperId": "82f14745d83ac621541b044f4c2965144fcb954f"
+    },
+    {
+     "paperId": "6e4bb59ab63546e2bbfeb7235eef195a218b4d06"
+    },
+    {
+     "paperId": "deb1858dd0ac4b2bcfdec61b5233bb67ce6ee760"
+    },
+    {
+     "paperId": "5bcba424f2d550a8321fa50a43bebe8751e2d2a5"
+    },
+    {
+     "paperId": "875418bb21265276be9298b50e52a6c53ff3a202"
+    },
+    {
+     "paperId": "98470ff761f701161f2f3b2e72ff96200f7a13ae"
+    },
+    {
+     "paperId": "9058f7aef22152e871c9e725073ec2bfdd5316e1"
+    },
+    {
+     "paperId": "7590bfb8c4f5127acc8dc7616a942b1f24352e57"
+    },
+    {
+     "paperId": "747ff6dcde238a00f16997731876f6b745f23c20"
+    },
+    {
+     "paperId": "90c691dbd3e945c66c122427c44744e48ab07e84"
+    },
+    {
+     "paperId": "4356b46e5dd1a4ebd579b1cd6eb3eeedddd5a65c"
+    },
+    {
+     "paperId": "5565d3c41df0670461038ca79348556801e4d38d"
+    },
+    {
+     "paperId": "443775ea7430bd3a1a9dbe05f8279228d058c925"
+    },
+    {
+     "paperId": "b5db54fe4e16ee23a0f2402565b37a6670ff2b48"
+    },
+    {
+     "paperId": "cbc1363d0c55abb60aa9c0e5a7ca0798ce86a752"
+    },
+    {
+     "paperId": "6b618dcfbcd32827c1339faf948bc24d761e18de"
+    },
+    {
+     "paperId": "62d564bc589cf6c37139144d0d6984d4aff1cc4a"
+    },
+    {
+     "paperId": "4d969386c65de5c892f6477314a62cda523772ad"
+    },
+    {
+     "paperId": "0022d6667d72a07ddcc29c0f2e22e1068df6d58c"
+    },
+    {
+     "paperId": "5bddae4fb19fa6135fed1bf1e6639e87f80eec89"
+    },
+    {
+     "paperId": "1929d133e87ba19d0e071d32d4112855d82a49b3"
+    },
+    {
+     "paperId": "348222ca5bd3124a533de85809c6b8d25a143440"
+    },
+    {
+     "paperId": "d4c5f5d908f6860b70e5a42cec47f7d76502a1ff"
+    },
+    {
+     "paperId": "1f5296c98367f9466034e50dcea7e7ef4fc0b9f8"
+    },
+    {
+     "paperId": "9f23a9901473784b1d7546524bd4b7eaf244fe92"
+    },
+    {
+     "paperId": "ff3525bd3b48c325ef3177eb5797cce176357910"
+    },
+    {
+     "paperId": "5354957b11727f2ec86abe4587ce7dfa18de795d"
+    },
+    {
+     "paperId": "82c78c1fa921ac40aed0f8944b4a8ccc065bbb98"
+    },
+    {
+     "paperId": "d497c1d7eeafe664be9e1cdf259304ca2e527d90"
+    },
+    {
+     "paperId": "598d92f3fb272f07f44a70dc7f9cbe0fab2b6034"
+    },
+    {
+     "paperId": "40d63dc2b465c9081e4efc5a19514da151e97fe7"
+    },
+    {
+     "paperId": "4f997c404e97087194d2df538deb82b2c5428c1e"
+    },
+    {
+     "paperId": "0b7d3bf45a62d0e636e6181ed543c26182b8982b"
+    },
+    {
+     "paperId": "ee531657945a58a1b4b456a6834917c0bc4025e1"
+    },
+    {
+     "paperId": "fa0c7c850b6298fa49518e42e9f9e492dd4c5541"
+    },
+    {
+     "paperId": "ac980fe6382a89d50ebf395f626b8677541a2547"
+    },
+    {
+     "paperId": "5f82a81766cb78395a55b8fc697c2421a20f4a9e"
+    },
+    {
+     "paperId": "ed3ec3ba82f7ba7adf8aa47a73c685ac023d6efd"
+    },
+    {
+     "paperId": "5dbe1f77f55a68eb5b4cea6631c5d2e428f8cbba"
+    },
+    {
+     "paperId": "861593f632f98aa597802b95056a05b37e8955f8"
+    },
+    {
+     "paperId": "fc96c4a7d4708bfd6138bfd16482229975404499"
+    },
+    {
+     "paperId": "c098a9a8150dec7e82026e7bc8bfcec72c43b4c6"
+    },
+    {
+     "paperId": "e237533224151dc5d2cb08bf3250d47b669f112d"
+    },
+    {
+     "paperId": "d8d099fb047a3a47579dadc23d346d1abb85aaec"
+    },
+    {
+     "paperId": "8848d097f07bae98ff01094cf87e59eee94e4692"
+    },
+    {
+     "paperId": "048056c0321876c0d582c3bf40b1883cda9260d5"
+    },
+    {
+     "paperId": "1b31dbf44e68b698120552366df03e6e35a1e428"
+    },
+    {
+     "paperId": "0680db8a8440eca5b31370e55927b903da475c5f"
+    },
+    {
+     "paperId": "78a6ef2030d32aa1d0386da860ad79338d8e3b8a"
+    },
+    {
+     "paperId": "871cae23e813ce39b23265046b7c6fe93546828e"
+    },
+    {
+     "paperId": "80d44d92f074683ba8d4c86e1f18f0bc1a29abc4"
+    },
+    {
+     "paperId": "2536b0a17a97f78a44e029b756acf7b6df16baea"
+    },
+    {
+     "paperId": "ec90ffa017a2cc6a51342509ce42b81b478aefb3"
+    },
+    {
+     "paperId": "09c8d8249d9e61dace9bd1e0b3cd8042a7ef365d"
+    },
+    {
+     "paperId": "77327efa13f9e1defba258091bab5d406d047a0b"
+    },
+    {
+     "paperId": "67515d1f7df144683b059e684da7974e40aeaca1"
+    },
+    {
+     "paperId": "03074d197dda05614f93509c0938d66bf5993236"
+    },
+    {
+     "paperId": "5b95063f3ecdb8883550120c44d98f7e0e783f4f"
+    },
+    {
+     "paperId": "84c40cf28afdf84ec6941d92cacd49fed3c7ef9a"
+    },
+    {
+     "paperId": "34981c96dda64943625404cdb2deda296af75842"
+    },
+    {
+     "paperId": "3230e2d6b4671cc03974af2219c6d3270e6fac70"
+    },
+    {
+     "paperId": "c6e57b2d36a4231cef82d7e0e27413ae4bb4dee5"
+    },
+    {
+     "paperId": "8406903fd2f0eb25349bf071ccfaae3947e2a9cd"
+    },
+    {
+     "paperId": "e32541301130923df1ae4a83cb8037bd459e5254"
+    },
+    {
+     "paperId": "965359b3008ab50dd04e171551220ec0e7f83aba"
+    },
+    {
+     "paperId": "f7f3be44f2b42b083e74658f48d8844ccae5ad43"
+    },
+    {
+     "paperId": "9e475a514f54665478aac6038c262e5a6bac5e64"
+    },
+    {
+     "paperId": "2fe2cfd98e232f1396f01881853ed6b3d5e37d65"
+    },
+    {
+     "paperId": "3395de3126d9b6b9d75f0d85d8c4ebab8ff84686"
+    },
+    {
+     "paperId": "11ca3e9fc044b2e1afe86b2c659daf9c016f7792"
+    },
+    {
+     "paperId": "1bd57b1eb2467d14461cbf5952d2d06ade81f277"
+    },
+    {
+     "paperId": "e52e37cd91366f07df1f98e88f87010f494dd16e"
+    },
+    {
+     "paperId": "97fb4e3d45bb098e27e0071448b6152217bd35a5"
+    },
+    {
+     "paperId": "e7d0c37f4f3589a3b787f39e8307704da5ed8d6c"
+    },
+    {
+     "paperId": "f971a22287ead6aa23ecd84a4afd8efca57cee3c"
+    },
+    {
+     "paperId": "9c6d223eac55c14ef94447211a7855a032beb11a"
+    },
+    {
+     "paperId": "28cf6da1cdcfc1f95b8c31b13d975837257766f2"
+    },
+    {
+     "paperId": "00f2a152454db273b0d6831b6550beb37a135890"
+    },
+    {
+     "paperId": "5eb4c55740165defacf08329beaae5314d7fbfe6"
+    },
+    {
+     "paperId": "7d53f0c87c8ab0de6f3e74515e3ffaf3fab40c62"
+    },
+    {
+     "paperId": "de5b0fd02ea4f4d67fe3ae0d74603b9822df4e42"
+    },
+    {
+     "paperId": "872bae24c109f7c30e052ac218b17a8b028d08a0"
+    },
+    {
+     "paperId": "d107231cce2676dbeea87e00bb0c587c280b9c53"
+    },
+    {
+     "paperId": "e0b33448d47249192c0feb6df97691177881dc17"
+    },
+    {
+     "paperId": "0bd9af90d43d94d52760747c6c1d9a71f0bd2008"
+    },
+    {
+     "paperId": "6bdb4ff0d0bc8404e9c24690e6d1313b384ab9d8"
+    },
+    {
+     "paperId": "f570287c24d400492023b1b7b786800dc360750e"
+    },
+    {
+     "paperId": "db9ec59fdafca46973931e2a06761a8fda27a499"
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": "d7aaf8b57e0dda62f1712579ca80913556b1ba31"
+    },
+    {
+     "paperId": "e9ac3f57c39aa80f618a4821c9d98310b54808e8"
+    },
+    {
+     "paperId": null
+    }
+   ]
+  },
+  {
+   "paperId": "59fb69c029c6dbab11ec6ad0fb6cbe5c7ae3b7f7",
+   "externalIds": {
+    "DBLP": "journals/corr/abs-2601-19552",
+    "ArXiv": "2611.03530",
+    "DOI": "10.48550/arXiv.2601.19552",
+    "CorpusId": 285071553
+   },
+   "url": "https://www.semanticscholar.org/paper/59fb69c029c6dbab11ec6ad0fb6cbe5c7ae3b7f7",
+   "title": "Generalizable Equivariant Diffusion Models for Non-Abelian Lattice Gauge Theory",
+   "year": 2026,
+   "citationCount": 17,
+   "openAccessPdf": {
+    "url": "",
+    "status": null,
+    "license": null,
+    "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2611.03530, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+   },
+   "publicationDate": "2026-01-27",
+   "authors": [
+    {
+     "authorId": "91018104",
+     "name": "G. Aarts"
+    },
+    {
+     "authorId": "2328011787",
+     "name": "D. E. Habibi"
+    },
+    {
+     "authorId": "1946263",
+     "name": "Andreas Ipp"
+    },
+    {
+     "authorId": "2140383505",
+     "name": "David I. M\u00fcller"
+    },
+    {
+     "authorId": "2044999",
+     "name": "T. Ranner"
+    },
+    {
+     "authorId": "2324934282",
+     "name": "Ling-Xiao Wang"
+    },
+    {
+     "authorId": "2327984788",
+     "name": "Wei Wang"
+    },
+    {
+     "authorId": "2328963019",
+     "name": "Qian-Teng Zhu"
+    }
+   ],
+   "references": [
+    {
+     "paperId": "8a2cfaf2ea4e08bb0cdad68f49136c4a3a28c2ab"
+    },
+    {
+     "paperId": "2b02b28ff04a6050df8a0bb39c32db9ae9290775"
+    },
+    {
+     "paperId": "0b14068e439ec77e7ab137ee04286eec28cb36a7"
+    },
+    {
+     "paperId": "4bf6bede116c0201d7fda2094cb4c86cc6918c87"
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": null
+    }
+   ]
+  },
+  {
+   "paperId": "e9308237d259240a40c694b58a1a38a8c1598803",
+   "externalIds": {
+    "ArXiv": "2611.04241",
+    "CorpusId": 295507033
+   },
+   "url": "https://www.semanticscholar.org/paper/e9308237d259240a40c694b58a1a38a8c1598803",
+   "title": "AceAction-5M: Hierarchical Goals for Generalist Action Learning Across 3D Game Worlds",
+   "year": 2026,
+   "citationCount": 1,
+   "openAccessPdf": {
+    "url": "",
+    "status": null,
+    "license": null,
+    "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2611.04241, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+   },
+   "publicationDate": "2026-11-03",
+   "authors": [
+    {
+     "authorId": "2349298253",
+     "name": "Ruo-Xuan Zhang"
+    },
+    {
+     "authorId": "2370984389",
+     "name": "Kai-Ling Li"
+    },
+    {
+     "authorId": "2249570647",
+     "name": "Zhe-Yuan Zhou"
+    },
+    {
+     "authorId": "2526103241",
+     "name": "Bo-Yang Chu"
+    },
+    {
+     "authorId": "2263752063",
+     "name": "Ying-Shan Lei"
+    },
+    {
+     "authorId": "2397711636",
+     "name": "Hong-Xia Xie"
+    },
+    {
+     "authorId": "2325217962",
+     "name": "Liang Du"
+    },
+    {
+     "authorId": "2309668333",
+     "name": "Zi-Xun Sun"
+    }
+   ],
+   "references": [
+    {
+     "paperId": "9fe5d892ed7a548b93eda5a8758fbf5347d5773a"
+    },
+    {
+     "paperId": "8258c2dc408eac2525f8a2601b56c0ce4fbc9c20"
+    },
+    {
+     "paperId": "e3b33853267dc7ffce993c2aed7cfad35c7b6130"
+    },
+    {
+     "paperId": "a981803dd8a4d0d782686bdde72e0b08ce5bfa11"
+    },
+    {
+     "paperId": "08fcfc31c98203b18464c6054d1fb8631b70b04f"
+    },
+    {
+     "paperId": "52058c41b3b6a1e48018794f206c8f59f27a24a4"
+    },
+    {
+     "paperId": "e4d32038558a7a269c1b28433fbf10bde5f3405a"
+    },
+    {
+     "paperId": "51062a52a950a3c470c6f61efce0b51c79f8dcf8"
+    },
+    {
+     "paperId": "b96434e66b24bddd6ce028029581ee6ecc30d950"
+    },
+    {
+     "paperId": "319e005858f32a7b1eddb05a62b1652ca8ea4611"
+    },
+    {
+     "paperId": "02f4516502bc0d05fb8971687f37c5f319ca2704"
+    },
+    {
+     "paperId": "ee5070fe52fd17da9a89d3f342fb07cc9ae51afe"
+    },
+    {
+     "paperId": "7c0cc7f7efba81ba78b4d9ff21282def690514e8"
+    },
+    {
+     "paperId": "844b22bb025f485d85d00f1f61555a8ff0131658"
+    },
+    {
+     "paperId": "65fc1f1c567801fee3788974e753cdbf934f07e9"
+    },
+    {
+     "paperId": "32c9b3859086d15184989454eb878638659e64c6"
+    },
+    {
+     "paperId": "2c87b6b48dba6315a6581098861f8bf2994799f6"
+    },
+    {
+     "paperId": "d431aab3184c8e7e38e5a18a150c7db90fade77b"
+    },
+    {
+     "paperId": "5dcd897887329bce0ce132a06efc9ead64896909"
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": null
+    }
+   ]
+  },
+  {
+   "paperId": "5e2709fb4828dd6039812c22fbbc4306612525ed",
+   "externalIds": {
+    "ArXiv": "2611.06732",
+    "CorpusId": 295588437
+   },
+   "url": "https://www.semanticscholar.org/paper/5e2709fb4828dd6039812c22fbbc4306612525ed",
+   "title": "ConceptARC at Scale: Studying Conceptual Understanding in Reasoning Models",
+   "year": 2026,
+   "citationCount": 0,
+   "openAccessPdf": {
+    "url": "",
+    "status": null,
+    "license": null,
+    "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2611.06732, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+   },
+   "publicationDate": "2026-11-04",
+   "authors": [
+    {
+     "authorId": "2286310256",
+     "name": "Philipp Mondorf"
+    },
+    {
+     "authorId": "32590713",
+     "name": "A. Deli\u00e8ge"
+    },
+    {
+     "authorId": "2302319105",
+     "name": "Solim LeGris"
+    },
+    {
+     "authorId": "2342504473",
+     "name": "Claas Beger"
+    },
+    {
+     "authorId": "2383302477",
+     "name": "Ryan Yi"
+    },
+    {
+     "authorId": "2286310311",
+     "name": "Barbara Plank"
+    },
+    {
+     "authorId": "2373318",
+     "name": "B. Lake"
+    },
+    {
+     "authorId": "3013567",
+     "name": "T. Gureckis"
+    }
+   ],
+   "references": [
+    {
+     "paperId": "4c62e52b93b416bed0fa083f3806cd2ac155d449"
+    },
+    {
+     "paperId": "fe921e6d883f1f9b8cbb53c5fb0b68a153da26eb"
+    },
+    {
+     "paperId": "2e98d4739fc1c06b6b5fc1ddd4ccce2474ff96ec"
+    },
+    {
+     "paperId": "bae8d2f66cd289f690db7d3f89e2951e34229d8e"
+    },
+    {
+     "paperId": "55b7d88561f426a54fa39ab4c2538070c7d9cd4e"
+    },
+    {
+     "paperId": "36d86668af96ba43f5dd4944afdb09fd23bbe6e0"
+    },
+    {
+     "paperId": "e566b34e653442ea4c1f340c5dfcc01c1459b248"
+    },
+    {
+     "paperId": "e2f7df520d5f93d3f27931fee7e9d20577329c58"
+    },
+    {
+     "paperId": "8ed8f70cd9377845580e72d663bbe28c1ee469a2"
+    },
+    {
+     "paperId": "b18e41bcab8b87cc54517b60158807e4e61f7c3a"
+    },
+    {
+     "paperId": "f665c2ae872e5b8fe2c9173b9de8bfd03b46f8a9"
+    },
+    {
+     "paperId": "6242e10282d7c567af87ca3846bb1f4a1d104ad8"
+    },
+    {
+     "paperId": "71a9901f5c3eaa4f5694b7eedbcbb143d287a0ea"
+    },
+    {
+     "paperId": "6f132f22dd19d89ef9eacd6d6d48bd56934a5fd1"
+    },
+    {
+     "paperId": "ff62bf8b62028543f612f592b803ebb9da833ef6"
+    },
+    {
+     "paperId": "a52e7da84cbd3b177c6acd128344613e31b9445f"
+    },
+    {
+     "paperId": "d43f3662d61bd6b8464232762552e0e20d83fe3f"
+    },
+    {
+     "paperId": "bddfdb914fbf45d1c60f59ee27f0ae5592de5da3"
+    },
+    {
+     "paperId": "e6cc51efc12735870e898283897ee42ac4f312fa"
+    },
+    {
+     "paperId": "5f8b4e2e8c337447bfbcf47044af4a1d5f75f41e"
+    },
+    {
+     "paperId": "162daf1c63d4327f846ad3908bd21c72e19d768a"
+    },
+    {
+     "paperId": "297211bc86653d9ebbe694a75141c9a1c6c11e69"
+    },
+    {
+     "paperId": "b13947c7598aa91992cf04048afa19c7cfe69795"
+    },
+    {
+     "paperId": "5ff2f5212713ec424662ac3c9e4aa5a8790d40cf"
+    },
+    {
+     "paperId": "8826311d922135dbf0cfdb4a661ebab347e3b826"
+    },
+    {
+     "paperId": "0febeb46b8216f12337b448ac81ac505c28782c1"
+    },
+    {
+     "paperId": "dcbda9002def84b4b4467e54e1d06a18ac227103"
+    },
+    {
+     "paperId": "279023da1e594f437df438d3f2aafbeae7baa874"
+    },
+    {
+     "paperId": "27cf33626543970b596f7f723565955fd19a54de"
+    },
+    {
+     "paperId": "268d347e8a55b5eb82fb5e7d2f800e33c75ab18a"
+    },
+    {
+     "paperId": "e988dac8a7469ad1c85b15a4c031b1a0cea5a315"
+    },
+    {
+     "paperId": "f48eed915cbb9c6592cdb9df80c1edaeb46959af"
+    },
+    {
+     "paperId": "c0373426c8e5579dcff60cc0bd930277822edc7d"
+    },
+    {
+     "paperId": "7c8515ad193a12935bac5a8971d108c1b1a27015"
+    },
+    {
+     "paperId": "682c1f206cf8733fab9ccd750c317f9cc4122424"
+    },
+    {
+     "paperId": "f8b7e4f716e0d7c87c81676c5ec3bd77542b7f70"
+    },
+    {
+     "paperId": "1e88b94b424b351716001fc8140e91abbd619ad5"
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": null
+    }
+   ]
+  },
+  {
+   "paperId": "945f8f277483e5a14dc10ea87452826d7c0a7cbc",
+   "externalIds": {
+    "ArXiv": "2611.08469",
+    "CorpusId": 296291952
+   },
+   "url": "https://www.semanticscholar.org/paper/945f8f277483e5a14dc10ea87452826d7c0a7cbc",
+   "title": "Same behavior, different mechanism: what finite experiments can certify about how a network computes",
+   "year": 2026,
+   "citationCount": 0,
+   "openAccessPdf": {
+    "url": "",
+    "status": null,
+    "license": null,
+    "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2611.08469, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+   },
+   "publicationDate": "2026-11-05",
+   "authors": [
+    {
+     "authorId": "2527046859",
+     "name": "Diao-Xuan He"
+    },
+    {
+     "authorId": "2265075705",
+     "name": "Lin-Qian Wu"
+    },
+    {
+     "authorId": "2589216982",
+     "name": "Chang Kong"
+    },
+    {
+     "authorId": "2589362032",
+     "name": "Hao-Ming Peng"
+    }
+   ],
+   "references": []
+  },
+  {
+   "paperId": "7986852048fdeb0aa4b5ce2981642a30369442d6",
+   "externalIds": {
+    "ArXiv": "2611.08657",
+    "CorpusId": 295660119
+   },
+   "url": "https://www.semanticscholar.org/paper/7986852048fdeb0aa4b5ce2981642a30369442d6",
+   "title": "JEPAhead: From Inpainting to Causal Forecasting for Urban Driving",
+   "year": 2026,
+   "citationCount": 0,
+   "openAccessPdf": {
+    "url": "",
+    "status": null,
+    "license": null,
+    "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2611.08657, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+   },
+   "publicationDate": "2026-11-05",
+   "authors": [
+    {
+     "authorId": "121360034",
+     "name": "D. G. Petrini"
+    },
+    {
+     "authorId": "2528577637",
+     "name": "Davi Pincinato"
+    },
+    {
+     "authorId": "2051872875",
+     "name": "Fabio Grassiotto"
+    },
+    {
+     "authorId": "2528576778",
+     "name": "Pedro L. F. Prado"
+    },
+    {
+     "authorId": "2217354136",
+     "name": "A. Osorio"
+    },
+    {
+     "authorId": "2528579368",
+     "name": "Raphael V. Ramos"
+    },
+    {
+     "authorId": "2528579151",
+     "name": "Felipe Pamboukian"
+    }
+   ],
+   "references": [
+    {
+     "paperId": "8488ad7f97c94dbba2eff8ecd70b8d13268fa252"
+    },
+    {
+     "paperId": "36ff35ad00350ce6bb1de44ca206424ff2198fbd"
+    },
+    {
+     "paperId": "90ca5d95e55f8cb908e65bf76023ce0a47ffe7a8"
+    },
+    {
+     "paperId": "b202faf38efbffcb26470c702e1140b047d6f6e7"
+    },
+    {
+     "paperId": "cc33476c5a8823eab74ce7ba7334ca1a9d7f11a0"
+    },
+    {
+     "paperId": "badf5d00486111d936b056e52f13c26c1bbbd573"
+    },
+    {
+     "paperId": "a175ace09df66fff1692ee3ed42319ac37667830"
+    },
+    {
+     "paperId": "872d78c04c8fb115d492eea98199407991670533"
+    },
+    {
+     "paperId": "98478ac589e5b40a20630ff54bb4eec4ab4c5f6b"
+    },
+    {
+     "paperId": "ee57e4d7a125f4ca8916284a857c3760d7d378d3"
+    },
+    {
+     "paperId": "f2d952a183dfb0a1e031b8a3f535d9f8423d7a6e"
+    },
+    {
+     "paperId": "14e8c201e42e8372def8919fa104ff835556e58c"
+    },
+    {
+     "paperId": "ff332c21562c87cab5891d495b7d0956f2d9228b"
+    },
+    {
+     "paperId": "c468bbde6a22d961829e1970e6ad5795e05418d1"
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": null
+    }
+   ]
+  },
+  {
+   "paperId": "0def874b3c96fc2ab2bcbfa81720588d2d7146a3",
+   "externalIds": {
+    "ArXiv": "2611.08904",
+    "CorpusId": 295660812
+   },
+   "url": "https://www.semanticscholar.org/paper/0def874b3c96fc2ab2bcbfa81720588d2d7146a3",
+   "title": "MotionCore: A Latent Neural Simulator for Video Generation with Rigid-Body Dynamics",
+   "year": 2026,
+   "citationCount": 0,
+   "openAccessPdf": {
+    "url": "",
+    "status": null,
+    "license": null,
+    "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2611.08904, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+   },
+   "publicationDate": "2026-11-06",
+   "authors": [
+    {
+     "authorId": "2297999490",
+     "name": "Zheng Wang"
+    },
+    {
+     "authorId": "2464217059",
+     "name": "Zheng-Wei Gong"
+    },
+    {
+     "authorId": "2337074199",
+     "name": "Yuan-Zhi Liang"
+    },
+    {
+     "authorId": "2375337597",
+     "name": "Hai-Bin Huang"
+    },
+    {
+     "authorId": "2376189934",
+     "name": "Chi Zhang"
+    }
+   ],
+   "references": [
+    {
+     "paperId": "a1af5e36d723e961c983f5f6c44aa0e9353c1d4c"
+    },
+    {
+     "paperId": "7e9ea3d8d0f559548fb76ba2674412313093488e"
+    },
+    {
+     "paperId": "9848dd1df455d547d4a7857e0b71223499862ad7"
+    },
+    {
+     "paperId": "b2418ea266a247a597b5666f841e75014bfeb6ac"
+    },
+    {
+     "paperId": "8b9cd638727c3708530cafb15d0995bd5d6a45ed"
+    },
+    {
+     "paperId": "5745aa1f15cd6cfbd38ef89294a71b7b3e08a9a1"
+    },
+    {
+     "paperId": "df0438ada695e7e5d3a1ecf9743a82a0c871240d"
+    },
+    {
+     "paperId": "5dfade7b7238fd7108045554f7661bd3786fdfda"
+    },
+    {
+     "paperId": "a20c70786f311341d6123eb3bff7d1a0c30d7a85"
+    },
+    {
+     "paperId": "4c04eeca4ec870f161bdd21696deb9cdd031932a"
+    },
+    {
+     "paperId": "4bdd21f650272da2cf3572b9bcde5048c77b7e7b"
+    },
+    {
+     "paperId": "9f454ef0a27e0b973002c18a2dea3f5aa55ff982"
+    },
+    {
+     "paperId": "5b7ab6e8dbe8d77819aec97484835c7c78a5e5e9"
+    },
+    {
+     "paperId": "116b156e0c6ffc53bb5ccb3e98899915faeb50fb"
+    },
+    {
+     "paperId": "548960e58f66c101264b62b7b6f99c2d69acaf58"
+    },
+    {
+     "paperId": "e3a949215cb5675d924761e65c60a8a35a5eb0ee"
+    },
+    {
+     "paperId": "eb2705902ab73312e59396244cb7c2c0f908aebd"
+    },
+    {
+     "paperId": "cffd7238aba668e399a82581b17efa3c21f20de8"
+    },
+    {
+     "paperId": "1f466482dc32d9ee9e95a662508296bbe8347b3a"
+    },
+    {
+     "paperId": "8aad05e5086a04cef872924d25964606f3156242"
+    },
+    {
+     "paperId": "8877e9a5bf473404c35b758faa76905c202f0f36"
+    },
+    {
+     "paperId": "bf773405ca544f920c287fb7e0187fbdabb25f95"
+    },
+    {
+     "paperId": "81a3c48930c06d8cdb6edcdeea2144412af00912"
+    },
+    {
+     "paperId": "51d0b8abadb1802b5a3fba8ce2851204ee0201ca"
+    },
+    {
+     "paperId": "9d1bf8082e2e5c6ddea2b00456ec7e8b91a1ea9d"
+    },
+    {
+     "paperId": "0d2193f32bf5ed080a6edc7551c2628ffad7814e"
+    },
+    {
+     "paperId": "9403ed94a0a82d66cbc5edbe8690c8189701308c"
+    },
+    {
+     "paperId": "015b1f127b6c31654e3597b75876eed8e445d866"
+    },
+    {
+     "paperId": "c174f23f0c4d326c690a71603693a26171e7aec5"
+    },
+    {
+     "paperId": "a51c3bebb80c4ec427e17410148e635182049695"
+    },
+    {
+     "paperId": "51f63473297b458041fe03a63b9697324ac341f3"
+    },
+    {
+     "paperId": "3c314149c36871bace898f3dcff03fb21de0ba64"
+    },
+    {
+     "paperId": "7b248d78573ccf0dca6aa2cec2743d3eccaa9d1a"
+    },
+    {
+     "paperId": "92a09cdfc19f3f582d89c28c1b4f386299cc69e1"
+    },
+    {
+     "paperId": "1491d337e12daab70edf38ee62d8f8ee586b8e98"
+    },
+    {
+     "paperId": "01b0a66b5d0dfb2cc9239ce6bcace16d9b05497e"
+    },
+    {
+     "paperId": "2993723421b03e5bf678f977eedf4339ba6cab41"
+    },
+    {
+     "paperId": "ed3fa74ebc0adcad4aee915c4625b384eaddbc91"
+    },
+    {
+     "paperId": "c16ff01354ba7d53e933fdbc6c68399eaabe1d8e"
+    },
+    {
+     "paperId": "88f17e3a9aa3e1de7dd7dde2cb03d10d5446099f"
+    },
+    {
+     "paperId": "55a59dfff3e57ec551814db82225a3677411e092"
+    },
+    {
+     "paperId": "2cc1d857e86d5152ba7fe6a8355c2a0150cc280a"
+    },
+    {
+     "paperId": "6e036e28e7af03bfcdd98ffa254df6644f7657c5"
+    },
+    {
+     "paperId": "efbe97d20c4ffe356e8826c01dc550bacc405add"
+    },
+    {
+     "paperId": "f580fa140b1d436e7ca74d109778ec2080b40b75"
+    },
+    {
+     "paperId": "eb35863662544c977780299c21e669555ae83e81"
+    },
+    {
+     "paperId": "2be2f68d2a1cf6cb80c16d3da8c13758a2b08aba"
+    },
+    {
+     "paperId": "80832baed10644e2f129c10aba7f3fc8bbc52bae"
+    },
+    {
+     "paperId": "7613b1df07b909a91e608d75babc834df40cf85a"
+    },
+    {
+     "paperId": "b3bf9fe13195e9aa70e1dac04e01fcff7008e812"
+    },
+    {
+     "paperId": "2f7dc1ee85e9f6a97810c66016e09ffeed684f03"
+    },
+    {
+     "paperId": "a0dc3135c40e150f0271002a96b7c9680b6cac40"
+    },
+    {
+     "paperId": "03547cf81db895a448c3d0283bdfa20695ed26ab"
+    },
+    {
+     "paperId": "db717d20dc699f4b402db0ddf923135108a9e686"
+    },
+    {
+     "paperId": "2e689bdce24cf3644432505ce2783f03a1445ed2"
+    },
+    {
+     "paperId": "79cfb51a51fc093f66aac8e858afe2e14d4a1f20"
+    },
+    {
+     "paperId": "414ab203d8fc3ecfbf40d004960d3a4774830b48"
+    },
+    {
+     "paperId": "d277218265a177a8f2cdce7f88b4152fc1eda66c"
+    },
+    {
+     "paperId": "9b686d76914befea66377ec79c1f9258d70ea7e3"
+    },
+    {
+     "paperId": "b4bbb917799558a44a018ccf389b2a4615cfdc8c"
+    },
+    {
+     "paperId": "4cb157f90f3c0e905fb7249d9996153237ebe0bb"
+    },
+    {
+     "paperId": "748c12e35c79768f292e25622f7d18c8190b92ed"
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": null
+    }
+   ]
+  },
+  {
+   "paperId": "e3d24eee6912f4ca835b03bf722e67ec08877604",
+   "externalIds": {
+    "ArXiv": "2611.11533",
+    "CorpusId": 295730800
+   },
+   "url": "https://www.semanticscholar.org/paper/e3d24eee6912f4ca835b03bf722e67ec08877604",
+   "title": "Ostinato: Low-Latency CPU-GPU MoE Inference for Local Agents",
+   "year": 2026,
+   "citationCount": 0,
+   "openAccessPdf": {
+    "url": "",
+    "status": null,
+    "license": null,
+    "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2611.11533, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+   },
+   "publicationDate": "2026-11-08",
+   "authors": [
+    {
+     "authorId": "2449966373",
+     "name": "Jun-Ning Zhu"
+    },
+    {
+     "authorId": "2259933842",
+     "name": "Jian-Xiong Guo"
+    }
+   ],
+   "references": [
+    {
+     "paperId": "e5ca48d6ff13a9b531b44e10af3618911dedf369"
+    },
+    {
+     "paperId": "5e9bf17419f902e3f446a7ceef7d707000a81749"
+    },
+    {
+     "paperId": "9f3037909e33b7ad8fd637dad22f363b94b7ecfa"
+    },
+    {
+     "paperId": "35373cae0b95ff46ad8dd529f0e99ed5e0f1c9da"
+    },
+    {
+     "paperId": "abf9fc5a3ede55c394d64f3afb5a544fe69d8f1e"
+    },
+    {
+     "paperId": "db5b136a2c0139ee3717ca1b8855f1c87e1b3bbd"
+    },
+    {
+     "paperId": "68dc26e33b33f7f7bc7049df561c37662a52824e"
+    },
+    {
+     "paperId": "6b9051cb5e5ff931c695b6e33e55eb0a0ce07775"
+    },
+    {
+     "paperId": "30c4b6814f3f978e6ce933592d7605e7be96dd9c"
+    },
+    {
+     "paperId": "5d3da10e6ce527c3f636d25137ce1f37004d22f9"
+    },
+    {
+     "paperId": "8056ebad210ef795ff5bae3999bbbfa98d4f2d53"
+    },
+    {
+     "paperId": "6b43a8534911fcde715f5762d167b64fd8934100"
+    },
+    {
+     "paperId": "d3ffb399e1e27609c2a4ddfd1713400cb42f0f3b"
+    },
+    {
+     "paperId": "79f79c399c061085401c19663c2870d641e32009"
+    },
+    {
+     "paperId": "c055403632ddca2292e8cb62e5e60ba12e65dd25"
+    },
+    {
+     "paperId": "7bd2c33d0cf45d92727205173f7a84f765e331e3"
+    },
+    {
+     "paperId": "019d67c0202909c746e13b418e8716bc0981ce85"
+    },
+    {
+     "paperId": "ef0fcf2f99c74918ceed21f529c1b99f782ac33e"
+    },
+    {
+     "paperId": "15ec505e357f97fc6f0e15c3617cf46a39d25aab"
+    },
+    {
+     "paperId": "b3e55455315b344138760e0cb3c35c2bf958bc1e"
+    },
+    {
+     "paperId": "33e30ef1dd6c1a08f3563c052b686756192702a8"
+    },
+    {
+     "paperId": "6ba8aaa3395d62521a6d1ce61184b80780448a7b"
+    },
+    {
+     "paperId": "5d86b91964a86c036f93386dd8a401fc4a2c9c14"
+    },
+    {
+     "paperId": "91c12fc38719eae97e812c6d59a37de5de288c75"
+    },
+    {
+     "paperId": "a4f2f00347cd9b3f395eeb6ac845211a600697b8"
+    },
+    {
+     "paperId": "d2d84d56f730f81d276a02b48d5d44db5bde0b4a"
+    },
+    {
+     "paperId": "38d00f8474a120c0748bbd6697481ea37e2fa390"
+    },
+    {
+     "paperId": "f60db38e9fa8c8cf9f964add0bae1ce49bbfc09b"
+    },
+    {
+     "paperId": "07f1fbd2a036d3e75a9fb00b30a413981b7ff17e"
+    },
+    {
+     "paperId": "300f45605c373826bf7d1800749bc85305276a7f"
+    },
+    {
+     "paperId": "76337f32d3f8aa3d8657b1620c41c101b7ef1339"
+    },
+    {
+     "paperId": "1d07e5b6f978cf69c0186f3d5f434fa92d471e46"
+    },
+    {
+     "paperId": "1c3c531fc0fbe79f97f367ed3648de8467caeeaa"
+    },
+    {
+     "paperId": "76b1a6a64aaa2b89b5a4ed0f9cf128ab7861309d"
+    },
+    {
+     "paperId": "daed41785efecb393898af61b27934ffa5421230"
+    },
+    {
+     "paperId": "acd9ecf5857c9e6540736295d5f3caf2002f1fb7"
+    },
+    {
+     "paperId": "72f77a393079431e4207b3afe678ee80b420e6f8"
+    },
+    {
+     "paperId": "ddacee7382548fd9976e846c92500cfa3b6741db"
+    },
+    {
+     "paperId": "eb95c327260725498404eb43ec370d419b8d92c7"
+    },
+    {
+     "paperId": "bc5c73c101da795cfa44e4ac7751cdedca9b6d93"
+    },
+    {
+     "paperId": "83b90f4a0ae4cc214eb3cc140ccfef9cd99fac05"
+    },
+    {
+     "paperId": "3ed178316be914658a80e561bf00576577f34389"
+    },
+    {
+     "paperId": "fdacf2a732f55befdc410ea927091cad3b791f13"
+    },
+    {
+     "paperId": "1882f194cb43828852cc052887671e55a80f945a"
+    },
+    {
+     "paperId": "510e26733aaff585d65701b9f1be7ca9d5afc586"
+    },
+    {
+     "paperId": "d67976e4cd3ddc541172455c854c2be76d15baae"
+    },
+    {
+     "paperId": "9776079145caa8cc4ec71cacf321a608825277ea"
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": null
+    }
+   ]
+  },
+  {
+   "paperId": "032655dfac913d40e49b38be210877adf4e2bc70",
+   "externalIds": {
+    "ArXiv": "2611.11658",
+    "CorpusId": 295731079
+   },
+   "url": "https://www.semanticscholar.org/paper/032655dfac913d40e49b38be210877adf4e2bc70",
+   "title": "Measuring Generative AI Content in Political Campaigns: Evidence of Rising Adoption and Non-Disclosure",
+   "year": 2026,
+   "citationCount": 0,
+   "openAccessPdf": {
+    "url": "",
+    "status": null,
+    "license": null,
+    "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2611.11658, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+   },
+   "publicationDate": "2026-11-08",
+   "authors": [
+    {
+     "authorId": "2325174590",
+     "name": "Anna Gueorguieva"
+    },
+    {
+     "authorId": "2586395257",
+     "name": "Sarah Tran"
+    },
+    {
+     "authorId": "39740331",
+     "name": "N. Weber"
+    }
+   ],
+   "references": [
+    {
+     "paperId": "726a1f206c6296bb1df3f8869519684de5b7a4e2"
+    },
+    {
+     "paperId": "5f3b17aa1d6456056b23a292a60d59ddfd937794"
+    },
+    {
+     "paperId": "954d1e0884591e992650333ac45a34d961b40f71"
+    },
+    {
+     "paperId": "072b0a8ca1f66faeadebf8bd0b352074f8818b6d"
+    },
+    {
+     "paperId": "6a37d889a425c6b4b7fccff3ccf93733e0a71a59"
+    },
+    {
+     "paperId": "8fe891000c5c5fa986b52f44c9a8563d36c7ec26"
+    },
+    {
+     "paperId": "123de93e78f0d93b66f26801dd20affe4d81b7f1"
+    },
+    {
+     "paperId": "0df85ca8cccfce5b9606473395ac2dae3fc4d743"
+    },
+    {
+     "paperId": "bc7f3d84b0c6fbf9eae4e2ac4bb3bf3802d54291"
+    },
+    {
+     "paperId": "d9992e1b4dba8e21278bd4fe944a075ea9ce17d7"
+    },
+    {
+     "paperId": "430ca43c0adf3a0a3e6fe8e2b38e57172356042f"
+    },
+    {
+     "paperId": "7387ec1e4a2a7b00e47fcccb406715cad1bc936d"
+    },
+    {
+     "paperId": "d074b763f50a28bdacd38b45148b767b38b5d217"
+    },
+    {
+     "paperId": "e35f257b7736d34e3aaf3dc30dceda2708099c7c"
+    },
+    {
+     "paperId": "e37f02e58ea5f51d00c9e07a0c61755369b89a97"
+    },
+    {
+     "paperId": "fcee11f1b701894fb6425a634c1c4a6d72de5683"
+    },
+    {
+     "paperId": "043218884b398a219899f07d8712dad5d49dcd12"
+    },
+    {
+     "paperId": "450320aefe4065ab475af17175dfe249e64fbd49"
+    },
+    {
+     "paperId": "40d6827ebc082ce33f9e0796e12a7f420d6fa513"
+    },
+    {
+     "paperId": "b0dbd1885e1d4537e927415d29eb4c1d0ee7427a"
+    },
+    {
+     "paperId": "cd0eff000b28dc5501d6dbb67f55339f806207c5"
+    },
+    {
+     "paperId": "69d1c43a5864605c3f35f6d01ded25f19b5b6bf0"
+    },
+    {
+     "paperId": "3556a780976efee9c2d943f511bccd2db0189ced"
+    },
+    {
+     "paperId": "9bbb42077faab4eb9e4cca5bcf9d4f79785b63d3"
+    },
+    {
+     "paperId": "572276ddc0b48612797fada844b7f26d7b1ec22f"
+    },
+    {
+     "paperId": "01a0436a3ea794d9d293a323e2cc8702a1309631"
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": "03c179b6c3b1721277bbe4b2e20cc7ae0743b61d"
+    },
+    {
+     "paperId": "77d937517a3b92da8b17bdc1307d492fcab64763"
+    },
+    {
+     "paperId": "980ada85eef6072a4a8a6f6efaf6f36be08b7dcf"
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": "42239db096ac2f9c7444a86d550ebe02640d94b3"
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": "cf430642ff1260b9a83f8ecb059b8a2ac78c2585"
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": null
+    }
+   ]
+  },
+  {
+   "paperId": "9b720ddc8fe9d1563eeb602bd1fec2ef9cacdae8",
+   "externalIds": {
+    "ArXiv": "2611.12491",
+    "CorpusId": 295731843
+   },
+   "url": "https://www.semanticscholar.org/paper/9b720ddc8fe9d1563eeb602bd1fec2ef9cacdae8",
+   "title": "Out-of-the-Box Tabular Foundation Models for Bayesian Optimization in Materials Discovery",
+   "year": 2026,
+   "citationCount": 0,
+   "openAccessPdf": {
+    "url": "",
+    "status": null,
+    "license": null,
+    "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2611.12491, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+   },
+   "publicationDate": "2026-11-09",
+   "authors": [
+    {
+     "authorId": "2305165647",
+     "name": "Klemens Fl\u00f6ge"
+    },
+    {
+     "authorId": "2016568674",
+     "name": "Si Bing"
+    },
+    {
+     "authorId": "1509420956",
+     "name": "L\u00e9o Grinsztajn"
+    },
+    {
+     "authorId": "2569873856",
+     "name": "Eliott Kalfon"
+    },
+    {
+     "authorId": "2300096908",
+     "name": "L. Purucker"
+    },
+    {
+     "authorId": "2073442519",
+     "name": "N. Hollmann"
+    },
+    {
+     "authorId": "144661829",
+     "name": "F. Hutter"
+    }
+   ],
+   "references": [
+    {
+     "paperId": "7a3a2899db2b2e1e2d1ec9b3fe2b5f3e85317000"
+    },
+    {
+     "paperId": "f995ff015ac573a22fcc5f8487474945a6346a52"
+    },
+    {
+     "paperId": "6557e77690bf0d361c4aeb9a78bc80838af011bb"
+    },
+    {
+     "paperId": "43a4c073bca6233e4769e04164c2ae6754d2c48d"
+    },
+    {
+     "paperId": "2472f6b5daa302d061cf5cd6136e269da8f63218"
+    },
+    {
+     "paperId": "3e690b185da0da240d54787a6be3345738bf15d9"
+    },
+    {
+     "paperId": "03d242a0851b290d6a818dff872bd1600d492f5e"
+    },
+    {
+     "paperId": "115c0d359a32607049641efcf6709901ab2b116d"
+    },
+    {
+     "paperId": "e9592eb1e8744766bc3c686d8ee89761e68949a4"
+    },
+    {
+     "paperId": "cf69d81193ced740aec2fb9c01e1e6e94238f7b5"
+    },
+    {
+     "paperId": "6b238b17e419c7dd3912b9845449496bfb0a571a"
+    },
+    {
+     "paperId": "b07cbfa60cece0d68c25e6fa0eadf318e5b729b2"
+    },
+    {
+     "paperId": "7da5cf96510b693a5f9367a54c554279ad0a12ee"
+    },
+    {
+     "paperId": "fa984cd8632af37ee6a587043619a688ad5c354d"
+    },
+    {
+     "paperId": "e1d1b4692120bc411ccc4d2924e849a46ceb2840"
+    },
+    {
+     "paperId": "0d6156d2c20355f60f688b53ef8813cf0114f733"
+    },
+    {
+     "paperId": "decfce15fa3ddc931bb3591baceefc097d3f7539"
+    },
+    {
+     "paperId": "b52d120b7a105f31590efc403e9afcdcfb397f1e"
+    },
+    {
+     "paperId": "4afa7d8e2de43b0b67366b1bce8768f5a246d153"
+    },
+    {
+     "paperId": "ae0f54538e21b72e1c3b511bddcdf96891f8d700"
+    },
+    {
+     "paperId": "ba22cfff05cad65204860e34c2bb3cdd5f5e8f22"
+    },
+    {
+     "paperId": "a9e402c78b8fa6c1b3b81be63c870b5a76b04a0c"
+    },
+    {
+     "paperId": "915e7d410e2a11c17dcfd911bfed14e4a03b675f"
+    },
+    {
+     "paperId": "f5982e0ef07898900e6bba137eab340cfd906c30"
+    },
+    {
+     "paperId": "9407daf4aaee929f6b193b97b13a1411c3dd803d"
+    },
+    {
+     "paperId": "665e34055fbbeaa8576ce5a9aa0b4355684f84cb"
+    },
+    {
+     "paperId": "2be05cd62bc6714f671305ab796e2b74784cda54"
+    },
+    {
+     "paperId": "cd6cd14021fb5262bd00016ed31f190afd5a6f06"
+    },
+    {
+     "paperId": "ee0a0f04d45f86bf50b24d7258e884725fcaa621"
+    },
+    {
+     "paperId": "30423f985355d74295546f1d14ed2ddd33cdef99"
+    },
+    {
+     "paperId": "46fc7c3a69ebf2c90271f1457cead022f5a78331"
+    },
+    {
+     "paperId": "17a5868dc7abfa9495af6b1ae71042a006238ebc"
+    },
+    {
+     "paperId": "d00247f9892bdd58ac36a11df9acbc32d56e185a"
+    },
+    {
+     "paperId": "5dca0ec6d49dcee756b9b6ceb7a175a56e003e1c"
+    },
+    {
+     "paperId": "7e640729cca5a82c205bf95f346867097446838c"
+    },
+    {
+     "paperId": "554894f70b28dba58b396c2d84080ac01051261b"
+    },
+    {
+     "paperId": "daa63f57c3fbe994c4356f8d986a22e696e776d2"
+    },
+    {
+     "paperId": "ea506a0a281eab154fa4d9c99b9c6e6ecb32974c"
+    },
+    {
+     "paperId": "64c0650c3c559e540ad7fb73c4deadf340da474b"
+    },
+    {
+     "paperId": "ce236392eec2ed9bedf4081038b1ab66f9fddeed"
+    },
+    {
+     "paperId": "c77d0898f07b505b151cf3090c9998b70881ca54"
+    },
+    {
+     "paperId": "9f4cf0e1c51b3fede30388a0ad2cf670b6405c58"
+    },
+    {
+     "paperId": "53a58f0f4a286c42b543f2ec29ba6b5e55befdf3"
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": "8e0be569ea77b8cb29bb0e8b031887630fe7a96c"
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": "ee4d186d64c7f32687f4b13e81a1de857f796330"
+    },
+    {
+     "paperId": null
+    }
+   ]
+  },
+  {
+   "paperId": "9bb5836516fee4664a155c499e38fb0538bd9995",
+   "externalIds": {
+    "ArXiv": "2611.12603",
+    "CorpusId": 295731171
+   },
+   "url": "https://www.semanticscholar.org/paper/9bb5836516fee4664a155c499e38fb0538bd9995",
+   "title": "Direct Conditioning of Audio Diffusion Transformers on fMRI Reveals Cortical Contributions to Sound Reconstruction",
+   "year": 2026,
+   "citationCount": 0,
+   "openAccessPdf": {
+    "url": "",
+    "status": null,
+    "license": null,
+    "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2611.12603, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+   },
+   "publicationDate": "2026-11-09",
+   "authors": [
+    {
+     "authorId": "2308030733",
+     "name": "Matteo Ciferri"
+    },
+    {
+     "authorId": "2099581983",
+     "name": "Tonio Weidler"
+    },
+    {
+     "authorId": "2107003923",
+     "name": "M. Ferrante"
+    },
+    {
+     "authorId": "2958393",
+     "name": "N. Toschi"
+    },
+    {
+     "authorId": "1762118",
+     "name": "E. Formisano"
+    }
+   ],
+   "references": [
+    {
+     "paperId": "7f781fe1c695fa4c03d310725781323a3339a332"
+    },
+    {
+     "paperId": "0220f123378746edaa5abe11a020856296246eb6"
+    },
+    {
+     "paperId": "659be2b92a9714d1fe08706cdb4b944bc8543e07"
+    },
+    {
+     "paperId": "037a9564910265d951d8633b5e40b5f9ae4d9e03"
+    },
+    {
+     "paperId": "972fe61c10eb30956d4417e1f861f8279b59fd3e"
+    },
+    {
+     "paperId": "5bdd70adec5b1546f2eb917fc5e3c5042d73ccca"
+    },
+    {
+     "paperId": "ac35a43c5fa77d63173bc1f3799e84b987b73018"
+    },
+    {
+     "paperId": "a1266834e30d0da6afe92479841ced0f2501b567"
+    },
+    {
+     "paperId": "d4c0951d702087ea3f5c67534dde2dea8e6af078"
+    },
+    {
+     "paperId": "f6b378e5d7e95e81ffe869a16c10352b8bb92289"
+    },
+    {
+     "paperId": "baaf21fe12da869143602dbecd307a05bdf0bd0c"
+    },
+    {
+     "paperId": "2854e5bab8e6f36e54c64456628a9559bf67019e"
+    },
+    {
+     "paperId": "33de773be1733347a01cb07a5bb1b6cdfa956a47"
+    },
+    {
+     "paperId": "041878fb8d3c8504c1b65242b02391c5df676b8b"
+    },
+    {
+     "paperId": "ccba409e978c0aeb91aa5a6f9af16c122d53bda6"
+    },
+    {
+     "paperId": "adfac1812adc3758324d9189dcfea12c5691e8cf"
+    },
+    {
+     "paperId": "f6c494234a818b2aec286b257ee6117f2894bcf7"
+    },
+    {
+     "paperId": "5ae6fb6b5a3c7df515ff4a82ac9673bae6a8e200"
+    },
+    {
+     "paperId": "12cbf907d40a5406ca855f51af54cc16d0b28cd6"
+    },
+    {
+     "paperId": "5a9cb1b3dc4655218b3deeaf4a2417a9a8cd0891"
+    },
+    {
+     "paperId": "e06af85cb94ef60a7bea985f813b7222682d05ff"
+    },
+    {
+     "paperId": "d37ee0c440e36df133722093f6a824f4964e8ae0"
+    },
+    {
+     "paperId": "2824f18b3aeaae51b3fbe0d629c9b8a728da86d7"
+    },
+    {
+     "paperId": "1a450fcd40aeea64544fad08844de1119c33f03f"
+    },
+    {
+     "paperId": "91f93335e82fcea48fad1298687b8be65f0f1b3f"
+    },
+    {
+     "paperId": "d80992ae60c6e5127153695b0c9c3db9f7a59ec8"
+    },
+    {
+     "paperId": "cdbd4f9b6ab2e2fd1ddf5400d5ed2c18960635d1"
+    },
+    {
+     "paperId": "f58acfeb022ba15282ec5fc047c98010311fa9da"
+    },
+    {
+     "paperId": "a48bfedb79e5e78fc9ecd83f5ae4a686ab6bbac6"
+    },
+    {
+     "paperId": "66c10bf1f11bc1b2d92204d8f8391d087f6de1c4"
+    },
+    {
+     "paperId": "6f870f7f02a8c59c3e23f407f3ef00dd1dcf8fc4"
+    },
+    {
+     "paperId": "de18baa4964804cf471d85a5a090498242d2e79f"
+    },
+    {
+     "paperId": "9ece1ced625a27558e674b71f90504d2686b6b2e"
+    },
+    {
+     "paperId": "5c126ae3421f05768d8edd97ecd44b1364e2c99a"
+    },
+    {
+     "paperId": "0b84e63c979ddbb2e93fa47fb38fcbcacef814d7"
+    },
+    {
+     "paperId": "6db95cb9720d8093c71064550c95fdb12356a118"
+    },
+    {
+     "paperId": "159d4bee124dabdb1b836174a2d9ef8425ff8eb1"
+    },
+    {
+     "paperId": "5ad8d9c8b8d8ec5a5807c0ba99e2caf289ce1231"
+    },
+    {
+     "paperId": "59d8c68de09da69a608ceb149f40114f5538c5b1"
+    },
+    {
+     "paperId": "d247436f9b0d364ef9bbc9791197188497be9ac9"
+    },
+    {
+     "paperId": "8dc309cde122996edac7c119276df6b91d5958f9"
+    },
+    {
+     "paperId": "6df33dc6e920c9fc3242da3b85087464c906e817"
+    },
+    {
+     "paperId": "a263ff96bdbb1b92d1cc228ef097cbd5af81fef2"
+    },
+    {
+     "paperId": "6894428ec7bd99cc6e98a1c6c3d8f4779bd325d4"
+    },
+    {
+     "paperId": "72b275a7df39955a51e9502b2fe3499ec810d3dc"
+    }
+   ]
+  },
+  {
+   "paperId": "6244351540124467b4f64ddfbe75ec1e56ac3e57",
+   "externalIds": {
+    "ArXiv": "2611.13487",
+    "CorpusId": 295745578
+   },
+   "url": "https://www.semanticscholar.org/paper/6244351540124467b4f64ddfbe75ec1e56ac3e57",
+   "title": "The WoW: A Large-Scale World Knowledge Corpus for Full-Lifecycle LLM Training",
+   "year": 2026,
+   "citationCount": 0,
+   "openAccessPdf": {
+    "url": "",
+    "status": null,
+    "license": null,
+    "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2611.13487, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+   },
+   "publicationDate": "2026-11-10",
+   "authors": [
+    {
+     "authorId": "2358592076",
+     "name": "Tian-Ze Sun"
+    },
+    {
+     "authorId": "2512400295",
+     "name": "Yong-Yao Duan"
+    },
+    {
+     "authorId": "2265803524",
+     "name": "Sam S. Chen"
+    },
+    {
+     "authorId": "2589216941",
+     "name": "Yuanjian Xu Harbin Institute of Technology"
+    },
+    {
+     "authorId": "2530043364",
+     "name": "OpenCSG"
+    },
+    {
+     "authorId": "2530049642",
+     "name": "Hongqiu Wang The Hong Kong University of Science"
+    },
+    {
+     "authorId": "2589216991",
+     "name": "Technology"
+    }
+   ],
+   "references": [
+    {
+     "paperId": "4a783247f1207cbc3ad6c08a2941e7e2b5661dfa"
+    },
+    {
+     "paperId": "7e159c96a3b6d87625fa123f108f336312e99121"
+    },
+    {
+     "paperId": "afe5441c9185638d687c6f6843e3f907c36ac1f4"
+    },
+    {
+     "paperId": "6c9986551849422223eb08deff01a86a1040b957"
+    },
+    {
+     "paperId": "4dcefca05cd194746e4e5813636fc54ecffd186f"
+    },
+    {
+     "paperId": "9da8ea6466d7142703d8771d8dcea44e19304abb"
+    },
+    {
+     "paperId": "2a87cbb8179f537dc1fa811b83e0b06323223c1f"
+    },
+    {
+     "paperId": "b83a9e35c3aeeb37708e362473c7617d59b815b5"
+    },
+    {
+     "paperId": "5b7cc3c440147f13f032570213eab40eca8d70c1"
+    },
+    {
+     "paperId": "b0ce75fca254a50e5b6e1eca757a67706d2f91db"
+    },
+    {
+     "paperId": "874e957f6bcbfeb9f69d4475456abb13335ec05b"
+    },
+    {
+     "paperId": "4fcb8b6c466937025d315be6a83b624b10e860b4"
+    },
+    {
+     "paperId": "6bf49d4ffd67f86b18d3decd4d513f52ec87a3b5"
+    },
+    {
+     "paperId": "ba18ac45bbcd8605e8737447b618b57821b2dfc6"
+    },
+    {
+     "paperId": "387229badf09494d9397585da880c5c5de14812f"
+    },
+    {
+     "paperId": "bcf2c7e3f4ed64c8294c35a59220a26dd4f40060"
+    },
+    {
+     "paperId": "1823b8aecd62ccfca0cb6caa8e2a1159754afc5e"
+    },
+    {
+     "paperId": "35b142ea69598e6241f0011312128031df55895c"
+    },
+    {
+     "paperId": "ad1bb59e3e18a0dd8503c3961d6074f162baf710"
+    },
+    {
+     "paperId": "a35084f393108217938c393f450dc7aff4a7ceb1"
+    },
+    {
+     "paperId": "09d4808857397bc858c6cb6fc46989a9776819c0"
+    },
+    {
+     "paperId": "b50d19c5c298f6562c3b3c6c3822a351bdc89260"
+    },
+    {
+     "paperId": "b16c7d45183b9d595ab64301be019741b1528860"
+    },
+    {
+     "paperId": "94a5f96308729e31c1ffbc0f0618db87795092fe"
+    },
+    {
+     "paperId": "e92d6b93371c5dc6f3f6fb917f925d6c2fae5492"
+    },
+    {
+     "paperId": "5ed2ca837e64a06e07e7bacd943ba4a7474e8e56"
+    },
+    {
+     "paperId": "e26888285436bc7998e5c95102a9beb60144be5e"
+    },
+    {
+     "paperId": "f53a955ea1812fb0481504fdfd8febcb2a553a45"
+    },
+    {
+     "paperId": "838cd69a0b6c9c244a6eebb0f4742c0625132de6"
+    },
+    {
+     "paperId": "c2f9006993d9d84d48eb894aab3ba60f946d0e15"
+    },
+    {
+     "paperId": "bb9a44c94a89dbe00f0061d05c70a45064ff6ea6"
+    },
+    {
+     "paperId": "89689059d0cdcb52d7fbb6007ab953db22936a90"
+    },
+    {
+     "paperId": "80cee5037d01470edc7fbd20c564f2e1fc2c6b85"
+    },
+    {
+     "paperId": "5d44f16a36ba7ae6b3d9d7c98bbc1b877e598f35"
+    },
+    {
+     "paperId": "546d0624adfc6e18fb87d8cc77e7705bb9ea7445"
+    },
+    {
+     "paperId": "236c7dafea3df7ecffb5f18ec780d12f2f27d4b0"
+    },
+    {
+     "paperId": "049288e68caeadf7842df6977e140b47a8a2f89d"
+    },
+    {
+     "paperId": "08a80cb34d785258c770acecd302ab41ead46eed"
+    },
+    {
+     "paperId": "f2b0017ddd77fa38760a18145e63553105a1a236"
+    },
+    {
+     "paperId": "e65b346d442e9962a4276dc1c1af2956d9d5f1eb"
+    },
+    {
+     "paperId": "f3a6115e5fb2237df938976e005468f0b18da797"
+    },
+    {
+     "paperId": "4b28a4e9466adf2064b2f50235168e1c400cf19d"
+    },
+    {
+     "paperId": "fe4629769ec5c7e6fc152bd98593b39e04d14581"
+    },
+    {
+     "paperId": "d3135733aa39dec20ce72aa138589dda27c8406d"
+    },
+    {
+     "paperId": "3a096a3d67348640084c209abb09f79447fbbc11"
+    },
+    {
+     "paperId": "06d7cb8c8816360feb33c3367073e0ef66d7d0b0"
+    },
+    {
+     "paperId": "99053e3a708fc27709c9dab33110dc98b187c158"
+    },
+    {
+     "paperId": "b3213c84a6ff7a2f11099de783c93166e4fc02a4"
+    },
+    {
+     "paperId": "4e3935ef7da6bcbb202ec7f8b285c313cadcd044"
+    },
+    {
+     "paperId": "7f809204b5fa96c4631899d44cebd61c5057ee53"
+    },
+    {
+     "paperId": "10391eed628dfece8a9136f76c5df53b5704422d"
+    },
+    {
+     "paperId": "814a4f680b9ba6baba23b93499f4b48af1a27678"
+    },
+    {
+     "paperId": "65906e6027246ae9e4ecd18d6e019a24505c842e"
+    },
+    {
+     "paperId": "636a79420d838eabe4af7fb25d6437de45ab64e8"
+    },
+    {
+     "paperId": "bddf23a04c87f0ca4b16786bdd9af733cfe69e30"
+    },
+    {
+     "paperId": "79770f539900f078ee0d9783b832a083d91b6367"
+    },
+    {
+     "paperId": "9f2a69cca0394023f69e79e94a10200f36e65738"
+    },
+    {
+     "paperId": "fecc0d1eacd019adf5d5a4a9ace7a235a79783f5"
+    },
+    {
+     "paperId": "2f4bfc41704a090138afa4174c461896d5d9c98f"
+    },
+    {
+     "paperId": "dc7ee44dc2904228c0da316f6b35ddb6a15f4f63"
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": "5c5751d45e298cea054f32b392c12c61027d2fe7"
+    },
+    {
+     "paperId": "5dcd897887329bce0ce132a06efc9ead64896909"
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": null
+    }
+   ]
+  },
+  {
+   "paperId": "0110f448be430bf61c8ef21a98bdcd864069f47e",
+   "externalIds": {
+    "ArXiv": "2611.13564",
+    "DOI": "10.1016/j.jbi.2026.105125",
+    "CorpusId": 295745531,
+    "PubMed": "43072436"
+   },
+   "url": "https://www.semanticscholar.org/paper/0110f448be430bf61c8ef21a98bdcd864069f47e",
+   "title": "A concept-based interpretable framework for clinical text-based prediction via token-concept attention without concept supervision.",
+   "year": 2026,
+   "citationCount": 0,
+   "openAccessPdf": {
+    "url": "https://arxiv.org/pdf/2611.13564",
+    "status": "GREEN",
+    "license": "CCBYNCND",
+    "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2611.13564, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+   },
+   "publicationDate": "2026-11-01",
+   "authors": [
+    {
+     "authorId": "6634728",
+     "name": "Ji-Fan Gao"
+    },
+    {
+     "authorId": "2294911055",
+     "name": "Jun-Jie Hu"
+    },
+    {
+     "authorId": "2276043547",
+     "name": "J. Caskey"
+    },
+    {
+     "authorId": "14527651",
+     "name": "M. Oguss"
+    },
+    {
+     "authorId": "3386730",
+     "name": "Simona Cristea"
+    },
+    {
+     "authorId": "2351280",
+     "name": "A. Mayampurath"
+    },
+    {
+     "authorId": "2288168524",
+     "name": "M. Churpek"
+    },
+    {
+     "authorId": "144577269",
+     "name": "M. Afshar"
+    },
+    {
+     "authorId": "2314942737",
+     "name": "Guan-Hua Chen"
+    }
+   ],
+   "references": [
+    {
+     "paperId": "9131c2d1e51c2584146192748eb419c7002fd27b"
+    },
+    {
+     "paperId": "72c5224fdd3082345222ae8f597d34cf59a7a71c"
+    },
+    {
+     "paperId": "a806d2e7afe1cb441174c3ba646c83b97bc08ff6"
+    },
+    {
+     "paperId": "6fa57fdb22499e5fa155e48357f3eac7b0716925"
+    },
+    {
+     "paperId": "920aedb337c063a402721af6fb0a2063b0fb0540"
+    },
+    {
+     "paperId": "bad3e4a3f10079877a4db9f62a1b076c3a1ab6fe"
+    },
+    {
+     "paperId": "d211bbecf5abfec12239c5043c8f0cac3b89eba1"
+    },
+    {
+     "paperId": "5325b6ea894e29f89707b3cdbd4455423312c5ba"
+    },
+    {
+     "paperId": "cba80f85ecb64d92c59b2bed1432a4d3a3d250f1"
+    },
+    {
+     "paperId": "1e3aa619ffec13f676327259cb5a45ff1c734bfb"
+    },
+    {
+     "paperId": "e85a458ee283dc1bd0bbeb44e1774e0908add8fa"
+    },
+    {
+     "paperId": "ea23c15be1263f5ef639be66ce82892f96181ddc"
+    },
+    {
+     "paperId": "d480376f7b315aba50e4b214b4bd545b6d63fefb"
+    },
+    {
+     "paperId": "1c10df8351a6efee2b87b16d405d73ab373f210f"
+    },
+    {
+     "paperId": "445a5d47b0cc0958ab4d539c829fd8d4400ce8f3"
+    },
+    {
+     "paperId": "ae3de9d3289ddd2fddf91e42e70f2bb9af06b7d0"
+    },
+    {
+     "paperId": "db1e76043592fb01c9f31feaea7555244e91cdb9"
+    },
+    {
+     "paperId": "0d9ca76f2383712dc122ee59db2afa1485dac12d"
+    },
+    {
+     "paperId": "048ed2240412b684ff88ddf6aac7152d04e5d233"
+    },
+    {
+     "paperId": "1645e93f34ce34c0ff248a7349bf757a416c5312"
+    },
+    {
+     "paperId": "a10c6a221d214ef62209d8b6a90afdc14eb5efac"
+    },
+    {
+     "paperId": "fd4046310cf0f35e3e4c7b8501ea861e697baaf9"
+    },
+    {
+     "paperId": "1d603b03bb083a2c3e2e3b6f116cf196d637e6b6"
+    },
+    {
+     "paperId": "9c96800590c374257b9ffa3a1e89d90335bd0367"
+    },
+    {
+     "paperId": "07c99228a99fcaa08e338ab909a5fe92546843e0"
+    },
+    {
+     "paperId": "e32b9f87c1b49ef142200c1101d5b88d5856530c"
+    },
+    {
+     "paperId": "8545e249ab7a49f4a5abcfade395b90ffadb687a"
+    },
+    {
+     "paperId": "a9c5e23c5559bfc4d95dd166c1ed29fa026bbf2e"
+    },
+    {
+     "paperId": "8601cb23d63dba4a6d769308e3990def126eccdc"
+    },
+    {
+     "paperId": "cc26bd8f00e3440a3affc9586f4c480b70242e5e"
+    },
+    {
+     "paperId": "6330c7a67f27d390f593beb48d778ecbedd473de"
+    },
+    {
+     "paperId": "2080d30261ab4b13d66349fcfdf6c84d2f307c58"
+    },
+    {
+     "paperId": "59c4c85c0052a77ed599bb4636d8bd7139d7d5d7"
+    },
+    {
+     "paperId": "2a567ebd78939d0861d788f0fedff8d40ae62bf2"
+    },
+    {
+     "paperId": "1e83c20def5c84efa6d4a0d80aa3159f55cb9c3f"
+    },
+    {
+     "paperId": "682b9d2212258fd5edbfca589c86390c31a956b0"
+    },
+    {
+     "paperId": "5f2c39a99c93f40414af47351b431e2afb4e81b3"
+    },
+    {
+     "paperId": "95cd83603a0d2b6918a8e34a5637a8f382da96f5"
+    },
+    {
+     "paperId": "c9414b1fb2adaefd0f774e4a7b580d15b2116f84"
+    },
+    {
+     "paperId": "a4fba68413d64f48b4223c116cf57c4197bafb79"
+    },
+    {
+     "paperId": "f7e7e1b566dc1dec955bacc8ee216c182dc46245"
+    },
+    {
+     "paperId": "2ff694e20f492a7acf7fd0646c5e1576f0b3c901"
+    },
+    {
+     "paperId": "2f47a4c37c01d3ad4e6c4b074ff61468f1e976b8"
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": "df2b0e26d0599ce3e70df8a9da02e51594e0e992"
+    },
+    {
+     "paperId": null
+    }
+   ]
+  },
+  {
+   "paperId": "fb508a6bcd91c128f9d22f1e77d9645a0e9b94e5",
+   "externalIds": {
+    "ArXiv": "2611.14949",
+    "CorpusId": 295823049
+   },
+   "url": "https://www.semanticscholar.org/paper/fb508a6bcd91c128f9d22f1e77d9645a0e9b94e5",
+   "title": "RSI-PDEbench: A Benchmark for Self-Improving Agents in PDE Solving",
+   "year": 2026,
+   "citationCount": 1,
+   "openAccessPdf": {
+    "url": "",
+    "status": null,
+    "license": null,
+    "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2611.14949, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+   },
+   "publicationDate": "2026-11-11",
+   "authors": [
+    {
+     "authorId": "2195352476",
+     "name": "Bing-Hang Lu"
+    },
+    {
+     "authorId": "2328683663",
+     "name": "Lang Cao"
+    },
+    {
+     "authorId": "2348473003",
+     "name": "Chang-Hong Mou"
+    },
+    {
+     "authorId": "2308106471",
+     "name": "Yi-Ge Sun"
+    },
+    {
+     "authorId": "2348541789",
+     "name": "Cindy Xiangrui Kong"
+    },
+    {
+     "authorId": "2374200546",
+     "name": "Zhe-Yuan Deng"
+    },
+    {
+     "authorId": "2530977162",
+     "name": "Tian Yuan"
+    },
+    {
+     "authorId": "2385446371",
+     "name": "Bing Hu"
+    },
+    {
+     "authorId": "2190082448",
+     "name": "R. Zhang"
+    },
+    {
+     "authorId": "2530972002",
+     "name": "Na Lu"
+    },
+    {
+     "authorId": "2364827101",
+     "name": "Guang Lin"
+    }
+   ],
+   "references": [
+    {
+     "paperId": "781222883a8306b608949301ba4ea625cd94614b"
+    },
+    {
+     "paperId": "f6542c8ef9ee0a9f0a369221b590ffa7b7ef5736"
+    },
+    {
+     "paperId": "7cf8351bc69a2c356528cbfca441a304d425020a"
+    },
+    {
+     "paperId": "b59b78deac68ddf5d72f9e5b159aeb5072039916"
+    },
+    {
+     "paperId": "65562a54235cc41ad8708fee58d679a7ded91614"
+    },
+    {
+     "paperId": "398031f1cd88a1937535b8c185762566ffcbfa97"
+    },
+    {
+     "paperId": "3e3d3e5d779d5bb6e6429ae36c4ec379880e0d03"
+    },
+    {
+     "paperId": "7d60c9c62becb404e6e3fd4f3a1e9e5ec7c0e4bd"
+    },
+    {
+     "paperId": "5b328e8df1367f201de768d0bff5b8126b9dd698"
+    },
+    {
+     "paperId": "4017e1185f1da2eb5fa246faab959132296063c9"
+    },
+    {
+     "paperId": "7379138ce29e7cdbe79bb3c298460028c2d3ba89"
+    },
+    {
+     "paperId": "9c8f3b89ce3a7f49365b6f786b92a5fc20c962ac"
+    },
+    {
+     "paperId": "62601ba0db21df3e2b6b41efa807041fde3e82ec"
+    },
+    {
+     "paperId": "ed32e5bb11a9e5e2f03ea805782e8670a6e10efd"
+    },
+    {
+     "paperId": "78a31e6b7c12ab21dd4b2e355b68daa8a45f94cc"
+    },
+    {
+     "paperId": "fa5535c51b9baba67855a2b42261751220f226d8"
+    },
+    {
+     "paperId": "5dbd9f9fd231863dda17d9e3caff2edb99a113e2"
+    },
+    {
+     "paperId": "7c44b7fdcec2e517799f6c54f6ba42bf1a89d2e6"
+    },
+    {
+     "paperId": "c9537f656e7d9713fd4108ce7bf512290f48e562"
+    },
+    {
+     "paperId": "5bf3ea7b0825424c3c01e48e8fcd8215c950677e"
+    },
+    {
+     "paperId": "5c821763f76272b6deee95f9729107969ce0ae44"
+    },
+    {
+     "paperId": "1c3c531fc0fbe79f97f367ed3648de8467caeeaa"
+    },
+    {
+     "paperId": "860ba78f9789bbfc99c299b18558ca19430d8fea"
+    },
+    {
+     "paperId": "d32ba88571141ed0ebe7aeefbaa4ccaf8cda7be3"
+    },
+    {
+     "paperId": "94a5f96308729e31c1ffbc0f0618db87795092fe"
+    },
+    {
+     "paperId": "3fe940a1f121f083cb90c568fc6fa2951bb27dda"
+    },
+    {
+     "paperId": "1bd9d336afd10505cf2bb0c32854f16c0e7b3274"
+    },
+    {
+     "paperId": "3aaf6a2cbad5850ad81ab5c163599cb3d523436f"
+    },
+    {
+     "paperId": "0671fd553dd670a4e820553a974bc48040ba0819"
+    },
+    {
+     "paperId": "22db85f322225ee60af3d42912d6661b28ebb8d6"
+    },
+    {
+     "paperId": "b05f97e84e0867b63f6271cf5d42eacaa0d9e68e"
+    },
+    {
+     "paperId": "00ffcc997b0bcf0dbf60ff04c29d701919582a62"
+    },
+    {
+     "paperId": "2f7dc1ee85e9f6a97810c66016e09ffeed684f03"
+    },
+    {
+     "paperId": "d86084808994ac54ef4840ae65295f3c0ec4decd"
+    },
+    {
+     "paperId": "7e5cc3f813c30ed051f263cad17af1b07b58e8cc"
+    },
+    {
+     "paperId": "0acd117521ef5aafb09fed02ab415523b330b058"
+    },
+    {
+     "paperId": "5d150cec2775f9bc863760448f14104cc8f42368"
+    },
+    {
+     "paperId": "edf27bb5272ea6fe244deb3bbc8da0429bfe3ac5"
+    },
+    {
+     "paperId": "848e3ed9b9b14f648b63ea66cbf2a5663bd22fdd"
+    },
+    {
+     "paperId": null
+    }
+   ]
+  },
+  {
+   "paperId": "b2b8e0101b9c65d0b582ec30c5070a9bc12310d6",
+   "externalIds": {
+    "ArXiv": "2104.02754",
+    "DBLP": "journals/corr/abs-2104-02754",
+    "DOI": "10.1109/TPWRS.2021.3096469",
+    "CorpusId": 233169202
+   },
+   "url": "https://www.semanticscholar.org/paper/b2b8e0101b9c65d0b582ec30c5070a9bc12310d6",
+   "title": "Machine Learning-Driven Virtual Bidding with Electricity Market Efficiency Analysis",
+   "year": 2021,
+   "citationCount": 34,
+   "openAccessPdf": {
+    "url": "https://arxiv.org/pdf/2104.02754",
+    "status": "GREEN",
+    "license": null,
+    "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2104.02754, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+   },
+   "publicationDate": "2021-04-06",
+   "authors": [
+    {
+     "authorId": "2155507091",
+     "name": "Ying-Lun Li"
+    },
+    {
+     "authorId": "2159070",
+     "name": "Nan-Peng Yu"
+    },
+    {
+     "authorId": "145200778",
+     "name": "Wei Wang"
+    }
+   ],
+   "references": [
+    {
+     "paperId": "1d12e4b8d02f1db983f27a29b3f7c8e25e50e116"
+    },
+    {
+     "paperId": "979b493952b0c063fda00317a7ad3d600a290448"
+    },
+    {
+     "paperId": "a1d3bc41609f331e92fe202f99459776f314e9f9"
+    },
+    {
+     "paperId": "20d6dba50492e8b98291878bcfe793f9abf146bb"
+    },
+    {
+     "paperId": "722fb36463b95a683084f29cf1c49bee728d7247"
+    },
+    {
+     "paperId": "a3dc3851bfaa873e380e9151c77d79edbbcb6290"
+    },
+    {
+     "paperId": "2828700870c269bb68a457108e09236cd604a235"
+    },
+    {
+     "paperId": "3e98373b7c92a66e06726d65084f74bd0b317d94"
+    },
+    {
+     "paperId": "e617e114c55a2008583ff7eb8ed3d981a552e609"
+    },
+    {
+     "paperId": "24c9dfa7fb63a3163f0694180820a12c9b5d1633"
+    },
+    {
+     "paperId": "ec42da199a7d8143a6c6c66bdb387c73202ef9d9"
+    },
+    {
+     "paperId": "26bc9195c6343e4d7f434dd65b4ad67efe2be27a"
+    },
+    {
+     "paperId": "e0acbd314001d92bf959d61dcae7fb5b0ca5d3dc"
+    },
+    {
+     "paperId": "ef2c7c7e479c99369965d75b81f4fa4ae5ce9dde"
+    },
+    {
+     "paperId": "1c858f62945df1a0c20c3dee2f12e77bdf222812"
+    },
+    {
+     "paperId": "d9bfa695b9766729fe698c5fcb3167e8f2a9ec23"
+    },
+    {
+     "paperId": "b826ed0ed3f1068ef0862d395bec0144b9de5371"
+    },
+    {
+     "paperId": "3d9813300c90dd2c7e4090b72f24569fa5530e65"
+    },
+    {
+     "paperId": "1679beddda3a183714d380e944fe6bf586c083cd"
+    },
+    {
+     "paperId": "11540131eae85b2e11d53df7f1360eeb6476e7f4"
+    },
+    {
+     "paperId": "adee4315eb8ef0fcf4e610c3d041ed8a8869a495"
+    },
+    {
+     "paperId": "e52fb14e4beccc5e88a33c1fe5c7d6e780831ae1"
+    },
+    {
+     "paperId": "f2df9b048a18a389e245b91690d51a6017f99f84"
+    },
+    {
+     "paperId": "c046fb7889af19f14d8317e63e12ab9d274afb9d"
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": "1aae5bd4146e4abfc7141d86e123de4ef54a3d00"
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": "58444c142b6ea5c71a435cac7a0b4c66d6c68869"
+    }
+   ]
+  },
+  {
+   "paperId": "63df941d4c601df4c6862b3b599f3f93594840ee",
+   "externalIds": {
+    "ArXiv": "2302.09019",
+    "DOI": "10.1109/JPROC.2026.3756230",
+    "CorpusId": 258557397
+   },
+   "url": "https://www.semanticscholar.org/paper/63df941d4c601df4c6862b3b599f3f93594840ee",
+   "title": "Tensor Networks Meet Neural Networks: A Survey and Future Perspectives",
+   "year": 2023,
+   "citationCount": 48,
+   "openAccessPdf": {
+    "url": "",
+    "status": null,
+    "license": null,
+    "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2302.09019, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+   },
+   "publicationDate": "2023-01-22",
+   "authors": [
+    {
+     "authorId": "2109132520",
+     "name": "Mao-Lin Wang"
+    },
+    {
+     "authorId": "143749869",
+     "name": "Y. Pan"
+    },
+    {
+     "authorId": "1683510",
+     "name": "Zeng-Lin Xu"
+    },
+    {
+     "authorId": "2012447178",
+     "name": "Guangxi Li"
+    },
+    {
+     "authorId": "2046911289",
+     "name": "Xiangli Yang"
+    },
+    {
+     "authorId": "9368519",
+     "name": "D. Mandic"
+    },
+    {
+     "authorId": "145683892",
+     "name": "A. Cichocki"
+    }
+   ],
+   "references": [
+    {
+     "paperId": "c7759cb4e5626ea4a8fa65108e98302d83f6efd9"
+    },
+    {
+     "paperId": "38046b504a196386daf7d360d2ba41f487ae9517"
+    },
+    {
+     "paperId": "89b7615a0f3b6ad3636296d018b97ba16b8999f9"
+    },
+    {
+     "paperId": "5c9d14d8ee93a26c08499685d76f93abc260b546"
+    },
+    {
+     "paperId": "42ad46c37b6b85a8de7227a2f7e2e557b9b9fcd7"
+    },
+    {
+     "paperId": "b891db27f93a757171e8646bf681965f370dddc6"
+    },
+    {
+     "paperId": "418239130257d2cd0c200c1fc8e43e68bf4f2155"
+    },
+    {
+     "paperId": "b4f9e9130b29754c526c454ab54043b49bdd387d"
+    },
+    {
+     "paperId": "affa1473238bc7201df8eebb5863395163d5a44a"
+    },
+    {
+     "paperId": "5bc95e19815324a9a556b7f55c6b01e270819b69"
+    },
+    {
+     "paperId": "8c2aa1d1196102cbb1b16c017f8242c57e80d74b"
+    },
+    {
+     "paperId": "e04687c10d2721a549363e8c0f8cf4db755932f3"
+    },
+    {
+     "paperId": "784ef2e668a896d209072e4caa02b1135449e460"
+    },
+    {
+     "paperId": "07c6b69aca54ac2193e0ce90ec9f82c4acd30308"
+    },
+    {
+     "paperId": "ec85daf828d493f137755da8ff6a5e31d851d188"
+    },
+    {
+     "paperId": "faf998a6c993aa3259ca7208cae244bc9f5cc1b8"
+    },
+    {
+     "paperId": "72dd5a9659b940d39a6720e3272b2a91ee5eb018"
+    },
+    {
+     "paperId": "ec29f2eecd1ae07a4318398fba1fd76e2828c1f0"
+    },
+    {
+     "paperId": "5b5e72d1ce7193660120e2b5790be8939a80e1fd"
+    },
+    {
+     "paperId": "2a28867c42260b94f7f9b3e7c4da156825fc06ef"
+    },
+    {
+     "paperId": "c7f9706898bdfa3241601e075b1305649b174ff1"
+    },
+    {
+     "paperId": "8cd86c213953cf621efdd0301c0c6ec731a68432"
+    },
+    {
+     "paperId": "070530b3b57ff9a2f22c689289d36b07f307896d"
+    },
+    {
+     "paperId": "d399a56e9fae0cd2c0c3abf505b90c302a64b5d9"
+    },
+    {
+     "paperId": "6d86fe4dfd264390652ed5e1636c31ff6801c34f"
+    },
+    {
+     "paperId": "33f58cc3fe9d25119ff65f4ae0841605526c1475"
+    },
+    {
+     "paperId": "6c1c9f482d9464e20a9f0b8549aba65ccd8a41ed"
+    },
+    {
+     "paperId": "185cf761ecd71bca574020770ae8f72338281cad"
+    },
+    {
+     "paperId": "3b6a8bc70431e7f9fa080f338a4213aee89142dc"
+    },
+    {
+     "paperId": "22122fc26c64c8e2d95ffabc537962c1fb6b81a6"
+    },
+    {
+     "paperId": "ed6f15dae476d6d611a75e37cd2f0d1a736250cc"
+    },
+    {
+     "paperId": "1250d9ff108ae79c481ee2fc4c1f59f2817368ff"
+    },
+    {
+     "paperId": "4706711dc4e1e16424db9f454a1f3b092b972785"
+    },
+    {
+     "paperId": "6a1cfc648528415e1480941cd8bcf94f06ff5d23"
+    },
+    {
+     "paperId": "1d06b4c0a13cb1290bab5dd6bbe739f00a31740b"
+    },
+    {
+     "paperId": "ad02ebac21ac53278735984e8c115e40a29c3aa0"
+    },
+    {
+     "paperId": "1cb76c00f90cd3aa04ed7b56aa3657231f92f88c"
+    },
+    {
+     "paperId": "b6f671a62a5300d5b673cfba1d9edbc063b1e46e"
+    },
+    {
+     "paperId": "68d0fbb1b7f5a3bcf8dbacf638bdf8c797620644"
+    },
+    {
+     "paperId": "1a9e0827436c6e682e73b4080bf8bde0f7233b54"
+    },
+    {
+     "paperId": "a1bcf68d6ed2fec1ecaf16b67f2d19bc20c00ee6"
+    },
+    {
+     "paperId": "96d6174457fe7209dba769675b877697439736a8"
+    },
+    {
+     "paperId": "5d343ef364705045bb5def6c4cb138bb6cec1b3b"
+    },
+    {
+     "paperId": "c85268696fe1435605ae66a18653cfdcf8153753"
+    },
+    {
+     "paperId": "317bad11d7207183c1538db511c3592297e364e5"
+    },
+    {
+     "paperId": "5fc1a3a49e8f1d106118b69d1d6be3b6caa23da0"
+    },
+    {
+     "paperId": "71b2230093380f9bdbf958510ca88c513ba5849c"
+    },
+    {
+     "paperId": "22e2a3344e959e5cdd2f0ec10b03a85d02121a9d"
+    },
+    {
+     "paperId": "4fad9d7ddb684439bd7241954c307abf1cf3d5de"
+    },
+    {
+     "paperId": "5bb4d87b345bae17087817e9ee85cc693271c57f"
+    },
+    {
+     "paperId": "104b0bb1da562d53cbda87aec79ef6a2827d191a"
+    },
+    {
+     "paperId": "204a503d063082d58b409405496cee3471054b86"
+    },
+    {
+     "paperId": "ec84acbad0756837d93a8bc0b1f8d32162b63765"
+    },
+    {
+     "paperId": "ec3f2d4d2fd417ad243f2c321bc84e0bedf25df5"
+    },
+    {
+     "paperId": "cf59882f25cacb1b688388ca46e6d306dd9fbd41"
+    },
+    {
+     "paperId": "2490b6150be4abb45b63e81f84e890f2718cec6c"
+    },
+    {
+     "paperId": "a3f306340bbff2f087a378fc0c35d3b641dc03c3"
+    },
+    {
+     "paperId": "e7d70053b6b98e021024859b592f8509c79f4642"
+    },
+    {
+     "paperId": "7c25adf2ddb35df05a61c697da97efb8583d77df"
+    },
+    {
+     "paperId": "7ac57c5cd8b00f48226f3f2a018a1fa78ff48676"
+    },
+    {
+     "paperId": "4aeb203081f18909339f883a6098cf079b9532d7"
+    },
+    {
+     "paperId": "fab4b73b79efa114942d261bbd117b9fa7bc03fa"
+    },
+    {
+     "paperId": "163b4d6a79a5b19af88b8585456363340d9efd04"
+    },
+    {
+     "paperId": "173d52d4483387b5d8ea0e9aab3a529ade78104c"
+    },
+    {
+     "paperId": "fc2f87333527ea30f9bdf7391572509c2a6f79c3"
+    },
+    {
+     "paperId": "d46aa24ff53532f5e8422d4d7bdc82f221c0f51f"
+    },
+    {
+     "paperId": "fa25471f5b4763c214661b80ce9ad08f58f89b4a"
+    },
+    {
+     "paperId": "96822fef3b1f636ab28163d4cec315b7bb1b81e5"
+    },
+    {
+     "paperId": "4f1fad2a0aed0ffc435ef031ba31214f2ee65ca9"
+    },
+    {
+     "paperId": "e835e50b4c067cec7457332ec119994fb1a26422"
+    },
+    {
+     "paperId": "7844d8e8c19c16a4478d1b2b952c78c52a282b75"
+    },
+    {
+     "paperId": "ba7c8351792aea5cc234ad219301a762136889c1"
+    },
+    {
+     "paperId": "442ab95eb9cfbc03bb17a27b52313b5d25eaa738"
+    },
+    {
+     "paperId": "cf7e7643c356dfbd05b6b44b33bd556f8ef79557"
+    },
+    {
+     "paperId": "04f0c8f4f36c8c4ded756c582cf897be8e38d53f"
+    },
+    {
+     "paperId": "7a127950205ba71a95996dc45b068933867950bc"
+    },
+    {
+     "paperId": "6a1c9c8993444877bc9abfa7f49aab00a81804cc"
+    },
+    {
+     "paperId": "d151ced8700d84a2efe411a234a4cb2c595e8ca9"
+    },
+    {
+     "paperId": "7d15e198ae73bf10db0dd6a6bdd149443c7b5dc5"
+    },
+    {
+     "paperId": "b4a9f7bbcc133f724959d3933f3294f4b913a0b8"
+    },
+    {
+     "paperId": "01813d06675d364fe16e4c9075a2a08929d08220"
+    },
+    {
+     "paperId": "1dc31f3fc6ee135f274ffd0f9c9e2ae849a6b7bd"
+    },
+    {
+     "paperId": "d57d610eb3327781004c202eb7c1e8f9515f44e1"
+    },
+    {
+     "paperId": "0a49d7be35018c4ba66c12d0058a73a67e9e403b"
+    },
+    {
+     "paperId": "181637cbb0ee4f2bdfc599b7ce8183b26ba7da43"
+    },
+    {
+     "paperId": "6f671493afa201970f0f19201c420c05edccfb87"
+    },
+    {
+     "paperId": "05d70085d1b580b2369942410ae77c48d1eeacca"
+    },
+    {
+     "paperId": "d1f8bc0459305770b49d82d4e35d68b0e5f18c8f"
+    },
+    {
+     "paperId": "52c235b364fb4d59cadd6cb6713053b593a2f7a3"
+    },
+    {
+     "paperId": "87db26e4fffa565f9e5894f5b2fd8654547844c7"
+    },
+    {
+     "paperId": "6493926b11961d7dd5d5504a59eff83b6fd4b1d6"
+    },
+    {
+     "paperId": "9f66950ce2d894d2e59df9450c99d84b32eefcdc"
+    },
+    {
+     "paperId": "053ff65430679b649115e8927e0317ae3f6fcebb"
+    },
+    {
+     "paperId": "1d48b9fdf65951523a0e690759ad7f37584f4291"
+    },
+    {
+     "paperId": "c33b4db3d4fce09235672810521dd96576404d3b"
+    },
+    {
+     "paperId": "05a330faac14f7c8781d9118da3cd3a2dc370cd5"
+    },
+    {
+     "paperId": "3f68d1dd1055483fcad12b4924d255fda5ab622d"
+    },
+    {
+     "paperId": "e322030712d88accf303b1f84340e93bb98298cc"
+    },
+    {
+     "paperId": "4f6e34f817b9fd4ba8ec6630bcc69343f47bde5c"
+    },
+    {
+     "paperId": "fad7e4d80e601e3e80abf06cbd06fe9cca62c26f"
+    },
+    {
+     "paperId": "16d6005d8fc75d51264a784f4f94c0331e0a699b"
+    },
+    {
+     "paperId": "ef1d49eaf8784d40f6785ee8a085f71403f1cb86"
+    },
+    {
+     "paperId": "7a49beff86a855f237f96ae3f0aefc9780cb31be"
+    },
+    {
+     "paperId": "d19942cda7fd5e25b789c07c4cbc86b21b4c6c75"
+    },
+    {
+     "paperId": "63e60bdd1c4555b4bdb82d87c0bc19ede005ab53"
+    },
+    {
+     "paperId": "6296aa7cab06eaf058f7291040b320b5a83c0091"
+    },
+    {
+     "paperId": "6c35662f894932d9c828e0603ff348040669094a"
+    },
+    {
+     "paperId": "0b40e87b00ebf7c2abb7c2465350d3e9fc2c3250"
+    },
+    {
+     "paperId": "da0a8bc4c1014498acbbe5868f38cf1a8b7c2281"
+    },
+    {
+     "paperId": "dc32a984b651256a8ec282be52310e6bd33d9815"
+    },
+    {
+     "paperId": "58ed7613df5b9f5a425e31bcbecb885e4d2d18c6"
+    },
+    {
+     "paperId": "e89804a4d2611450893a001c5ab5dcf8b5ad2b3a"
+    },
+    {
+     "paperId": "db88a97c8fe011f3069f5f3e48ce297680a751ab"
+    },
+    {
+     "paperId": "7698c87242124520a5ced13f1589d7a775a4df19"
+    },
+    {
+     "paperId": "4ec9edd7b2e3eb9b93ed131e1753bd403e2354f8"
+    },
+    {
+     "paperId": "2bae6de96fccfe7f5e66bf2ff91613334726c8af"
+    },
+    {
+     "paperId": "b5c3fc0f8f2e160edec424e2990fd4d75f8e5a87"
+    },
+    {
+     "paperId": "fc9c3cc13c52b51e6d744d2947c0290f21cddaf9"
+    },
+    {
+     "paperId": "89b9f10eee6860e7bfe4d9f4e163767fab69f5e6"
+    },
+    {
+     "paperId": "9f43c2923fd7f28a458e4d2f5b63008d1d43e654"
+    },
+    {
+     "paperId": "686751f137adbd7a7177f16cdb1f8f379aec94e3"
+    },
+    {
+     "paperId": "9c04b449749108271d6bd8aca0b7e43612f00fb1"
+    },
+    {
+     "paperId": "e9cc101e1fcb7871b4805c35b40b8135c2e52da8"
+    },
+    {
+     "paperId": "adebb037521cf2b49208098f4179dd3ed635ccab"
+    },
+    {
+     "paperId": "268d347e8a55b5eb82fb5e7d2f800e33c75ab18a"
+    },
+    {
+     "paperId": "0be032a81fda05ebb7b6da552f5efa6147563ebf"
+    },
+    {
+     "paperId": "36f075e26a188421ed6443ac7d55612845a1511c"
+    },
+    {
+     "paperId": "94ec6f3aab4daca9f62b1bfc1c952f0e4d5e60bb"
+    },
+    {
+     "paperId": "32a1c0c4158561e7446f80097db882c3873ca9de"
+    },
+    {
+     "paperId": "1e58dcbfd8683a98072330875ed44e0747733623"
+    },
+    {
+     "paperId": "56e0e1913b17031784cea7fe76e24debb429dce0"
+    },
+    {
+     "paperId": "2971da6c178e44ee9ce2024897fa4c46d639e8fa"
+    },
+    {
+     "paperId": "6f3ab94619a96f16a9654c684469513293aaf702"
+    },
+    {
+     "paperId": "88a7a1ad4a26b985a0ef425e7ee00077a2135b03"
+    },
+    {
+     "paperId": "ee0c1cefb180f408ef3765657bff06d31d325832"
+    },
+    {
+     "paperId": "7a24594a1bc9109624ae3bd06e642c00f35ad097"
+    },
+    {
+     "paperId": "b8a9abc10693c52703c8e7ef25b2d08f36bd163b"
+    },
+    {
+     "paperId": "caa31faab39d34ecbb8100911640dfaec76f9ee9"
+    },
+    {
+     "paperId": "7b7670279f897ee5842a6c29c723ed3069378b96"
+    },
+    {
+     "paperId": "3d642651862bc7b22096202224deaaec1cd6e329"
+    },
+    {
+     "paperId": "0e346811d870f5090077d99c9b135a53bc196de8"
+    },
+    {
+     "paperId": "b971ca3edd2916bc260de2dc9c2212899555a7e4"
+    },
+    {
+     "paperId": "b6abadc1f176ed756b1118428d70f1e52414d45b"
+    },
+    {
+     "paperId": "7d32ff65fb0e144ffdfc12540a0207c60f38df9c"
+    },
+    {
+     "paperId": "540eb9df43245604304b15073328207160774a33"
+    },
+    {
+     "paperId": "27c01e50cfa4babe33d4d70b2bef048ed2eee327"
+    },
+    {
+     "paperId": "76102ed76bb0b0315dc931b5892a8f5dfb17d8a7"
+    },
+    {
+     "paperId": "56f5c7dfc54b04a4a518497ec41c5d7070cc276c"
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": "b8bbda9bc5e0861a64a54057af7f6a88b49498c7"
+    },
+    {
+     "paperId": "bf3941a000322c35247edd5f72101c4317c90bf9"
+    },
+    {
+     "paperId": "27cb0b42e0573c4891ae2ca444776dee57bfe2ac"
+    },
+    {
+     "paperId": "0cbf97173391b0430140117027edcaf1a37968c7"
+    },
+    {
+     "paperId": "a82ee071522a7f8e8debd86d819fad8493dc981d"
+    },
+    {
+     "paperId": "e3b41424637d716f63ade41390ff4b969853d049"
+    },
+    {
+     "paperId": "0eb71a7262fe1726c5096380f3569878f2a8aaa7"
+    },
+    {
+     "paperId": "955bd3ded28d7aa08c3302dc49cf7b6de138de63"
+    },
+    {
+     "paperId": "62dc8ddb4907db4b889c5e93673d9b3c189d1f25"
+    },
+    {
+     "paperId": "638e41912f314c74436205aa8d332dca963ab1dc"
+    },
+    {
+     "paperId": "7ebcd7b91820d4793549219a0a936591691ddf5c"
+    },
+    {
+     "paperId": "cedd59336cfd80ef9d81694b1627aa8fb6c951ba"
+    },
+    {
+     "paperId": "a6f4917d043494d2ebaebe6b65cb35e6a07fda41"
+    },
+    {
+     "paperId": "86284d298539db8dc499a99dcd2b633b035dc713"
+    },
+    {
+     "paperId": "f2e8bac1c14a828a6de0d0de4463fbf2df819b8e"
+    },
+    {
+     "paperId": "9269eca8b9bf244e45b186936f821d05b36d8b2a"
+    },
+    {
+     "paperId": "640067af10adc1178838a0bad6a9b5df5ec7ce0b"
+    },
+    {
+     "paperId": "5d62020f130a7a83f770d5264195c4c1d5fb2c39"
+    },
+    {
+     "paperId": "b03c510f8e05833fbce212d95158f105dc9f79fd"
+    },
+    {
+     "paperId": "2b98e73641437e8a5bd67fb2a72318caea841a2a"
+    },
+    {
+     "paperId": "2387414bf7163b7c65cfbe68ac551f053a40799b"
+    },
+    {
+     "paperId": "fa744ef316f58139506f36bb3504ba5b27301918"
+    },
+    {
+     "paperId": "324a797799f87a1d100d38230974b7a0cb03c007"
+    },
+    {
+     "paperId": "d3f433a86869a3ea6558ab7cd4145ac1da0d6414"
+    },
+    {
+     "paperId": "ea5dd6a3d8f210d05e53a7b6fa5e16f1b115f693"
+    },
+    {
+     "paperId": "ea920ba370f7cba61c54a49abf5fb98ac95575d9"
+    },
+    {
+     "paperId": "96f8167d0917453b6901f5681fd2c9f350470154"
+    },
+    {
+     "paperId": "23b7d6a9fce5732ca5c5e11a3f42e17860ef05ad"
+    },
+    {
+     "paperId": "1f33dcdbd32da14b046a0586dbb559b841d0aea4"
+    },
+    {
+     "paperId": "4d1843a07983e35273530a99eab6e357b7669f22"
+    },
+    {
+     "paperId": "547cfa6dc03d2ad07d12b7555134b7efc337359d"
+    },
+    {
+     "paperId": "a68847458c408c9d69f1d45724a19e2398ac9102"
+    },
+    {
+     "paperId": "6aa80b8e4065935ecb318b5d92b8f7b8e7c273cb"
+    },
+    {
+     "paperId": "f53bba60c9c9f416b5166ee4d16d3ec6f5f54059"
+    },
+    {
+     "paperId": "fdbb9d943f85f864dba1d1d7adc6965883b38e58"
+    },
+    {
+     "paperId": "fa786458c13693743574bee48aa1755470a1117c"
+    },
+    {
+     "paperId": "0d561d8b0a11cba249e40b8d42a1d671aca7b372"
+    },
+    {
+     "paperId": "f6abfcf5bbe05794086a2fe51e0419f25cdf76db"
+    },
+    {
+     "paperId": "7d713df029353ab1adb15e4b68bb02e96aba1c27"
+    },
+    {
+     "paperId": "89213307256d538942fab6b4ac7ab0dee6936582"
+    },
+    {
+     "paperId": "85653b72209fbf6cb0b9d4f5da2be4d35678ec73"
+    },
+    {
+     "paperId": "9053612c71d1087fb6b65ca9840c5a6c36a3be30"
+    },
+    {
+     "paperId": "74aeca09284f0941a9c7e7ace0af1cabf0795156"
+    },
+    {
+     "paperId": "5a4a50f6155e8cb7ee95772194f696a4a1aff0b4"
+    },
+    {
+     "paperId": "fe8db65fe5d94de49777388e40b7951fbea636cf"
+    },
+    {
+     "paperId": "615c9566151cf95f2d5c47b44d30ce94dda10302"
+    },
+    {
+     "paperId": "c3e157baa24c970eb3489ed845deca40b8a302af"
+    },
+    {
+     "paperId": "8efc2a0b99445d1a754212a6c82377984181e30e"
+    },
+    {
+     "paperId": "d461aff2178864936183a08c2ab96c05bd68fedd"
+    },
+    {
+     "paperId": "b88aff3b7bb19035ed3e420ff3cbc50bf9fe2df5"
+    },
+    {
+     "paperId": "d76900b0a0b0ad381db20efd0f0cfff54d338d08"
+    },
+    {
+     "paperId": "161525a2b5fab3a4d50be5241b69491edb2d6ca7"
+    },
+    {
+     "paperId": "9f4882e8307abbc3e314dc5f141e88125df3fcf7"
+    },
+    {
+     "paperId": "9ab021f8def87ecc9b8b078821cf87a733543bf4"
+    },
+    {
+     "paperId": "5ed4617d39833a8dd8e931282ca2fcee136db634"
+    },
+    {
+     "paperId": "f9e6a23c99146b32bcdf16f77f0eaec9a1e174a6"
+    },
+    {
+     "paperId": "0636fd73d5c3899335cdca7976ae673cc17298e6"
+    },
+    {
+     "paperId": "18817d774f99ff770967d0423afda314f3def6dd"
+    },
+    {
+     "paperId": "27f9b91bd7c70a99f578c8a5cb52d37e4123da47"
+    },
+    {
+     "paperId": "2db62ac8bc735133f746cc10439f419abf3b3a2c"
+    },
+    {
+     "paperId": "5a96f2bfa2deae2bc35b250251d5fbe82ef4932b"
+    },
+    {
+     "paperId": "204e3073870fae3d05bcbc2f6a8e263d9b72e776"
+    },
+    {
+     "paperId": "a36f7d5d8f724168e534925edff97b3680e545c9"
+    },
+    {
+     "paperId": "33fc100fa2a003ae068e7db503576591aa521c01"
+    },
+    {
+     "paperId": "ba3971f737618edc9e697357ce99d9a07023267d"
+    },
+    {
+     "paperId": "38037009ddf578d87883e939f986271389e8d14e"
+    },
+    {
+     "paperId": "fe466e84fa2e838adc3c37ee327cd68004ae08fe"
+    },
+    {
+     "paperId": "03115fbcd308d1aa6eba1b9459c7511a4f98ab0c"
+    },
+    {
+     "paperId": "f96719c68a5282199b4f078cffa347bd539fd4ae"
+    },
+    {
+     "paperId": "3099ea102288a26bb0ac64f039a9941a8cf87a56"
+    },
+    {
+     "paperId": "44a8a6cae650cce2dbdefd5578b05315778222ce"
+    },
+    {
+     "paperId": "a6fef961280c37d543048e585b9aede776acc617"
+    },
+    {
+     "paperId": "28d2503b0f86dd3947bf745efdd609dee7975cd8"
+    },
+    {
+     "paperId": "c9648656af140d5b412011de8420f39d3dec3c48"
+    },
+    {
+     "paperId": "0033fabb9f9dad4bdaa81470593601d9506d2812"
+    },
+    {
+     "paperId": "5694e46284460a648fe29117cbc55f6c9be3fa3c"
+    },
+    {
+     "paperId": "6b8b2075319accc23fef43e4cf76bc3682189d82"
+    },
+    {
+     "paperId": "eed9fa4483cab37eacd59db0fac4b1441431ee85"
+    },
+    {
+     "paperId": "37e5ef2394edfd499c63b3847f92f495b66d798e"
+    },
+    {
+     "paperId": "8222b8e59b497a785c5bc7cbd63379af458da42e"
+    },
+    {
+     "paperId": "12f7de07f9b00315418e381b2bd797d21f12b419"
+    },
+    {
+     "paperId": "468a80bcd4ff9b3f47beb9145ff81140777bb3f3"
+    },
+    {
+     "paperId": "dcb099d10ffd772728db5991ef8c8ecdddbdd6f9"
+    },
+    {
+     "paperId": "7db73b56ca014d44b925ed6ad6d1fe18a774ecd1"
+    },
+    {
+     "paperId": "f6a91c288be6bb1b61af502a111ad63b5b7abb57"
+    },
+    {
+     "paperId": "2c03df8b48bf3fa39054345bafabfeff15bfd11d"
+    },
+    {
+     "paperId": "3e13f24b4a8088d83f16e63cba5e3463701148ec"
+    },
+    {
+     "paperId": "62df84d6a4d26f95e4714796c2337c9848cc13b5"
+    },
+    {
+     "paperId": "4ca3b996d888d7178dbbf9855bb2ab253bdfa43d"
+    },
+    {
+     "paperId": "e6f2f3a5cc7c7213835b9aede15715b5830520e1"
+    },
+    {
+     "paperId": "325e51cdb065666f3c9e21e70a823bbe33fefae7"
+    },
+    {
+     "paperId": "cd1032ddfc32d943c2f0d4b3b5030157a5a82037"
+    },
+    {
+     "paperId": "2aca01aa1d0a6083986dcd4614b1d0733028dcc2"
+    },
+    {
+     "paperId": "97ad70a9fa3f99adf18030e5e38ebe3d90daa2db"
+    },
+    {
+     "paperId": "d6f2f611da110b5b5061731be3fc4c7f45d8ee23"
+    },
+    {
+     "paperId": "16bdf95f43fa2874a2b7a0de8dfec53930c15e82"
+    },
+    {
+     "paperId": "019cf979a8b54d411d5d540e5d2756e5f8070c7a"
+    },
+    {
+     "paperId": "5333597fc7afe7b305406549bd5f5906930be416"
+    },
+    {
+     "paperId": "62e348e26976c3ef77909b9af9788ebc2509009a"
+    },
+    {
+     "paperId": "e15cf50aa89fee8535703b9f9512fca5bfc43327"
+    },
+    {
+     "paperId": "eb42cf88027de515750f230b23b1a057dc782108"
+    },
+    {
+     "paperId": "e74f9b7f8eec6ba4704c206b93bc8079af3da4bd"
+    },
+    {
+     "paperId": "0aadfbc43e31a807a7bce67ed7586cf0e73ef78a"
+    },
+    {
+     "paperId": "cd293c1092d9f88a146ba0b148acd8df117ceb7e"
+    },
+    {
+     "paperId": "13d03f6d7085e60352d474e6b0a61dc29c2d0e48"
+    },
+    {
+     "paperId": "e5ae8ab688051931b4814f6d32b18391f8d1fa8d"
+    },
+    {
+     "paperId": "b62e8bdef1af2d4d4dd6b659a49def5b185ab8cd"
+    },
+    {
+     "paperId": "fe9967e2a5367959ce56e8acccdfae775fde354d"
+    },
+    {
+     "paperId": "c83c9b03a171c96c18fe74dae8e7000c279c7401"
+    },
+    {
+     "paperId": "1a2a770d23b4a171fa81de62a78a3deb0588f238"
+    },
+    {
+     "paperId": "af1f873c29d1dc5e506903e8455979872909a00b"
+    },
+    {
+     "paperId": "b2d55862127bd73e42f9c1e39e01fe6e9c81beb8"
+    },
+    {
+     "paperId": "2e62603a02f10b553f959a70799298fdcf11383e"
+    },
+    {
+     "paperId": "52e6d05ec8e2316b825a8fad2977f82d4140d8fe"
+    },
+    {
+     "paperId": "e603dbdf275ce8c4d2aaf1c137b557b96a555209"
+    },
+    {
+     "paperId": "3c34ef2007ffdfd08b227d9219481e5b2b18f0d0"
+    },
+    {
+     "paperId": "abd1c342495432171beb7ca8fd9551ef13cbd0ff"
+    },
+    {
+     "paperId": "e04d9dc88cbd17bfb7701883fa932aaed265ea8e"
+    },
+    {
+     "paperId": "cb45e9217fe323fbc199d820e7735488fca2a9b3"
+    },
+    {
+     "paperId": "0cbeb3cce2947fec2f790b1a28fd182640251b4e"
+    },
+    {
+     "paperId": "6ff0ab1e9064dba97bb8e5ae0b0f1110b5565e06"
+    },
+    {
+     "paperId": "f2ea68a6a8f824f5b34f39700601fa0d6168b1b0"
+    },
+    {
+     "paperId": "cef52bea3f13b20d6a31391034b0fccec71c6781"
+    },
+    {
+     "paperId": "df93596d4ed71d2863532c063c4c693711216abf"
+    },
+    {
+     "paperId": "84f436f75e613f593964f77c9ea1e63bfbc91af3"
+    },
+    {
+     "paperId": "ea9d2a2b4ce11aaf85136840c65f3bc9c03ab649"
+    },
+    {
+     "paperId": "87e43e9eba01a4eb03436c9946bf6aa031a5d5af"
+    },
+    {
+     "paperId": "dd063265f68dcb5bc223c75de2d7888b0326103f"
+    },
+    {
+     "paperId": "abf8552208d52de45fdaa551b3b8fe69bea5cea8"
+    },
+    {
+     "paperId": "f88ebc87ae7ebd91854789510908b13984ec4c9d"
+    },
+    {
+     "paperId": "7408cbc870e4006b3fa93fe46dbb767d730d10bb"
+    },
+    {
+     "paperId": "1e9d3284973d2a09011b06f3ba9be722e7ce2f66"
+    },
+    {
+     "paperId": "30231388ab1cffb902e02be078078b376cf02324"
+    },
+    {
+     "paperId": "a02eccd3e697959d8c94a459695b4764605e32b4"
+    },
+    {
+     "paperId": "6e9ee9b193b0551070d76b2374b56f5e4ad048e7"
+    },
+    {
+     "paperId": "c124eb2d904b7135b61c570a4e6ab16f5c59b315"
+    },
+    {
+     "paperId": "6179b2232c635008fed0f5ea0c8c5c82ccd1bdda"
+    },
+    {
+     "paperId": "274bc40268671fa3fff54d2ef89454b13fb026da"
+    },
+    {
+     "paperId": "2e9d221c206e9503ceb452302d68d10e293f2a10"
+    },
+    {
+     "paperId": "07d98822d94f0e09c3b4da7d05c9c64ba06ca6d2"
+    },
+    {
+     "paperId": "16b6fb3e3e0e90ec279a84257e7d3d0797db4c23"
+    },
+    {
+     "paperId": "2273d9829cdf7fc9d3be3cbecb961c7a6e4a34ea"
+    },
+    {
+     "paperId": "052b1d8ce63b07fec3de9dbb583772d860b7c769"
+    },
+    {
+     "paperId": "cacb9e856c251cc7bccb920fcaa08e981cea8ed0"
+    },
+    {
+     "paperId": "98b4d4e24aab57ab4e1124ff8106909050645cfa"
+    },
+    {
+     "paperId": "97866fe5254f219c64cba4a2f8e3efc7863768e2"
+    },
+    {
+     "paperId": "757cb62e3d1c0643c9f83bf57d45e427bd76e235"
+    },
+    {
+     "paperId": "6661789de63b3cebe2eafdd7e9e7a316ad1f0b8f"
+    },
+    {
+     "paperId": "5391794b778d2429603cc4d7397593ee725ed8ed"
+    },
+    {
+     "paperId": "bf76cb3bd7a54c60138f9523ffb462a486c4807b"
+    },
+    {
+     "paperId": "5b6fdb2aea424d02c141da81d62b04d739d62b96"
+    },
+    {
+     "paperId": "5522972cdcf4696c047a9adc3dd2b94a76bfe2a9"
+    },
+    {
+     "paperId": "c28b9660b4aa235f2f6c7057b96a956059c6eb03"
+    },
+    {
+     "paperId": "af67be0fff8d087a0d8554b6e8998ab12409bbda"
+    },
+    {
+     "paperId": "76fdaaf4211fe8eaf8881bfa2d361d2d1f84c394"
+    },
+    {
+     "paperId": "1c939d9726eff12d8cf305c85d875d9fb0caf840"
+    },
+    {
+     "paperId": "1c7825a8cf4dabc866a6e5b0a88cff37f1d123d4"
+    },
+    {
+     "paperId": "98d8ec1649d1a3989b026464b3da38bfa13723da"
+    },
+    {
+     "paperId": "12729c57a7cb52aab6c0eb9f8391e9014f05e256"
+    },
+    {
+     "paperId": "ef4f5a50837a7c1b3e87b9300ffc7ba00d461a0f"
+    },
+    {
+     "paperId": "62df0b18ab0bd1bd95753528bba6740d2f57b324"
+    },
+    {
+     "paperId": "b939a2b7413020d24e991102c76b5e3d9b91798d"
+    },
+    {
+     "paperId": "df2b0e26d0599ce3e70df8a9da02e51594e0e992"
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": "4f8d648c52edf74e41b0996128aa536e13cc7e82"
+    },
+    {
+     "paperId": "88332ba4348a5c5fc5a97ceeeff19ba937611d2d"
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": "ce9a6fda9e013e61ce681f299ca963528146fc57"
+    },
+    {
+     "paperId": "3103bbd932495a035dcc655044c511d85305a137"
+    },
+    {
+     "paperId": "e95d3934e51107da7610acd0b1bcb6551671f9f1"
+    },
+    {
+     "paperId": "b665b9cc77bd565164c762cb83dbd0f2e3e80f8a"
+    },
+    {
+     "paperId": "7fc604e1a3e45cd2d2742f96d62741930a363efa"
+    },
+    {
+     "paperId": "70f6dabf37af43c149375503150e8ac23a71b54e"
+    },
+    {
+     "paperId": "c5b28cae82b14417f1250e58bb241367248e827d"
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": "fc4292b7655ce54837d6f19fb1d07dab03a7ee7d"
+    },
+    {
+     "paperId": "54060e7272e1711e9b2ade2dd169628a657620a3"
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": null
+    },
+    {
+     "paperId": null
+    }
+   ]
+  }
+ ]
+}

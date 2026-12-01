@@ -1,5 +1,5 @@
 # MCP Server Dependencies
-mcp>=1.0.0
+mcp>=1.0.0,<2  # mcp 2.x removed the Server.list_tools() decorator API mcp_server.py uses
 neo4j>=5.0.0
 python-dotenv>=1.0.0
 pandas>=2.0.0

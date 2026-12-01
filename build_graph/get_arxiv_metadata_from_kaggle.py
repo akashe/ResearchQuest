@@ -3,7 +3,6 @@ import pandas as pd
 from datetime import datetime, timedelta
 import argparse
 import os
-import pdb
 
 # Relevant categories for machine learning-related papers
 RELEVANT_CATEGORIES = {"cs.CV", "cs.AI", "cs.LG", "cs.CL", "cs.NE", "stat.ML", "cs.IR"}
@@ -50,8 +49,8 @@ def load_existing_ids(filepath):
     """Load existing paper IDs from a pickle file."""
     if os.path.exists(filepath):
         df = pd.read_pickle(filepath)
-        return set(df['id']),df
-    return set(), _
+        return set(df['id']), df
+    return set(), pd.DataFrame()
 
 def process_and_filter_new_data(filepath, existing_ids, relevant_categories, years):
     """Load and filter JSON data simultaneously, processing only new entries."""

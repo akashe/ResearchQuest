@@ -1,0 +1,718 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" 
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+    <responseDate>2026-12-01T14:21:30Z</responseDate>
+                <request verb="ListRecords" metadataPrefix="arXiv" from="2026-11-26" until="2026-11-26" set="cs">http://oaipmh.arxiv.org/oai</request>
+
+
+    <ListRecords>
+<record>
+                <header>
+        <identifier>oai:arXiv.org:2611.01335</identifier>
+        <datestamp>2026-11-26</datestamp>
+            <setSpec>cs:cs:LG</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2611.01335</id>
+        <created>2026-11-25</created>
+            <updated>2026-11-26</updated>
+        <authors>
+                <author>
+                    <keyname>Bolshim</keyname>
+                        <forenames>Maxim</forenames>
+                </author>
+                <author>
+                    <keyname>Kugaevskikh</keyname>
+                        <forenames>Alexander</forenames>
+                </author>
+        </authors>
+        <title>When does off-block Hessian curvature help an optimization step?</title>
+            <categories>cs.LG</categories>
+            <comments>37 pages, 6 figures, 21 tables, including appendices. Revised title, abstract and exposition; experimental results unchanged</comments>
+            <msc-class>65K10, 68T05</msc-class>
+            <acm-class>I.2.6; G.1.6; I.5.1</acm-class>
+            <license>http://creativecommons.org/licenses/by-nc-sa/4.0/</license>
+            <abstract>Testing an off-block Hessian correction alone can discard a step that lowers minibatch loss. We measure both the missed improvement and the gain from rescaling the remaining correction. A reference based on diagonal-block norms distinguishes changes in the diagonal profile during training from changes in relative off-block mass. This reference sharply bounds the off-block fraction for positive semidefinite matrices. Regrouping fixed ResNet-18 weights from stages to layers takes the estimated fraction from below to above its partition-specific bound in all six CIFAR-100 comparisons under a conditional probe screen. At nine ResNet-50 checkpoints on Stanford Cars, we measure the off-block contribution to the linearized gradient change along a K-FAC step. At four base-step endpoints, predicted and measured slopes along the original correction have opposite signs. Each subspace draw (two per checkpoint) supplies one Hessian-informed map for the off-block residual, the remainder and their sum. At unit scale before acceptance, the off-block correction alone worsens the base in 17/18 comparisons; the combination beats the remainder in ten, including nine of those 17. At one checkpoint only the combination improves on the base in both draws. Matching correction norms reverses seven of the ten preferences, including both at that checkpoint.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+<record>
+                <header>
+        <identifier>oai:arXiv.org:2611.02857</identifier>
+        <datestamp>2026-11-26</datestamp>
+            <setSpec>cs:cs:CV</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2611.02857</id>
+        <created>2026-11-24</created>
+            <updated>2026-11-26</updated>
+        <authors>
+                <author>
+                    <keyname>Kwak</keyname>
+                        <forenames>Jeong-gi</forenames>
+                </author>
+                <author>
+                    <keyname>Tagliasacchi</keyname>
+                        <forenames>Andrea</forenames>
+                </author>
+                <author>
+                    <keyname>Kagami</keyname>
+                        <forenames>Sho</forenames>
+                </author>
+                <author>
+                    <keyname>Ono</keyname>
+                        <forenames>Yuki</forenames>
+                </author>
+                <author>
+                    <keyname>Yi</keyname>
+                        <forenames>Kwang Moo</forenames>
+                </author>
+        </authors>
+        <title>Solv3R: 3D Looped Transformer as a Multi-view Solver</title>
+            <categories>cs.CV</categories>
+            <comments>preprint; project page: https://ubc-vision.github.io/solv3r/</comments>
+            <license>http://creativecommons.org/licenses/by/4.0/</license>
+            <abstract>Classical structure-from-motion reconstruction proceeds iteratively, refining camera poses and scene geometry from a current estimate. This allows maps to easily expand without recomputing solved views, or geometry estimates to improve as more observations are provided. Most geometric foundation models, however, predict entire geometry in a single forward pass or update a recurrent state as frames arrive sequentially, making this expansion and refinement non-trivial. We introduce Solv3R, a looped transformer that learns to continue solving multi-view geometry from its current state. Importantly, its update operator is independent of the iteration count, allowing previously refined and newly introduced views to be updated jointly or selectively, regardless of how ``solved&#39;&#39; they are. We train the operator to preserve accurate reconstructions under continued iteration and correct inaccurate states, enabling refinement of fixed image collections and integration of new observations. Representations of solved views can also be cached once and reused as geometric context across iterations, enabling compact and efficient key-value caching. We analyze the solver dynamics and compare it with the state-of-the-art, showing that a single learned solver supports offline and incremental reconstruction, relocalization, and streaming without task-specific training or learned modules. The code and model are available at https://github.com/ubc-vision/solv3r.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+<record>
+                <header>
+        <identifier>oai:arXiv.org:2611.03530</identifier>
+        <datestamp>2026-11-26</datestamp>
+            <setSpec>physics:hep-lat</setSpec>
+            <setSpec>cs:cs:LG</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2611.03530</id>
+        <created>2026-11-24</created>
+            <updated>2026-11-26</updated>
+        <authors>
+                <author>
+                    <keyname>Aarts</keyname>
+                        <forenames>Gert</forenames>
+                </author>
+                <author>
+                    <keyname>Habibi</keyname>
+                        <forenames>Diaa E.</forenames>
+                </author>
+                <author>
+                    <keyname>Ipp</keyname>
+                        <forenames>Andreas</forenames>
+                </author>
+                <author>
+                    <keyname>MÃ¼ller</keyname>
+                        <forenames>David I.</forenames>
+                </author>
+                <author>
+                    <keyname>Ranner</keyname>
+                        <forenames>Thomas R.</forenames>
+                </author>
+                <author>
+                    <keyname>Wang</keyname>
+                        <forenames>Lingxiao</forenames>
+                </author>
+                <author>
+                    <keyname>Wang</keyname>
+                        <forenames>Wei</forenames>
+                </author>
+                <author>
+                    <keyname>Zhu</keyname>
+                        <forenames>Qianteng</forenames>
+                </author>
+        </authors>
+        <title>Generalizable Equivariant Diffusion Models for Non-Abelian Lattice Gauge Theory: Analytical Foundations and Numerical Scaling Tests</title>
+            <categories>hep-lat cs.LG</categories>
+            <comments>30 pages, 18 figures, 1 table; v2: Added Appendix E, updated link to code repository</comments>
+            <report-no>RIKEN-iTHEMS-Report-26</report-no>
+            <license>http://creativecommons.org/licenses/by/4.0/</license>
+            <abstract>Gauge-equivariant diffusion models can be used to generate ensembles of field configurations in non-abelian lattice gauge theories. Previously, we demonstrated the feasibility of modeling these theories by combining L-CNN-based diffusion models with the Metropolis-adjusted annealed Langevin algorithm (MAALA). Here we focus on the underlying analytical framework. In particular, we present a rigorous derivation of the reverse-time stochastic differential equation on the group manifold, discuss the gauge invariance of the denoising loss function, and provide extensive numerical benchmarks regarding the scaling behavior with respect to the lattice volume and the inverse coupling $Î²$. Full analytical expressions for arbitrarily sized Wilson loops and the topological charge susceptibility during the forward process are given as well.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+<record>
+                <header>
+        <identifier>oai:arXiv.org:2611.04241</identifier>
+        <datestamp>2026-11-26</datestamp>
+            <setSpec>cs:cs:AI</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2611.04241</id>
+        <created>2026-11-25</created>
+            <updated>2026-11-26</updated>
+        <authors>
+                <author>
+                    <keyname>Zhang</keyname>
+                        <forenames>Ruoxuan</forenames>
+                </author>
+                <author>
+                    <keyname>Li</keyname>
+                        <forenames>Kailing</forenames>
+                </author>
+                <author>
+                    <keyname>Zhou</keyname>
+                        <forenames>Zheyuan</forenames>
+                </author>
+                <author>
+                    <keyname>Chu</keyname>
+                        <forenames>Boyang</forenames>
+                </author>
+                <author>
+                    <keyname>Lei</keyname>
+                        <forenames>Yingshan</forenames>
+                </author>
+                <author>
+                    <keyname>Xie</keyname>
+                        <forenames>Hongxia</forenames>
+                </author>
+                <author>
+                    <keyname>Du</keyname>
+                        <forenames>Liang</forenames>
+                </author>
+                <author>
+                    <keyname>Sun</keyname>
+                        <forenames>Zixun</forenames>
+                </author>
+        </authors>
+        <title>AceAction-5M: Hierarchical Goals for Generalist Action Learning Across 3D Game Worlds</title>
+            <categories>cs.AI</categories>
+            <license>http://creativecommons.org/licenses/by/4.0/</license>
+            <abstract>Video games provide a practical setting for collecting vision-language-action (VLA) data, whose acquisition in physical environments is costly. Existing datasets, however, remain limited by restricted game coverage, sparse language supervision, or temporal hierarchies that do not necessarily reflect changes in task objectives. We introduce AceAction, a dataset of human gameplay across multiple 3D games for learning skill composition and subgoal transitions. AceAction organizes demonstrations around complete tasks, linking overall instructions, ordered subgoals, and local skill instructions to temporally aligned visual observations and keyboard-and-mouse actions. To construct these annotations, we develop a vision-language model pipeline that identifies subgoals from changes in objectives or interaction targets, anchors navigation goals to visually recognizable waypoints, and composes adjacent subgoals into task instructions. The resulting demonstrations cover navigation, reconnaissance, combat, interaction, and recovery, with explicit stage boundaries that connect task progression to fine-grained control. We assess annotation quality through model-based verification and human inspection. An audit of 500 trajectories yields a 95.8% pass rate across independent reviewer assessments. AceAction provides a data foundation for studying how agents execute, combine, and switch skills to follow complex instructions in dynamic game environments.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+<record>
+                <header>
+        <identifier>oai:arXiv.org:2611.06732</identifier>
+        <datestamp>2026-11-26</datestamp>
+            <setSpec>cs:cs:AI</setSpec>
+            <setSpec>cs:cs:LG</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2611.06732</id>
+        <created>2026-11-25</created>
+            <updated>2026-11-26</updated>
+        <authors>
+                <author>
+                    <keyname>Mondorf</keyname>
+                        <forenames>Philipp</forenames>
+                </author>
+                <author>
+                    <keyname>DeliÃ¨ge</keyname>
+                        <forenames>Adrien</forenames>
+                </author>
+                <author>
+                    <keyname>LeGris</keyname>
+                        <forenames>Solim</forenames>
+                </author>
+                <author>
+                    <keyname>Beger</keyname>
+                        <forenames>Claas</forenames>
+                </author>
+                <author>
+                    <keyname>Yi</keyname>
+                        <forenames>Ryan</forenames>
+                </author>
+                <author>
+                    <keyname>Plank</keyname>
+                        <forenames>Barbara</forenames>
+                </author>
+                <author>
+                    <keyname>Lake</keyname>
+                        <forenames>Brenden M.</forenames>
+                </author>
+                <author>
+                    <keyname>Gureckis</keyname>
+                        <forenames>Todd M.</forenames>
+                </author>
+        </authors>
+        <title>ConceptARC at Scale: Studying Conceptual Understanding in Reasoning Models</title>
+            <categories>cs.AI cs.LG</categories>
+            <comments>38 pages, 24 figures</comments>
+            <license>http://creativecommons.org/licenses/by-sa/4.0/</license>
+            <abstract>Large reasoning models (LRMs) perform well on challenging benchmarks, yet it remains unclear whether they form generalizable abstractions across conceptually related reasoning tasks. The Abstraction and Reasoning Corpus (ARC) provides a controlled testbed for studying abstraction, requiring solvers to infer transformation rules over two-dimensional grids from a small set of examples. While ARC evaluates rule abstraction within individual tasks, different tasks may share higher-level structure despite requiring different transformations$\unicode{x2014}$for example, several tasks may involve reasoning about objects contained within other objects. Benchmarks such as ConceptARC capture this structure by grouping ARC-style tasks into recurring spatial and semantic concepts, but they often contain only a few manually constructed tasks per concept. We introduce ConceptARC at Scale, a generator for creating thousands of ARC-style tasks targeting a specific concept. Using this generator, we construct ConceptARC-100, a dataset of 1,600 new, manually reviewed tasks, with 100 tasks for each of the 16 concepts defined by ConceptARC$\unicode{x2014}$ten times the size of the original benchmark. We evaluate a range of recent LRMs and models trained from scratch on ConceptARC-100 to characterize which concepts they solve reliably and where they struggle. We further analyze the models&#39; internal representations and find clear semantic structure: task representations cluster according to the operations applied to objects, such as recoloring, removal, or translation, even when realized through substantially different rules and scenarios. Together, our results suggest that models form stable abstractions of transformation operations that generalize across diverse tasks.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+<record>
+                <header>
+        <identifier>oai:arXiv.org:2611.08469</identifier>
+        <datestamp>2026-11-26</datestamp>
+            <setSpec>cs:cs:LG</setSpec>
+            <setSpec>cs:cs:AI</setSpec>
+            <setSpec>q-bio:q-bio:NC</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2611.08469</id>
+        <created>2026-11-25</created>
+            <updated>2026-11-26</updated>
+        <authors>
+                <author>
+                    <keyname>He</keyname>
+                        <forenames>Diaoxuan</forenames>
+                </author>
+                <author>
+                    <keyname>Wu</keyname>
+                        <forenames>Linqian</forenames>
+                </author>
+                <author>
+                    <keyname>Kong</keyname>
+                        <forenames>Chang</forenames>
+                </author>
+                <author>
+                    <keyname>Peng</keyname>
+                        <forenames>Haoming</forenames>
+                </author>
+        </authors>
+        <title>Same behavior, different mechanism: what finite experiments can certify about how a network computes</title>
+            <categories>cs.LG cs.AI q-bio.NC</categories>
+            <comments>54 pages, 6 main figures and 6 Extended Data figures. Substantially revised with a general certification framework, additional experiments on recurrent networks and language models, and an updated author list. Code and data are included as ancillary files</comments>
+            <license>http://arxiv.org/licenses/nonexclusive-distrib/1.0/</license>
+            <abstract>Interpretability research, AI audits and assessments of machine consciousness make claims about how a system computes, not what it outputs. We give such claims a measurement theory. A claim is certifiable from finite interventions exactly when the mechanism lies at positive information distance from those that falsify it; it then costs at least log(1/alpha) over that distance, and an adaptive experiment attains this price asymptotically. Access, geometry and the logical form of the claim set the distance. In solvable networks, behavior carries no evidence about integrated information, and quantities that select one thing and report another have cliffs beside which cost grows as the inverse square of distance, whatever the margin. Equally accurate networks implement different circuits. In language models of up to 7.6 billion parameters, 220 of 223 audited claims about circuits, and a refusal mechanism, were certified on live interventions, 89% within the cost range registered beforehand.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+<record>
+                <header>
+        <identifier>oai:arXiv.org:2611.08657</identifier>
+        <datestamp>2026-11-26</datestamp>
+            <setSpec>cs:cs:CV</setSpec>
+            <setSpec>cs:cs:AI</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2611.08657</id>
+        <created>2026-11-25</created>
+            <updated>2026-11-26</updated>
+        <authors>
+                <author>
+                    <keyname>Petrini</keyname>
+                        <forenames>Daniel G. P.</forenames>
+                </author>
+                <author>
+                    <keyname>Pincinato</keyname>
+                        <forenames>Davi</forenames>
+                </author>
+                <author>
+                    <keyname>Grassiotto</keyname>
+                        <forenames>Fabio</forenames>
+                </author>
+                <author>
+                    <keyname>Prado</keyname>
+                        <forenames>Pedro L. F.</forenames>
+                </author>
+                <author>
+                    <keyname>Osorio</keyname>
+                        <forenames>Alexandre F. S.</forenames>
+                </author>
+                <author>
+                    <keyname>Ramos</keyname>
+                        <forenames>Raphael V.</forenames>
+                </author>
+                <author>
+                    <keyname>Pamboukian</keyname>
+                        <forenames>Felipe</forenames>
+                </author>
+        </authors>
+        <title>JEPAhead: From Inpainting to Causal Forecasting for Urban Driving</title>
+            <categories>cs.CV cs.AI</categories>
+            <comments>7 pages, 2 figures</comments>
+            <license>http://creativecommons.org/licenses/by/4.0/</license>
+            <abstract>We fine-tune a pre-trained V-JEPA1 predictor from bidirectional latent inpainting to action-free causal forecasting while keeping the encoder frozen. Using contiguous past observations, horizon-aligned targets, and group-level causal attention, the model forecasts eight future token groups, corresponding to sixteen frames, in one forward pass. On CARLA Town12, it retrieves the correct future among 591 candidates in 69.0% of cases, compared with 55.3% for persistence, with greater gains at longer horizons and on tokens exhibiting greater change. It also outperforms a compact predictor trained from scratch with six times fewer parameters. Semantic analysis indicates driving-relevant information in predicted features: a fixed linear probe trained on real encoder tokens achieves 0.16 mIoU on patches undergoing semantic-class changes, versus 0.13 for persistence. Vehicle-conditioned retrieval improves over persistence by 15 percentage points at the longest horizon. Pixel-space evaluation shows modest L1 gains but little improvement under LPIPS, motivating direct evaluation through latent and semantic measures alongside an oracle reconstruction reference. These findings support further investigation of latent forecasting for driving perception, while downstream utility remains unverified.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+<record>
+                <header>
+        <identifier>oai:arXiv.org:2611.08904</identifier>
+        <datestamp>2026-11-26</datestamp>
+            <setSpec>cs:cs:CV</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2611.08904</id>
+        <created>2026-11-25</created>
+            <updated>2026-11-26</updated>
+        <authors>
+                <author>
+                    <keyname>Wang</keyname>
+                        <forenames>Zheng</forenames>
+                </author>
+                <author>
+                    <keyname>Gong</keyname>
+                        <forenames>Zhengwei</forenames>
+                </author>
+                <author>
+                    <keyname>Liang</keyname>
+                        <forenames>Yuanzhi</forenames>
+                </author>
+                <author>
+                    <keyname>Huang</keyname>
+                        <forenames>Haibin</forenames>
+                </author>
+                <author>
+                    <keyname>Zhang</keyname>
+                        <forenames>Chi</forenames>
+                </author>
+        </authors>
+        <title>MotionCore: A Latent Neural Simulator for Video Generation with Rigid-Body Dynamics</title>
+            <categories>cs.CV</categories>
+            <license>http://arxiv.org/licenses/nonexclusive-distrib/1.0/</license>
+            <abstract>Video generation models can produce highly realistic videos while generating physically inconsistent object motion. This limitation suggests that visual modeling alone may not provide a transferable representation of physical dynamics. We introduce MotionCore, a framework for learning physical dynamics via a learnable latent neural operator which focuses on rigid-body video generation. We introduce a latent neural simulator learning to predict the evolution of object-level physical states from observed motion. Its predictions are then converted into spatially aligned latent controls for a controllable video diffusion model. The generator serves as a visual interface: it provides appearance and scene detail, while the learned dynamics model specifies the physical trajectory. We construct our training dataset comprising semi-realistic synthetic multi-object videos with rich annotations. We evaluate MotionCore on public physical video generation benchmarks and conduct controlled ablations to assess the contribution of learned dynamics relative to other priors. Results indicate that MotionCore improves physical consistency and trajectory obedience in the evaluated rigid-body settings, while maintaining comparable visual quality. MotionCore outperforms larger general and physics-aware video generators while using substantially fewer parameters.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+<record>
+                <header>
+        <identifier>oai:arXiv.org:2611.11533</identifier>
+        <datestamp>2026-11-26</datestamp>
+            <setSpec>cs:cs:DC</setSpec>
+            <setSpec>cs:cs:LG</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2611.11533</id>
+        <created>2026-11-25</created>
+            <updated>2026-11-26</updated>
+        <authors>
+                <author>
+                    <keyname>Zhu</keyname>
+                        <forenames>Junning</forenames>
+                </author>
+                <author>
+                    <keyname>Guo</keyname>
+                        <forenames>Jianxiong</forenames>
+                </author>
+        </authors>
+        <title>Ostinato: Low-Latency CPU-GPU MoE Inference for Local Agents</title>
+            <categories>cs.DC cs.LG</categories>
+            <license>http://arxiv.org/licenses/nonexclusive-distrib/1.0/</license>
+            <abstract>Language-model agents increasingly run on local workstations with consumer GPUs, where quantized mixture-of-experts (MoE) models split routed experts between GPU and host memory. Prefix-cached agent sessions alternate single-token decode with short tool-return prefills, typically up to a few hundred tokens. Short tool turns touch more experts than consumer GPUs can hold, yet direct roughly 85% of DeepSeek-V4-Flash&#39;s routes to a static GPU pool while leaving 3.3-5.5 tokens per cold expert. Widely used local engines such as llama.cpp and KTransformers either copy tens of gigabytes over PCIe per turn, compute every route on the CPU while idling resident GPU experts, or budget GPU memory by whole layers and uniform per-layer quotas. We present Ostinato, a CPU-GPU MoE engine that reuses one static cross-layer GPU pool in place across every forward pass. During decode and short tool turns, Ostinato computes resident routes on the GPUs and sparse cold routes on the CPU, so short turns copy no expert weights; on long prefills, it deduplicates cold uploads; and for multi-GPU decode, all-zero expert slots with device-side synchronization capture each GPU&#39;s decode step in one CUDA graph. Across held-out SWE and -bench sessions on three MoE models, Ostinato cuts median tool-turn waits by 2.5-6.6x and finishes sessions 1.36-3.83x faster than default baselines, staying 1.30-1.94x faster when baselines align their upload threshold and weight loading. It finishes sessions fastest across seven agent workloads, one to four GPUs, and up to eight concurrent sessions, while its cross-layer pool speeds up 335 GB DeepSeek-V4.1-Flash by 1.81-2.19x over llama.cpp&#39;s expert cache.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+<record>
+                <header>
+        <identifier>oai:arXiv.org:2611.11658</identifier>
+        <datestamp>2026-11-26</datestamp>
+            <setSpec>cs:cs:AI</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2611.11658</id>
+        <created>2026-11-24</created>
+            <updated>2026-11-26</updated>
+        <authors>
+                <author>
+                    <keyname>Gueorguieva</keyname>
+                        <forenames>Anna-Maria</forenames>
+                </author>
+                <author>
+                    <keyname>Tran</keyname>
+                        <forenames>Sarah</forenames>
+                </author>
+                <author>
+                    <keyname>Weber</keyname>
+                        <forenames>Nic</forenames>
+                </author>
+        </authors>
+        <title>Measuring Generative AI Content in Political Campaigns: Evidence of Rising Adoption and Non-Disclosure</title>
+            <categories>cs.AI</categories>
+            <license>http://creativecommons.org/licenses/by/4.0/</license>
+            <abstract>The use of generative AI in political campaigns has drawn public concern and policy attention. Public concerns range from distrust of candidates to skepticism about the authenticity and accuracy of political advertising, including AI-generated images and video. Nearly half of U.S. states have enacted laws that prohibit, or require disclosure of, &#34;materially deceptive&#34; AI-generated content (AIGC) in elections to guard against these concerns. This study measures how candidates and their campaigns produce and circulate AIGC during an election cycle. We develop two measures that estimate not only wether campaigns use AIGC, but how much they produce (magnitude) and in what forms (modality). We apply these measures to a novel dataset of text and images from the campaign websites, X accounts, and emails of 12,977 candidates for U.S. political office from 2023 to 2025. We report three findings. First, detectable AIGC from campaigns increased significantly across modalities over the observation window, and campaigns that use AIGC frequently do not disclose it. Second, incumbents&#39; campaigns produced significantly less AIGC than challengers&#39; campaigns. Third, candidates in states with AIGC disclosure or prohibition laws do not produce measurably less AIGC than candidates in other states. Our method and findings have implications for transparency and trust in elections, and on state laws that regulate AI use in campaigns. Because current state laws largely target mainly &#34;materially deceptive&#34; content, we identify additional policy mechanisms that could increase electoral transparency and improve trust as AIGC becomes more prevalent.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+<record>
+                <header>
+        <identifier>oai:arXiv.org:2611.12491</identifier>
+        <datestamp>2026-11-26</datestamp>
+            <setSpec>cs:cs:LG</setSpec>
+            <setSpec>stat:stat:ML</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2611.12491</id>
+        <created>2026-11-25</created>
+            <updated>2026-11-26</updated>
+        <authors>
+                <author>
+                    <keyname>FlÃ¶ge</keyname>
+                        <forenames>Klemens</forenames>
+                </author>
+                <author>
+                    <keyname>Bing</keyname>
+                        <forenames>Simon</forenames>
+                </author>
+                <author>
+                    <keyname>Grinsztajn</keyname>
+                        <forenames>Leo</forenames>
+                </author>
+                <author>
+                    <keyname>Kalfon</keyname>
+                        <forenames>Eliott</forenames>
+                </author>
+                <author>
+                    <keyname>Purucker</keyname>
+                        <forenames>Lennart</forenames>
+                </author>
+                <author>
+                    <keyname>Hollmann</keyname>
+                        <forenames>Noah</forenames>
+                </author>
+                <author>
+                    <keyname>Hutter</keyname>
+                        <forenames>Frank</forenames>
+                </author>
+        </authors>
+        <title>Out-of-the-Box Tabular Foundation Models for Bayesian Optimization in Materials Discovery</title>
+            <categories>cs.LG stat.ML</categories>
+            <comments>Accepted at the AI4Mat Workshop at NeurIPS 2026. 19 pages, 12 figures, 5 tables. Code: https://github.com/PriorLabs/matsci-bo-bench</comments>
+            <license>http://creativecommons.org/licenses/by/4.0/</license>
+            <abstract>Bayesian optimization is widely used in active learning loops for materials science. Gaussian processes serve as the de-facto surrogate model family, but require task-dependent kernel choices and can lack the modeling capacity for complex relationships. Tabular foundation models (TFMs) have recently emerged as the state-of-the-art for predictive tasks on structured data, without requiring bespoke kernels or hyperparameter tuning. We evaluate two TFMs, TabPFN and TabICL, as out-of-the-box surrogate models on two standard materials science benchmarks, comparing against a large field of baselines encompassing Gaussian processes, random forests, and CatBoost. Our findings indicate that TFMs are highly competitive surrogate models across the two benchmarks, without task-specific training for active learning or GP kernel selection. Our results motivate developing TFMs further as surrogates for active learning in materials discovery.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+<record>
+                <header>
+        <identifier>oai:arXiv.org:2611.12603</identifier>
+        <datestamp>2026-11-26</datestamp>
+            <setSpec>cs:cs:SD</setSpec>
+            <setSpec>cs:cs:AI</setSpec>
+            <setSpec>cs:cs:CV</setSpec>
+            <setSpec>q-bio:q-bio:NC</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2611.12603</id>
+        <created>2026-11-25</created>
+            <updated>2026-11-26</updated>
+        <authors>
+                <author>
+                    <keyname>Ciferri</keyname>
+                        <forenames>Matteo</forenames>
+                </author>
+                <author>
+                    <keyname>Weidler</keyname>
+                        <forenames>Tonio</forenames>
+                </author>
+                <author>
+                    <keyname>Ferrante</keyname>
+                        <forenames>Matteo</forenames>
+                </author>
+                <author>
+                    <keyname>Toschi</keyname>
+                        <forenames>Nicola</forenames>
+                </author>
+                <author>
+                    <keyname>Formisano</keyname>
+                        <forenames>Elia</forenames>
+                </author>
+        </authors>
+        <title>Direct Conditioning of Audio Diffusion Transformers on fMRI Reveals Cortical Contributions to Sound Reconstruction</title>
+            <categories>cs.SD cs.AI cs.CV q-bio.NC</categories>
+            <comments>Accepted at NeurIPS 2026 main track as a poster</comments>
+            <license>http://creativecommons.org/licenses/by/4.0/</license>
+            <abstract>Reconstructing audio from brain activity remains challenging. Existing brain-to-audio pipelines typically map neural responses to predefined stimulus representations before synthesis. While recent work in the visual domain has explored direct conditioning on brain activity, this approach has not yet been extended to audio diffusion models. We introduce MAAS (Multi-Area Auditory Synthesis), an end-to-end framework that conditions a pretrained audio diffusion transformer on ROI-wise fMRI responses without first supervising a decoder to predict an external stimulus representation. MAAS uses region-specific projections and learned brain tokens to condition Stable Audio through a dedicated cross-attention pathway. On a 7T fMRI dataset, we demonstrate consistent improvements over baselines, including two-stage fMRI-to-latent conditioning, across both acoustic and semantic evaluation metrics. In addition, we introduce a fidelity metric grounded in a computational model of auditory neural processing, which allows us to quantify the contribution of individual auditory cortical regions to reconstructed audio representations.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+<record>
+                <header>
+        <identifier>oai:arXiv.org:2611.13487</identifier>
+        <datestamp>2026-11-26</datestamp>
+            <setSpec>cs:cs:AI</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2611.13487</id>
+        <created>2026-11-25</created>
+            <updated>2026-11-26</updated>
+        <authors>
+                <author>
+                    <keyname>Sun</keyname>
+                        <forenames>Tianze</forenames>
+                </author>
+                <author>
+                    <keyname>Duan</keyname>
+                        <forenames>Yongyao</forenames>
+                </author>
+                <author>
+                    <keyname>Chen</keyname>
+                        <forenames>Sam</forenames>
+                </author>
+                <author>
+                    <keyname>Xu</keyname>
+                        <forenames>Yuanjian</forenames>
+                </author>
+        </authors>
+        <title>The WoW: A Large-Scale World Knowledge Corpus for Full-Lifecycle LLM Training</title>
+            <categories>cs.AI</categories>
+            <license>http://arxiv.org/licenses/nonexclusive-distrib/1.0/</license>
+            <abstract>Existing Chinese educational corpora often suffer from fragmented coverage and a lack of systematic organization. In this paper, we propose WoW (\textbf{Wo}rld Kno\textbf{w}ledge), a large-scale dataset designed for the full-cycle training of foundation models. The construction of this dataset is driven by an Educational Knowledge Graph, which serves as a taxonomic backbone for the systematic collection and completion of missing educational modules across all levels. Compared to previous versions, this iteration provides enhanced systematicity, superior quality, and a larger scale, while incorporating multimodal signals and supporting every stage of model development. Experiments demonstrate that WoW significantly improves model performance across diverse benchmarks. To facilitate community research, we further provide an interactive platform for graph-based data selection and retrieval.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+<record>
+                <header>
+        <identifier>oai:arXiv.org:2611.13564</identifier>
+        <datestamp>2026-11-26</datestamp>
+            <setSpec>cs:cs:CL</setSpec>
+            <setSpec>cs:cs:AI</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2611.13564</id>
+        <created>2026-11-10</created>
+            <updated>2026-11-26</updated>
+        <authors>
+                <author>
+                    <keyname>Gao</keyname>
+                        <forenames>Jifan</forenames>
+                </author>
+                <author>
+                    <keyname>Hu</keyname>
+                        <forenames>Junjie</forenames>
+                </author>
+                <author>
+                    <keyname>Caskey</keyname>
+                        <forenames>John</forenames>
+                </author>
+                <author>
+                    <keyname>Oguss</keyname>
+                        <forenames>Madeline</forenames>
+                </author>
+                <author>
+                    <keyname>Cristea</keyname>
+                        <forenames>Simona</forenames>
+                </author>
+                <author>
+                    <keyname>Mayampurath</keyname>
+                        <forenames>Anoop</forenames>
+                </author>
+                <author>
+                    <keyname>Churpek</keyname>
+                        <forenames>Matthew</forenames>
+                </author>
+                <author>
+                    <keyname>Afshar</keyname>
+                        <forenames>Majid</forenames>
+                </author>
+                <author>
+                    <keyname>Chen</keyname>
+                        <forenames>Guanhua</forenames>
+                </author>
+        </authors>
+        <title>A Concept-Based Interpretable Framework for Clinical Text-based Prediction via Token-Concept Attention without Concept Supervision</title>
+            <categories>cs.CL cs.AI</categories>
+            <journal-ref>Journal of Biomedical Informatics (2026), 105125</journal-ref>
+            <doi>10.1016/j.jbi.2026.105125</doi>
+            <license>http://creativecommons.org/licenses/by-nc-nd/4.0/</license>
+            <abstract>Objective: Concept-based interpretation has emerged as a promising approach for explaining blackbox models using human-understandable, high-level concepts. However, most existing methods require annotated concept labels to train the model to identify concepts in the input, and obtaining such annotations in clinical text is often expensive. This study aims to enable concept-based interpretation for language models without concept supervision on clinical prediction tasks. Methods: We propose a novel framework that enables concept-based interpretation without concept supervision through a tailored cross-attention bottleneck. Clinical text and the text descriptions of medical concepts are first tokenized and embedded by a pretrained language model. A cross-attention module then estimates the presence of each concept for each text token, producing concept relevance scores that capture how concepts are involved throughout the note. These scores are pooled and used in a linear prediction layer to model clinical outcomes in an interpretable manner. Results: The performance of the proposed framework was compared against blackbox models across two tasks: chest trauma severity stratification using a private dataset and an in-hospital mortality prediction task using the publicly available MIMIC-III dataset. The proposed framework achieved AUROC values within 0.02 of the corresponding blackbox models. The framework also enabled cohort- and patient-level interpretation, capturing the overall concept importance across the cohort and patient-specific concept contributions. Conclusion: Our proposed framework realizes concept-based interpretation without requiring ground-truth concept presence labels. It improves the transparency of clinical text predictions while maintaining strong performance in clinical prediction tasks.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+<record>
+                <header>
+        <identifier>oai:arXiv.org:2611.14949</identifier>
+        <datestamp>2026-11-26</datestamp>
+            <setSpec>cs:cs:AI</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2611.14949</id>
+        <created>2026-11-25</created>
+            <updated>2026-11-26</updated>
+        <authors>
+                <author>
+                    <keyname>Lu</keyname>
+                        <forenames>Binghang</forenames>
+                </author>
+                <author>
+                    <keyname>Cao</keyname>
+                        <forenames>Lang</forenames>
+                </author>
+                <author>
+                    <keyname>Mou</keyname>
+                        <forenames>Changhong</forenames>
+                </author>
+                <author>
+                    <keyname>Sun</keyname>
+                        <forenames>Yige</forenames>
+                </author>
+                <author>
+                    <keyname>Kong</keyname>
+                        <forenames>Cindy Xiangrui</forenames>
+                </author>
+                <author>
+                    <keyname>Deng</keyname>
+                        <forenames>Zheyuan</forenames>
+                </author>
+                <author>
+                    <keyname>Yuan</keyname>
+                        <forenames>Tian</forenames>
+                </author>
+                <author>
+                    <keyname>Hu</keyname>
+                        <forenames>Bing</forenames>
+                </author>
+                <author>
+                    <keyname>Zhang</keyname>
+                        <forenames>Runyu</forenames>
+                </author>
+                <author>
+                    <keyname>Lu</keyname>
+                        <forenames>Na</forenames>
+                </author>
+                <author>
+                    <keyname>Lin</keyname>
+                        <forenames>Guang</forenames>
+                </author>
+        </authors>
+        <title>RSI-PDEbench: A Benchmark for Self-Improving Agents in PDE Solving</title>
+            <categories>cs.AI</categories>
+            <license>http://creativecommons.org/licenses/by/4.0/</license>
+            <abstract>Identifying and solving partial differential equations (PDEs) from sampled solution data often requires substantial expert effort in equation discovery, coefficient estimation, and numerical solver configuration, especially under noise and distribution shifts. Can large language model (LLM) agents automate this workflow accurately and efficiently? To investigate this question, we introduce RSI-PDEbench, a benchmark of 1,001 cases spanning 42 equation templates, including both classical and fractional PDEs. It provides three evaluation settings: Full evaluates performance on noise-free solution data; Noisy tests robustness to Gaussian noise with an RMS equal to 50\% of the clean-signal RMS; and Hard-OOD tests challenging out-of-distribution generalization to unseen equation templates and shifted coefficient ranges. We further introduce RSI-PDE, a recursively self-improving agent harness that shortlists candidate equations by residual loss, uses relative $L^2$ feedback to refine coefficients and numerical solvers, and applies a validation gate to policy and memory updates. We compare RSI-PDE with single-run baselines and native agent harnesses (Claude Code or Codex) across four frontier models. Across the three settings, RSI-PDE improves the pass rate averaged across the four models by 106.5--181.9\% relative to single-run baselines and by 3.0--19.6\% relative to native harnesses, while reducing total recorded model calls by 46.9\% across the 12 model--setting pairs. These results highlight the potential of validated recursive self-improvement in LLM agents to advance scientific computing.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+<resumptionToken cursor="25" completeListSize="40"></resumptionToken>
+</ListRecords>
+</OAI-PMH>

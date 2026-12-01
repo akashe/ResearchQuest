@@ -7,6 +7,7 @@ import time
 import re
 from tqdm import tqdm
 import json
+from topic_subgraph import create_topic_subgraph as _create_topic_subgraph
 
 # Load Neo4j credentials from Streamlit secrets
 uri = st.secrets["neo4j"]["uri"]
@@ -146,160 +147,10 @@ def load_data_if_missing():
         logger.info("Data already exists in Neo4j.")
 
 
-def create_topic_subgraph(topic, topic_name, graph_name, validate_relationships):
-
-    index_check = '''
-    SHOW FULLTEXT INDEXES WHERE name = "paperAbstractIndex"
-    '''
-
-    check_index_results = run_query(index_check)
-    logger.info(f"Checking if fulltext index exists: {len(check_index_results)>0}")
-
-    if len(check_index_results) == 0 :
-        logger.info("Creating fulltext index for paper abstracts.")
-        create_index_query = '''
-        CREATE FULLTEXT INDEX paperAbstractIndex FOR (p:Paper) ON EACH [p.label, p.abstract];
-        '''
-        logger.info(pformat(run_query(create_index_query)))
-        # CREATE FULLTEXT INDEX only kicks off background population — it
-        # doesn't wait for the index to finish. Querying it immediately
-        # (as gds.graph.project.cypher does below, via db.index.fulltext.queryNodes)
-        # can fail with "Expected index to come online within a reasonable
-        # time" over a graph this size (~1.1M nodes' abstract text), so block
-        # here until it's actually usable.
-        logger.info("Waiting for fulltext index to come online...")
-        run_query("CALL db.awaitIndex('paperAbstractIndex', 300)")
-
-    graph_name = f"subgraph_{topic_name.replace(' ', '_')}"
-
-    # Step 2: Check if Graph Already Exists
-    exists_q = f'''
-    CALL gds.graph.exists("{graph_name}")
-    YIELD exists
-    RETURN exists
-    '''
-
-    exists = run_query(exists_q)
-    logger.info(f"Checking if subgraph {graph_name} exists: {exists}")
-    if exists and exists[0]['exists']:
-        logger.info(f"Subgraph {graph_name} already exists. Dropping it.")
-        drop_subgraph = f'''
-        CALL gds.graph.drop('{graph_name}');
-        '''
-        logger.info(pformat(run_query(drop_subgraph)))
-        logger.info(pformat(run_query(f'''MATCH (n) REMOVE n.{topic_name}, n.pageRank_{topic_name};''')))
-
-        # logger.info(f"Subgraph '{graph_name}' already exists. Skipping re-creation.")
-        # return
-
-    topic = [i.strip() for i in topic.split(",")]
-    topic.extend([i.lower() for i in topic])  # Add lowercase versions
-    topic = '" OR "'.join(topic)
-    topic = f'"{topic}"'  
-    topic = topic.replace('"', '\\"')  # Escape quotes for Cypher query
-
-    logger.info(f"Creating subgraph: {graph_name} for topic: {topic_name} with query: {topic}")
-    print(f'validate_relationships: {str(validate_relationships).lower()}')
-    proj_q = f'''
-    CALL gds.graph.project.cypher(
-      "{graph_name}",
-      "
-        CALL db.index.fulltext.queryNodes('paperAbstractIndex', \\'{topic}\\')
-        YIELD node RETURN id(node) AS id
-      ",
-      "
-        CALL db.index.fulltext.queryNodes('paperAbstractIndex', \\'{topic}\\')
-        YIELD node AS a
-        WITH collect(id(a)) AS ids
-        MATCH (x:Paper)-[:CITES]->(y:Paper)
-        WHERE id(x) IN ids AND id(y) IN ids
-        RETURN id(x) AS source, id(y) AS target
-      ",
-      {{ validateRelationships: {str(validate_relationships).lower()} }}
-    )
-    '''
-
-    # def build_simple_hyphen_or_boundary_regex(var, terms):
-    #     escaped_terms = [re.escape(term.strip()) for term in terms]
-
-    #     assert len(escaped_terms) > 0, "Terms list should not be empty"
-
-    #     if len(escaped_terms) > 1:
-    #         word_boundary = f".*\\b({'|'.join(escaped_terms)})\\b.*"
-    #         hyphen_suffix = f".*\\b({'|'.join(escaped_terms)})-.*"
-    #         hyphen_prefix = f".*-({'|'.join(escaped_terms)})\\b.*"
-    #     else:
-    #         word_boundary = f".*\\b{escaped_terms[0]}\\b.*"
-    #         hyphen_suffix = f".*\\b{escaped_terms[0]}-.*"
-    #         hyphen_prefix = f".*-{escaped_terms[0]}\\b.*"
-
-    #     clauses = []
-    #     for regex in [word_boundary, hyphen_suffix, hyphen_prefix]:
-    #         clauses.append(f"{var}.label =~ \\'{regex}\\'")
-    #         clauses.append(f"{var}.abstract =~ \\'{regex}\\'")
-        
-    #     return " OR ".join(clauses)
-    
-    # def build_simple_hyphen_or_boundary_regex(var, terms):
-    #     clauses = []
-    #     for term in terms:
-    #         escaped_term = re.escape(term.strip())
-    #         regexes = [
-    #             f"(?i).*\\b{escaped_term}\\b.*",   # word boundary match
-    #             f"(?i).*{escaped_term}-.*",        # prefix match
-    #             f"(?i).*-{escaped_term}.*"         # suffix match
-    #         ]
-    #         for regex in regexes:
-    #             # safe_pattern = json.dumps(regex)  # safely escape regex for Cypher
-    #             clauses.append(f"{var}.label =~ \\'{regex}\\'")
-    #             clauses.append(f"{var}.abstract =~ \\'{regex}\\'")
-    #     return " OR ".join(clauses)
-
-
-    # # terms = [t.strip().lower() for t in topic.split(",")]
-    # terms = [t.strip() for t in topic.split(",")]
-    # where_clause_node = build_simple_hyphen_or_boundary_regex("p", terms)
-    # where_clause_x = build_simple_hyphen_or_boundary_regex("x", terms)
-    # where_clause_y = build_simple_hyphen_or_boundary_regex("y", terms)
-
-    # for t in terms:
-    #     match_clauses.append(f'toLower(p.label) CONTAINS \\"{t}\\"')
-    #     match_clauses.append(f'toLower(p.abstract) CONTAINS \\"{t}\\"')
-
-    # where_clause = " OR ".join(match_clauses)
-    # y_clause = where_clause.replace('p.', 'y.')
-    # x_clause = where_clause.replace('p.', 'x.')
-
-    # proj_q = f'''
-    #     CALL gds.graph.project.cypher(
-    #     "{graph_name}",
-    #     "
-    #         MATCH (p:Paper)
-    #         WHERE {where_clause_node}
-    #         RETURN id(p) AS id
-    #     ",
-    #     "
-    #         MATCH (x:Paper)-[:CITES]->(y:Paper)
-    #         WHERE ({where_clause_x}) AND ({where_clause_y})
-    #         RETURN id(x) AS source, id(y) AS target
-    #     ",
-    #     {{ validateRelationships: false }}
-    #     )
-    #     '''
-
-    logger.info(f"Projecting subgraph... by running Cypher query:{proj_q}\n\n")
-    logger.info(pformat(run_query(proj_q)))
-
-    # Step 4: Compute and write PageRank to topic-specific property
-    pr_q = f'''
-    CALL gds.pageRank.write("{graph_name}", {{
-        writeProperty: "pageRank_{topic_name}"
-    }});
-    '''
-
-    logger.info("Computing PageRank and writing to property...")
-    logger.info(pformat(run_query(pr_q)))
-    time.sleep(4)  # Wait for PageRank computation to finish
+def create_topic_subgraph(topic, topic_name, graph_name=None, validate_relationships=True):
+    """Build/rebuild a topic subgraph. graph_name is derived from topic_name and
+    kept only for call-site compatibility. See topic_subgraph.py."""
+    return _create_topic_subgraph(run_query, topic, topic_name, validate_relationships)
 
 
 def check_top_papers_from_last_3_years(topic_name, no_of_papers=20, from_year=2022):

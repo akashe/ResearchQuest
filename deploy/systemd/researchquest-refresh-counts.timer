@@ -1,0 +1,10 @@
+[Unit]
+Description=Refresh ResearchQuest citation counts (Wednesdays)
+
+[Timer]
+OnCalendar=Wed *-*-* 03:17:00 UTC
+Persistent=true
+RandomizedDelaySec=10m
+
+[Install]
+WantedBy=timers.target

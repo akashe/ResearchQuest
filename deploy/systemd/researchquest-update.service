@@ -1,0 +1,15 @@
+[Unit]
+Description=ResearchQuest weekly citation-graph update
+After=docker.service
+Requires=docker.service
+
+[Service]
+Type=oneshot
+WorkingDirectory=/opt/researchquest
+# Same -f files as the running stack, so `run` attaches to the existing
+# neo4j container/network instead of creating new ones.
+ExecStart=/usr/bin/docker compose -f docker-compose.yml -f docker-compose.prod.yml --profile update run --rm updater
+# Low priority: Streamlit/MCP/Paperverse traffic comes first.
+Nice=10
+IOSchedulingClass=idle
+TimeoutStartSec=6h

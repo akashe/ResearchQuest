@@ -1,0 +1,1238 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" 
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+    <responseDate>2026-12-01T14:21:30Z</responseDate>
+                <request verb="ListRecords" metadataPrefix="arXiv" from="2026-11-26" until="2026-11-26" set="cs">http://oaipmh.arxiv.org/oai</request>
+
+
+    <ListRecords>
+<record>
+                <header>
+        <identifier>oai:arXiv.org:1804.01972</identifier>
+        <datestamp>2026-11-26</datestamp>
+            <setSpec>cs:cs:PF</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>1804.01972</id>
+        <created>2026-11-24</created>
+            <updated>2026-11-26</updated>
+        <authors>
+                <author>
+                    <keyname>Byrne</keyname>
+                        <forenames>Daniel</forenames>
+                </author>
+        </authors>
+        <title>A Survey of Miss-Ratio Curve Construction Techniques</title>
+            <categories>cs.PF</categories>
+            <license>http://creativecommons.org/licenses/by/4.0/</license>
+            <abstract>Miss ratio curve (MRC), or equivalently hit ratio curve (HRC), construction techniques have gathered the attention of many researchers. Advances in sampling now allow these curves to be approximated in constant space, which makes online working-set-size (WSS) measurement practical. Techniques span the algorithmic design paradigm from classic stack processing to compiler analysis and machine learning. Our survey produces a broad classification of the techniques based primarily on \emph{what} locality metric is recorded and \emph{how} that metric is stored for processing.
+  Applications of these curves span from dynamic cache partitioning in the processor, to slab allocation in key-value caches, to memory tiering at the operating system level. Our survey gives an overview of the historical, exact MRC construction methods, and compares them with the state-of-the-art methods present in today&#39;s literature. This revised version improves our coverage of existing techniques and adds the techniques published since 2017 (including methods for non-LRU and multi-tier caches), the unification of the reuse time models, and a short introduction to writeback ratio curves. Finally, we revisit the open problems posed in the first version and show where there are still open areas of research.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+<record>
+                <header>
+        <identifier>oai:arXiv.org:1907.12408</identifier>
+        <datestamp>2026-11-26</datestamp>
+            <setSpec>econ:econ:TH</setSpec>
+            <setSpec>cs:cs:GT</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>1907.12408</id>
+        <created>2026-11-25</created>
+            <updated>2026-11-26</updated>
+        <authors>
+                <author>
+                    <keyname>Velez</keyname>
+                        <forenames>Rodrigo A.</forenames>
+                </author>
+                <author>
+                    <keyname>Brown</keyname>
+                        <forenames>Alexander L.</forenames>
+                </author>
+        </authors>
+        <title>Robust implementation in approximate payoff-monotone equilibrium</title>
+            <categories>econ.TH cs.GT</categories>
+            <comments>Previously circulated as &#34;Empirical strategy-proofness&#34;</comments>
+            <license>http://arxiv.org/licenses/nonexclusive-distrib/1.0/</license>
+            <abstract>We revisit robust implementation through the lens of empirically plausible behavior. In private-value environments, robustness calls for strategy-proof mechanisms, yet experiments show weakly dominated, near-equilibrium behavior persists. Unlike secure implementation (Saijo et al., 2007), which requires that every equilibrium perform, we require it only of approximate payoff-monotone equilibria (APME, Velez and Brown, 2026), equilibria consistent with experimental regularities. Our main results are a necessary and a sufficient condition for full implementation in APME at a state; we further identify cases in which the two coincide. The direct mechanism is robust for all common priors if and only if the social choice function is strategy-proof and non-bossy, and for all interior priors if and only if it is strategy-proof and weakly non-bossy. We characterize the information structures where the second-price auction fails.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+<record>
+                <header>
+        <identifier>oai:arXiv.org:2104.02754</identifier>
+        <datestamp>2026-11-26</datestamp>
+            <setSpec>cs:cs:LG</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2104.02754</id>
+        <created>2026-11-25</created>
+            <updated>2026-11-26</updated>
+        <authors>
+                <author>
+                    <keyname>Li</keyname>
+                        <forenames>Yinglun</forenames>
+                </author>
+                <author>
+                    <keyname>Yu</keyname>
+                        <forenames>Nanpeng</forenames>
+                </author>
+                <author>
+                    <keyname>Wang</keyname>
+                        <forenames>Wei</forenames>
+                </author>
+        </authors>
+        <title>Machine Learning-Driven Virtual Bidding with Electricity Market Efficiency Analysis</title>
+            <categories>cs.LG</categories>
+            <journal-ref>IEEE Transactions on Power Systems, vol. 37, no. 1, pp. 354-364, Jan. 2022</journal-ref>
+            <doi>10.1109/TPWRS.2021.3096469</doi>
+            <license>http://arxiv.org/licenses/nonexclusive-distrib/1.0/</license>
+            <abstract>This paper develops a machine learning-driven portfolio optimization framework for virtual bidding in electricity markets considering both risk constraint and price sensitivity. The algorithmic trading strategy is developed from the perspective of a proprietary trading firm to maximize profit. A recurrent neural network-based Locational Marginal Price (LMP) spread forecast model is developed by leveraging the inter-hour dependencies of the market clearing algorithm. The LMP spread sensitivity with respect to net virtual bids is modeled as a monotonic function with the proposed constrained gradient boosting tree. We leverage the proposed algorithmic virtual bid trading strategy to evaluate both the profitability of the virtual bid portfolio and the efficiency of U.S. wholesale electricity markets. The comprehensive empirical analysis on PJM, ISO-NE, and CAISO indicates that the proposed virtual bid portfolio optimization strategy considering the price sensitivity explicitly outperforms the one that neglects the price sensitivity. The Sharpe ratio of virtual bid portfolios for all three electricity markets are much higher than that of the S&amp;P 500 index. It was also shown that the efficiency of CAISO&#39;s two-settlement system is lower than that of PJM and ISO-NE.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+<record>
+                <header>
+        <identifier>oai:arXiv.org:2209.03795</identifier>
+        <datestamp>2026-11-26</datestamp>
+            <setSpec>math:math:NA</setSpec>
+            <setSpec>cs:cs:NA</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2209.03795</id>
+        <created>2022-09-08</created>
+            <updated>2026-11-26</updated>
+        <authors>
+                <author>
+                    <keyname>Abreu</keyname>
+                        <forenames>Eduardo</forenames>
+                </author>
+                <author>
+                    <keyname>Bachini</keyname>
+                        <forenames>Elena</forenames>
+                </author>
+                <author>
+                    <keyname>Perez</keyname>
+                        <forenames>John</forenames>
+                </author>
+                <author>
+                    <keyname>Putti</keyname>
+                        <forenames>Mario</forenames>
+                </author>
+        </authors>
+        <title>A geometrically intrinsic Lagrangian-Eulerian scheme for 2D Shallow Water Equations with variable topography and discontinuous data</title>
+            <categories>math.NA cs.NA</categories>
+            <doi>10.1016/j.amc.2022.127776</doi>
+            <license>http://arxiv.org/licenses/nonexclusive-distrib/1.0/</license>
+            <abstract>We present a Lagrangian-Eulerian scheme to solve the shallow water equations in the case of spatially variable bottom geometry. Using a local curvilinear reference system anchored on the bottom surface, we develop an effective first-order and high-resolution space-time discretization of the no-flow surfaces and solve a Lagrangian initial value problem that describes the evolution of the balance laws governing the geometrically intrinsic shallow water equations. The evolved solution set is then projected back to the original surface grid to complete the proposed Lagrangian-Eulerian formulation. The resulting scheme maintains monotonicity and captures shocks without providing excessive numerical dissipation also in the presence of non-autonomous fluxes such as those arising from the geometrically intrinsic shallow water equation on variable topographies. We provide a representative set of numerical examples to illustrate the accuracy and robustness of the proposed Lagrangian-Eulerian formulation for two-dimensional surfaces with general curvatures and discontinuous initial conditions.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+<record>
+                <header>
+        <identifier>oai:arXiv.org:2209.14699</identifier>
+        <datestamp>2026-11-26</datestamp>
+            <setSpec>eess:eess:SY</setSpec>
+            <setSpec>cs:cs:SY</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2209.14699</id>
+        <created>2026-11-25</created>
+            <updated>2026-11-26</updated>
+        <authors>
+                <author>
+                    <keyname>Makridis</keyname>
+                        <forenames>Evagoras</forenames>
+                </author>
+                <author>
+                    <keyname>Hadjicostis</keyname>
+                        <forenames>Christoforos N.</forenames>
+                </author>
+                <author>
+                    <keyname>Charalambous</keyname>
+                        <forenames>Themistoklis</forenames>
+                </author>
+        </authors>
+        <title>Exact Average Consensus over Unreliable Directed Networks with HARQ Feedback: Almost-Sure Convergence and Rate Characterization</title>
+            <categories>eess.SY cs.SY</categories>
+            <license>http://creativecommons.org/licenses/by/4.0/</license>
+            <abstract>We study discrete-time average consensus over strongly connected directed networks with unreliable communication links, where packet errors trigger Hybrid Automatic Repeat reQuest (HARQ) retransmissions and packets are permanently dropped after a finite retransmission limit. We propose a HARQ-based ratio-consensus algorithm that exploits ACK/NACK feedback to explicitly account for successfully delivered, delayed, and eventually dropped information mass, thereby preserving the exact network-wide average despite asymmetric communication and packet losses. To model the dependence induced by HARQ combining, we describe retransmission errors through conditional decoding-failure probabilities where we simply require the conditional probability of successful transmission to be uniformly bounded away from zero. We construct an augmented sample-path representation of the resulting delayed and dropped information flows and establish its exact equivalence with the proposed distributed iterations at the actual network nodes. Using this representation, we prove that all node ratios converge almost surely to the exact arithmetic average of the initial values. Beyond asymptotic convergence, we derive an explicit geometric bound on the expected consensus error, a high-probability error bound, and a finite upper bound on the expected time required to reach a prescribed consensus accuracy. Numerical experiments illustrate the effect of the channel reliability, HARQ combining gain, and retransmission limit on the convergence-communication trade-off, and compare the proposed method with existing robust ratio-consensus schemes.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+<record>
+                <header>
+        <identifier>oai:arXiv.org:2210.03961</identifier>
+        <datestamp>2026-11-26</datestamp>
+            <setSpec>cs:cs:DS</setSpec>
+            <setSpec>cs:cs:LG</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2210.03961</id>
+        <created>2026-11-25</created>
+            <updated>2026-11-26</updated>
+        <authors>
+                <author>
+                    <keyname>Reddy</keyname>
+                        <forenames>Aravind</forenames>
+                </author>
+                <author>
+                    <keyname>Song</keyname>
+                        <forenames>Zhao</forenames>
+                </author>
+                <author>
+                    <keyname>Zhang</keyname>
+                        <forenames>Lichen</forenames>
+                </author>
+        </authors>
+        <title>Dynamic Tensor Product Regression</title>
+            <categories>cs.DS cs.LG</categories>
+            <comments>NeurIPS 2022. Corrections: input-sparsity updates need CountSketch leaves (OSNAP multiplies nnz by sparsity). Main bounds assume oblivious updates. Adaptively, path refresh keeps the tree and low rank approximation valid with a larger sketch, regression gets $\sqrt{1+ε}{\rm OPT}+ξ$ via private medians, and query refresh covers splines. Fixed: [DJSSW19] comparison, spline sketch size</comments>
+            <license>http://creativecommons.org/licenses/by-nc-sa/4.0/</license>
+            <abstract>In this work, we initiate the study of Dynamic Tensor Product Regression. One has matrices $A_1\in \mathbb{R}^{n_1\times d_1},\ldots,A_q\in \mathbb{R}^{n_q\times d_q}$ and a label vector $b\in \mathbb{R}^{n_1\ldots n_q}$, and the goal is to solve the regression problem with the design matrix $A$ being the tensor product of the matrices $A_1, A_2, \dots, A_q$ i.e. $\min_{x\in \mathbb{R}^{d_1\ldots d_q}} \|(A_1\otimes \ldots\otimes A_q)x-b\|_2$. At each time step, one matrix $A_i$ receives a sparse change, and the goal is to maintain a sketch of the tensor product $A_1\otimes\ldots \otimes A_q$ so that the regression solution can be updated quickly. Recomputing the solution from scratch for each round is very slow and so it is important to develop algorithms which can quickly update the solution with the new design matrix. Our main result is a dynamic tree data structure where any update to a single matrix can be propagated quickly throughout the tree. We show that our data structure can be used to solve dynamic versions of not only Tensor Product Regression, but also Tensor Product Spline regression (which is a generalization of ridge regression) and for maintaining Low Rank Approximations for the tensor product.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+<record>
+                <header>
+        <identifier>oai:arXiv.org:2210.08371</identifier>
+        <datestamp>2026-11-26</datestamp>
+            <setSpec>cs:cs:LG</setSpec>
+            <setSpec>cs:cs:CR</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2210.08371</id>
+        <created>2026-11-25</created>
+            <updated>2026-11-26</updated>
+        <authors>
+                <author>
+                    <keyname>Song</keyname>
+                        <forenames>Zhao</forenames>
+                </author>
+                <author>
+                    <keyname>Wang</keyname>
+                        <forenames>Yitan</forenames>
+                </author>
+                <author>
+                    <keyname>Yu</keyname>
+                        <forenames>Zheng</forenames>
+                </author>
+                <author>
+                    <keyname>Zhang</keyname>
+                        <forenames>Lichen</forenames>
+                </author>
+        </authors>
+        <title>Sketching for First Order Method: Efficient Algorithm for Low-Bandwidth Channel and Vulnerability</title>
+            <categories>cs.LG cs.CR</categories>
+            <comments>ICML 2023. The attack adds a Lipschitz pseudo-Hessian assumption: one round gives an input with matching sketched gradient, which need not be the data, and recovery is proved from at least $m/s$ rounds with fresh sketches. DP uses bounded gradient differences and full composition. Private convergence holds up to a privacy-dependent error. Fixed: sketch index, a sign, non-convex bound</comments>
+            <license>http://creativecommons.org/licenses/by-nc-sa/4.0/</license>
+            <abstract>Sketching, which randomly compresses a large problem into lower dimensions to save runtime and memory, is a fundamental tool in large-scale machine learning. We propose a sketching scheme for first order methods in distributed learning that reduces the communication cost per round between agents, keeps our bound on the total communication no larger than for uncompressed distributed gradient descent, and still guarantees convergence. An agent compresses a gradient of high dimension $d$ with a sketching matrix $R\in\mathbb{R}^{s\times d}$, $s\ll d$, and the receiver maps it back to dimension $d$ with the de-sketching matrix $R^\top$. Using this framework, we develop federated learning algorithms with lower per-round communication. However, such random sketching alone gives no formal privacy guarantee for the local data. We present a gradient-matching attack and prove that, under smoothness and non-degeneracy assumptions on the model, gradient descent on the data finds an input whose sketched gradient matches the observed one, at a linear rate. This input need not be the data, but an attacker that follows a client over several rounds with fresh sketches recovers the data with the same attack, under smoothness and non-degeneracy conditions, and no attack does so from the first $T&lt;m/s$ rounds, where $m$ is the data dimension. As a remedy, we prove that adding Gaussian noise to the gradients makes the algorithm differentially private. This noisy variant still sends only $s$ numbers per client in each round, and for convex and strongly convex objectives it converges at the rates of the noise-free algorithm, up to an additive error term that depends on the privacy level and, in our bounds, grows as $s$ decreases. Our total communication guarantees are proved for the noise-free algorithm. We expect our sketching scheme to extend to other learning settings, and it may be of independent interest.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+<record>
+                <header>
+        <identifier>oai:arXiv.org:2302.09019</identifier>
+        <datestamp>2026-11-26</datestamp>
+            <setSpec>cs:cs:LG</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2302.09019</id>
+        <created>2026-11-25</created>
+            <updated>2026-11-26</updated>
+        <authors>
+                <author>
+                    <keyname>Wang</keyname>
+                        <forenames>Maolin</forenames>
+                </author>
+                <author>
+                    <keyname>Pan</keyname>
+                        <forenames>Yu</forenames>
+                </author>
+                <author>
+                    <keyname>Xu</keyname>
+                        <forenames>Zenglin</forenames>
+                </author>
+                <author>
+                    <keyname>Li</keyname>
+                        <forenames>Guangxi</forenames>
+                </author>
+                <author>
+                    <keyname>Yang</keyname>
+                        <forenames>Xiangli</forenames>
+                </author>
+                <author>
+                    <keyname>Mandic</keyname>
+                        <forenames>Danilo</forenames>
+                </author>
+                <author>
+                    <keyname>Cichocki</keyname>
+                        <forenames>Andrzej</forenames>
+                </author>
+        </authors>
+        <title>Tensor Networks Meet Neural Networks: A Survey and Future Perspectives</title>
+            <categories>cs.LG</categories>
+            <doi>10.1109/JPROC.2026.3756230</doi>
+            <license>http://arxiv.org/licenses/nonexclusive-distrib/1.0/</license>
+            <abstract>Tensor networks (TNs) and neural networks (NNs) are two fundamental data modeling approaches. TNs were introduced to solve the curse of dimensionality in large-scale tensors by converting an exponential number of dimensions to polynomial complexity. As a result, they have attracted significant attention in the fields of quantum physics and machine learning. Meanwhile, NNs have displayed exceptional performance in various applications, e.g., computer vision, natural language processing, and robotics research. Interestingly, although these two types of networks originate from different observations, they are inherently linked through the typical multilinearity structure underlying both TNs and NNs, thereby motivating a significant number of developments regarding combinations of TNs and NNs. In this paper, we refer to these combinations as tensorial neural networks~(TNNs) and present an introduction to TNNs from both data processing and model architecture perspectives. From the data perspective, we explore the capabilities of TNNs in multi-source fusion, multimodal pooling, data compression, multi-task training, and quantum data processing. From the model perspective, we examine TNNs&#39; integration with various architectures, including Convolutional Neural Networks, Recurrent Neural Networks, Graph Neural Networks, Transformers, Large Language Models, and Quantum Neural Networks. Furthermore, this survey also explores methods for improving TNNs, examines flexible toolboxes for implementing TNNs, and documents TNN development while highlighting potential future directions. To the best of our knowledge, this is the first comprehensive survey that bridges the connections among NNs and TNs. We provide a curated list of TNNs at https://github.com/tnbar/awesome-tensorial-neural-networks.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+<record>
+                <header>
+        <identifier>oai:arXiv.org:2310.10239</identifier>
+        <datestamp>2026-11-26</datestamp>
+            <setSpec>stat:stat:ML</setSpec>
+            <setSpec>cs:cs:LG</setSpec>
+            <setSpec>stat:stat:ME</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2310.10239</id>
+        <created>2026-11-25</created>
+            <updated>2026-11-26</updated>
+        <authors>
+                <author>
+                    <keyname>Ren</keyname>
+                        <forenames>Mingyang</forenames>
+                </author>
+                <author>
+                    <keyname>He</keyname>
+                        <forenames>Xin</forenames>
+                </author>
+                <author>
+                    <keyname>Wang</keyname>
+                        <forenames>Junhui</forenames>
+                </author>
+        </authors>
+        <title>Local structural transfer learning of non-Gaussian DAG and its application to multi-source cancer gene regulatory networks</title>
+            <categories>stat.ML cs.LG stat.ME</categories>
+            <comments>44 pages, 5 figures, 3 tables</comments>
+            <license>http://arxiv.org/licenses/nonexclusive-distrib/1.0/</license>
+            <abstract>Directed acyclic graph (DAG) is pivotal for modeling gene regulatory networks in cancer pathogenesis, yet single-study genomic data is often limited for accurate DAG reconstruction. Although multi-source datasets provide augmented sample sizes, substantial heterogeneity persists across real-world cohorts. It remains an open question how to pool the heterogeneous data with only local similarity together for better DAG structure reconstruction in the target study. In this paper, we introduce a novel set of structural similarity measures for DAGs and then present a transfer DAG learning framework by effectively leveraging information from auxiliary DAGs with node-level local similarities. Our theoretical analysis shows substantial improvement in terms of DAG reconstruction in the target study, which is in sharp contrast to most existing transfer learning methods requiring global similarity. The advantage of the proposed transfer DAG learning is also supported by extensive numerical experiments on both synthetic data and multi-source cancer genomics data.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+<record>
+                <header>
+        <identifier>oai:arXiv.org:2402.02552</identifier>
+        <datestamp>2026-11-26</datestamp>
+            <setSpec>math:math:OC</setSpec>
+            <setSpec>cs:cs:AI</setSpec>
+            <setSpec>cs:cs:LG</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2402.02552</id>
+        <created>2026-11-25</created>
+            <updated>2026-11-26</updated>
+        <authors>
+                <author>
+                    <keyname>Dumouchelle</keyname>
+                        <forenames>Justin</forenames>
+                </author>
+                <author>
+                    <keyname>Julien</keyname>
+                        <forenames>Esther</forenames>
+                </author>
+                <author>
+                    <keyname>Kurtz</keyname>
+                        <forenames>Jannis</forenames>
+                </author>
+                <author>
+                    <keyname>Khalil</keyname>
+                        <forenames>Elias B.</forenames>
+                </author>
+        </authors>
+        <title>Neur2BiLO: Neural Bilevel Optimization</title>
+            <categories>math.OC cs.AI cs.LG</categories>
+            <comments>Revised version: corrected an error in Theorem 3.1</comments>
+            <license>http://creativecommons.org/licenses/by/4.0/</license>
+            <abstract>Bilevel optimization deals with nested problems in which a leader takes the first decision to minimize their objective function while accounting for a follower&#39;s best-response reaction. Constrained bilevel problems with integer variables are particularly notorious for their hardness. While exact solvers have been proposed for mixed-integer linear bilevel optimization, they tend to scale poorly with problem size and are hard to generalize to the non-linear case. On the other hand, problem-specific algorithms (exact and heuristic) are limited in scope. Under a data-driven setting in which similar instances of a bilevel problem are solved routinely, our proposed framework, Neur2BiLO, embeds a neural network approximation of the leader&#39;s or follower&#39;s value function, trained via supervised regression, into an easy-to-solve mixed-integer program. Neur2BiLO serves as a heuristic that produces high-quality solutions extremely fast for four applications with linear and non-linear objectives and pure and mixed-integer variables.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+<record>
+                <header>
+        <identifier>oai:arXiv.org:2403.03218</identifier>
+        <datestamp>2026-11-26</datestamp>
+            <setSpec>cs:cs:LG</setSpec>
+            <setSpec>cs:cs:AI</setSpec>
+            <setSpec>cs:cs:CL</setSpec>
+            <setSpec>cs:cs:CY</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2403.03218</id>
+        <created>2026-11-25</created>
+            <updated>2026-11-26</updated>
+        <authors>
+                <author>
+                    <keyname>Li</keyname>
+                        <forenames>Nathaniel</forenames>
+                </author>
+                <author>
+                    <keyname>Pan</keyname>
+                        <forenames>Alexander</forenames>
+                </author>
+                <author>
+                    <keyname>Gopal</keyname>
+                        <forenames>Anjali</forenames>
+                </author>
+                <author>
+                    <keyname>Yue</keyname>
+                        <forenames>Summer</forenames>
+                </author>
+                <author>
+                    <keyname>Berrios</keyname>
+                        <forenames>Daniel</forenames>
+                </author>
+                <author>
+                    <keyname>Gatti</keyname>
+                        <forenames>Alice</forenames>
+                </author>
+                <author>
+                    <keyname>Li</keyname>
+                        <forenames>Justin D.</forenames>
+                </author>
+                <author>
+                    <keyname>Dombrowski</keyname>
+                        <forenames>Ann-Kathrin</forenames>
+                </author>
+                <author>
+                    <keyname>Goel</keyname>
+                        <forenames>Shashwat</forenames>
+                </author>
+                <author>
+                    <keyname>Phan</keyname>
+                        <forenames>Long</forenames>
+                </author>
+                <author>
+                    <keyname>Mukobi</keyname>
+                        <forenames>Gabriel</forenames>
+                </author>
+                <author>
+                    <keyname>Helm-Burger</keyname>
+                        <forenames>Nathan</forenames>
+                </author>
+                <author>
+                    <keyname>Lababidi</keyname>
+                        <forenames>Rassin</forenames>
+                </author>
+                <author>
+                    <keyname>Justen</keyname>
+                        <forenames>Lennart</forenames>
+                </author>
+                <author>
+                    <keyname>Liu</keyname>
+                        <forenames>Andrew B.</forenames>
+                </author>
+                <author>
+                    <keyname>Chen</keyname>
+                        <forenames>Michael</forenames>
+                </author>
+                <author>
+                    <keyname>Barrass</keyname>
+                        <forenames>Isabelle</forenames>
+                </author>
+                <author>
+                    <keyname>Zhang</keyname>
+                        <forenames>Oliver</forenames>
+                </author>
+                <author>
+                    <keyname>Zhu</keyname>
+                        <forenames>Xiaoyuan</forenames>
+                </author>
+                <author>
+                    <keyname>Tamirisa</keyname>
+                        <forenames>Rishub</forenames>
+                </author>
+                <author>
+                    <keyname>Bharathi</keyname>
+                        <forenames>Bhrugu</forenames>
+                </author>
+                <author>
+                    <keyname>Khoja</keyname>
+                        <forenames>Adam</forenames>
+                </author>
+                <author>
+                    <keyname>Zhao</keyname>
+                        <forenames>Zhenqi</forenames>
+                </author>
+                <author>
+                    <keyname>Herbert-Voss</keyname>
+                        <forenames>Ariel</forenames>
+                </author>
+                <author>
+                    <keyname>Breuer</keyname>
+                        <forenames>Cort B.</forenames>
+                </author>
+                <author>
+                    <keyname>Marks</keyname>
+                        <forenames>Samuel</forenames>
+                </author>
+                <author>
+                    <keyname>Patel</keyname>
+                        <forenames>Oam</forenames>
+                </author>
+                <author>
+                    <keyname>Zou</keyname>
+                        <forenames>Andy</forenames>
+                </author>
+                <author>
+                    <keyname>Mazeika</keyname>
+                        <forenames>Mantas</forenames>
+                </author>
+                <author>
+                    <keyname>Wang</keyname>
+                        <forenames>Zifan</forenames>
+                </author>
+                <author>
+                    <keyname>Oswal</keyname>
+                        <forenames>Palash</forenames>
+                </author>
+                <author>
+                    <keyname>Lin</keyname>
+                        <forenames>Weiran</forenames>
+                </author>
+                <author>
+                    <keyname>Hunt</keyname>
+                        <forenames>Adam A.</forenames>
+                </author>
+                <author>
+                    <keyname>Tienken-Harder</keyname>
+                        <forenames>Justin</forenames>
+                </author>
+                <author>
+                    <keyname>Shih</keyname>
+                        <forenames>Kevin Y.</forenames>
+                </author>
+                <author>
+                    <keyname>Talley</keyname>
+                        <forenames>Kemper</forenames>
+                </author>
+                <author>
+                    <keyname>Guan</keyname>
+                        <forenames>John</forenames>
+                </author>
+                <author>
+                    <keyname>Kaplan</keyname>
+                        <forenames>Russell</forenames>
+                </author>
+                <author>
+                    <keyname>Steneker</keyname>
+                        <forenames>Ian</forenames>
+                </author>
+                <author>
+                    <keyname>Campbell</keyname>
+                        <forenames>David</forenames>
+                </author>
+                <author>
+                    <keyname>Jokubaitis</keyname>
+                        <forenames>Brad</forenames>
+                </author>
+                <author>
+                    <keyname>Levinson</keyname>
+                        <forenames>Alex</forenames>
+                </author>
+                <author>
+                    <keyname>Wang</keyname>
+                        <forenames>Jean</forenames>
+                </author>
+                <author>
+                    <keyname>Qian</keyname>
+                        <forenames>William</forenames>
+                </author>
+                <author>
+                    <keyname>Karmakar</keyname>
+                        <forenames>Kallol Krishna</forenames>
+                </author>
+                <author>
+                    <keyname>Basart</keyname>
+                        <forenames>Steven</forenames>
+                </author>
+                <author>
+                    <keyname>Fitz</keyname>
+                        <forenames>Stephen</forenames>
+                </author>
+                <author>
+                    <keyname>Levine</keyname>
+                        <forenames>Mindy</forenames>
+                </author>
+                <author>
+                    <keyname>Kumaraguru</keyname>
+                        <forenames>Ponnurangam</forenames>
+                </author>
+                <author>
+                    <keyname>Tupakula</keyname>
+                        <forenames>Uday</forenames>
+                </author>
+                <author>
+                    <keyname>Varadharajan</keyname>
+                        <forenames>Vijay</forenames>
+                </author>
+                <author>
+                    <keyname>Wang</keyname>
+                        <forenames>Ruoyu</forenames>
+                </author>
+                <author>
+                    <keyname>Shoshitaishvili</keyname>
+                        <forenames>Yan</forenames>
+                </author>
+                <author>
+                    <keyname>Ba</keyname>
+                        <forenames>Jimmy</forenames>
+                </author>
+                <author>
+                    <keyname>Esvelt</keyname>
+                        <forenames>Kevin M.</forenames>
+                </author>
+                <author>
+                    <keyname>Wang</keyname>
+                        <forenames>Alexandr</forenames>
+                </author>
+                <author>
+                    <keyname>Hendrycks</keyname>
+                        <forenames>Dan</forenames>
+                </author>
+        </authors>
+        <title>The WMDP Benchmark: Measuring and Reducing Malicious Use With Unlearning</title>
+            <categories>cs.LG cs.AI cs.CL cs.CY</categories>
+            <comments>See the project page at https://wmdp.ai</comments>
+            <license>http://creativecommons.org/licenses/by/4.0/</license>
+            <abstract>The White House AI Action Plan highlights the risks of large language models (LLMs) empowering malicious actors in developing biological, cyber, and chemical weapons. To measure these risks, government institutions and major AI labs are developing evaluations for hazardous capabilities in LLMs. However, current evaluations are private, preventing further research into mitigating risk. Furthermore, they focus on only a few, highly specific pathways for malicious use. To fill these gaps, we publicly release the Weapons of Mass Destruction Proxy (WMDP) benchmark, a dataset of 3,668 multiple-choice questions that serve as a proxy measurement of hazardous knowledge in biosecurity, cybersecurity, and chemical security. WMDP was developed by a consortium of academics and technical consultants, and was stringently filtered to eliminate sensitive information prior to public release. WMDP serves two roles: first, as an evaluation for hazardous knowledge in LLMs, and second, as a benchmark for unlearning methods to remove such hazardous knowledge. To guide progress on unlearning, we develop RMU, a state-of-the-art unlearning method based on controlling model representations. RMU reduces model performance on WMDP while maintaining general capabilities in areas such as biology and computer science, suggesting that unlearning may be a concrete path towards reducing malicious use from LLMs. We release our benchmark and code publicly at https://wmdp.ai</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+<record>
+                <header>
+        <identifier>oai:arXiv.org:2405.14993</identifier>
+        <datestamp>2026-11-26</datestamp>
+            <setSpec>cs:cs:CR</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2405.14993</id>
+        <created>2026-11-25</created>
+            <updated>2026-11-26</updated>
+        <authors>
+                <author>
+                    <keyname>Ishgair</keyname>
+                        <forenames>Eman Abu</forenames>
+                </author>
+                <author>
+                    <keyname>Gomez</keyname>
+                        <forenames>Juanita</forenames>
+                </author>
+                <author>
+                    <keyname>Melara</keyname>
+                        <forenames>Marcela S.</forenames>
+                </author>
+                <author>
+                    <keyname>Cardenas</keyname>
+                        <forenames>Alvaro</forenames>
+                </author>
+                <author>
+                    <keyname>Torres-Arias</keyname>
+                        <forenames>Santiago</forenames>
+                </author>
+        </authors>
+        <title>SoK: A Defense-Oriented Evaluation of Software Supply Chain Security</title>
+            <categories>cs.CR</categories>
+            <license>http://creativecommons.org/licenses/by/4.0/</license>
+            <abstract>The software supply chain is a highly complex ecosystem of tools, workflows, and human factors involved in creating a piece of software. Due to its central role in critical systems, it has become a frequent target of sophisticated attacks. Prior work has focused primarily on classifying attack vectors, but there is a gap in discussing and understanding effective defenses. This paper proposes a defense-oriented systematization of software supply chain security that models the fundamental components and causal relationships. Based on 76 works from academia and industry, we define key security objectives and defense patterns of established software supply chain defense techniques. The goal of our taxonomy is to identify major opportunities for future research, and aid software supply chain practitioners when reasoning about the effectiveness of defenses available today.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+<record>
+                <header>
+        <identifier>oai:arXiv.org:2407.17171</identifier>
+        <datestamp>2026-11-26</datestamp>
+            <setSpec>math:math:NA</setSpec>
+            <setSpec>cs:cs:NA</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2407.17171</id>
+        <created>2026-11-24</created>
+            <updated>2026-11-26</updated>
+        <authors>
+                <author>
+                    <keyname>Bukač</keyname>
+                        <forenames>Martina</forenames>
+                </author>
+                <author>
+                    <keyname>Mikuš</keyname>
+                        <forenames>Iva</forenames>
+                </author>
+                <author>
+                    <keyname>Muha</keyname>
+                        <forenames>Boris</forenames>
+                </author>
+                <author>
+                    <keyname>Vlah</keyname>
+                        <forenames>Domagoj</forenames>
+                </author>
+        </authors>
+        <title>Reduced Order Modeling of Partial Differential Equations on Parameter-Dependent Domains Using Deep Neural Networks</title>
+            <categories>math.NA cs.NA</categories>
+            <comments>23 pages, 17 figures</comments>
+            <msc-class>65M60 (Primary) 68T01, 68T07 (Secondary)</msc-class>
+            <journal-ref>Computers \&amp; Mathematics with Applications 216 (2026), 282-300</journal-ref>
+            <doi>10.1016/j.camwa.2026.05.008</doi>
+            <license>http://arxiv.org/licenses/nonexclusive-distrib/1.0/</license>
+            <abstract>Partial differential equations (PDEs) are widely used for modeling various physical phenomena. These equations often depend on certain parameters, necessitating either the identification of optimal parameters or the solution of the equations over multiple parameters. Performing an exhaustive search over the parameter space requires solving the PDE multiple times, which is generally impractical. To address this challenge, reduced order models (ROMs) are built using a set of precomputed solutions (snapshots) corresponding to different parameter values. Recently, Deep Learning ROMs (DL-ROMs) have been introduced as a new method to obtain ROM, offering improved flexibility and performance. In many cases, the domain on which the PDE is defined also varies. Capturing this variation is important for building accurate ROMs but is often difficult, especially when the domain has a complex structure or changes topology. In this paper, we propose a Deep-ROM framework that can automatically extract useful domain parametrization and incorporate it into the model. Unlike traditional domain parameterization methods, our approach does not require user-defined control points and can effectively handle domains with varying numbers of components. It can also learn from domain data even when no mesh is available. Using deep autoencoders, our approach reduces the dimensionality of both the PDE solution and the domain representation, making it possible to approximate solutions efficiently across a wide range of domain shapes and parameter values. We demonstrate that our approach produces parametrizations that yield solution accuracy comparable to models using exact parameters. Importantly, our model remains stable under moderate geometric variations in the domain, such as boundary deformations and noise - scenarios where traditional ROMs often require remeshing or manual adjustment.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+<record>
+                <header>
+        <identifier>oai:arXiv.org:2408.11573</identifier>
+        <datestamp>2026-11-26</datestamp>
+            <setSpec>math:math:NA</setSpec>
+            <setSpec>cs:cs:NA</setSpec>
+            <setSpec>cs:cs:CV</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2408.11573</id>
+        <created>2025-11-03</created>
+            <updated>2026-11-26</updated>
+        <authors>
+                <author>
+                    <keyname>Haas</keyname>
+                        <forenames>Manuel</forenames>
+                </author>
+                <author>
+                    <keyname>Grandits</keyname>
+                        <forenames>Thomas</forenames>
+                </author>
+                <author>
+                    <keyname>Pinetz</keyname>
+                        <forenames>Thomas</forenames>
+                </author>
+                <author>
+                    <keyname>Beiert</keyname>
+                        <forenames>Thomas</forenames>
+                </author>
+                <author>
+                    <keyname>Pezzuto</keyname>
+                        <forenames>Simone</forenames>
+                </author>
+                <author>
+                    <keyname>Effland</keyname>
+                        <forenames>Alexander</forenames>
+                </author>
+        </authors>
+        <title>Finite element-based space-time total variation-type regularization of the inverse problem in electrocardiographic imaging</title>
+            <categories>math.NA cs.CV cs.NA</categories>
+            <journal-ref>SIAM Journal on Scientific Computing 47(6), B1317-B1342 (2025)</journal-ref>
+            <doi>10.1137/24M1685055</doi>
+            <license>http://creativecommons.org/licenses/by/4.0/</license>
+            <abstract>Reconstructing cardiac electrical activity from body surface electric potential measurements results in the severely ill-posed inverse problem in electrocardiography. Many different regularization approaches have been proposed to improve numerical results and provide unique results. This work presents a novel approach for reconstructing the epicardial potential from body surface potential maps based on a space-time total variation-type regularization using finite elements, where a first-order primal-dual algorithm solves the underlying convex optimization problem. In several numerical experiments, the superior performance of this method and the benefit of space-time regularization for the reconstruction of epicardial potential on two-dimensional torso data and a three-dimensional rabbit heart compared to state-of-the-art methods are demonstrated.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+<record>
+                <header>
+        <identifier>oai:arXiv.org:2409.00696</identifier>
+        <datestamp>2026-11-26</datestamp>
+            <setSpec>cs:cs:CL</setSpec>
+            <setSpec>cs:cs:AI</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2409.00696</id>
+        <created>2026-11-25</created>
+            <updated>2026-11-26</updated>
+        <authors>
+                <author>
+                    <keyname>Dekoninck</keyname>
+                        <forenames>Jasper</forenames>
+                </author>
+                <author>
+                    <keyname>Baader</keyname>
+                        <forenames>Maximilian</forenames>
+                </author>
+                <author>
+                    <keyname>Vechev</keyname>
+                        <forenames>Martin</forenames>
+                </author>
+        </authors>
+        <title>Polyrating: A Cost-Effective and Bias-Aware Rating System for LLM Evaluation</title>
+            <categories>cs.CL cs.AI</categories>
+            <license>http://creativecommons.org/licenses/by/4.0/</license>
+            <abstract>Rating-based human evaluation has become an essential tool to accurately evaluate the impressive performance of large language models (LLMs). However, current rating systems suffer from several important limitations: first, they fail to account for biases that significantly influence evaluation results, second, they require large and expensive preference datasets to obtain accurate ratings, and third, they do not facilitate meaningful comparisons of model ratings across different tasks. To address these issues, we introduce Polyrating, an expressive and flexible rating system based on maximum a posteriori estimation that enables a more nuanced and thorough analysis of model performance at lower costs. Polyrating can detect and quantify biases affecting human preferences, ensuring fairer model comparisons. Further, Polyrating can reduce the cost of human evaluations by up to $59\%$ for new models and up to $77\%$ for new tasks by leveraging existing benchmark scores. Lastly, Polyrating enables direct comparisons of ratings across different tasks, providing a comprehensive understanding of an LLMs&#39; strengths, weaknesses, and relative performance across different applications.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+<record>
+                <header>
+        <identifier>oai:arXiv.org:2409.09045</identifier>
+        <datestamp>2026-11-26</datestamp>
+            <setSpec>cs:cs:CY</setSpec>
+            <setSpec>cs:cs:AI</setSpec>
+            <setSpec>cs:cs:CL</setSpec>
+            <setSpec>stat:stat:AP</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2409.09045</id>
+        <created>2026-11-25</created>
+            <updated>2026-11-26</updated>
+        <authors>
+                <author>
+                    <keyname>von der Heyde</keyname>
+                        <forenames>Leah</forenames>
+                </author>
+                <author>
+                    <keyname>Haensch</keyname>
+                        <forenames>Anna-Carolina</forenames>
+                </author>
+                <author>
+                    <keyname>Wenz</keyname>
+                        <forenames>Alexander</forenames>
+                </author>
+                <author>
+                    <keyname>Ma</keyname>
+                        <forenames>Bolei</forenames>
+                </author>
+        </authors>
+        <title>United in Diversity? Contextual Biases in LLM-Based Predictions of the 2024 European Parliament Elections</title>
+            <categories>cs.CY cs.AI cs.CL stat.AP</categories>
+            <license>http://creativecommons.org/licenses/by-nc-nd/4.0/</license>
+            <abstract>&#34;Silicon samples&#34; based on large language models (LLMs) have been argued to serve as efficient alternatives to surveys of humans, assuming that their training data includes information on human attitudes and behavior. However, LLM-generated survey data might exhibit biases, for example due to a lack of diversity in training and alignment processes, which risk reinforcing existing biases in research and policymaking. In this study, we examine to what extent LLM-based predictions of individual public opinion exhibit context-dependent biases by predicting the results of the 2024 EU elections. Before the elections have taken place, we prompt three LLMs with individual-level background information of 26,000 eligible European voters to predict each person&#39;s voting behavior. We show that when compared to the actual results, LLM-based predictions of future voting behavior largely fail, their accuracy is unequally distributed across national and linguistic contexts, and they require detailed attitudinal information in the prompt. The findings emphasize the limited applicability of silicon samples to public opinion prediction. In investigating their contextual biases, this study contributes to the understanding and mitigation of inequalities in the development of LLMs and their applications in computational social science.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+<record>
+                <header>
+        <identifier>oai:arXiv.org:2410.01124</identifier>
+        <datestamp>2026-11-26</datestamp>
+            <setSpec>cs:cs:CV</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2410.01124</id>
+        <created>2024-10-01</created>
+            <updated>2026-11-26</updated>
+        <authors>
+                <author>
+                    <keyname>Khajavi</keyname>
+                        <forenames>Siavash H.</forenames>
+                </author>
+                <author>
+                    <keyname>Moshtaghi</keyname>
+                        <forenames>Mehdi</forenames>
+                </author>
+                <author>
+                    <keyname>Yu</keyname>
+                        <forenames>Dikai</forenames>
+                </author>
+                <author>
+                    <keyname>Liu</keyname>
+                        <forenames>Zixuan</forenames>
+                </author>
+                <author>
+                    <keyname>Främling</keyname>
+                        <forenames>Kary</forenames>
+                </author>
+                <author>
+                    <keyname>Holmström</keyname>
+                        <forenames>Jan</forenames>
+                </author>
+        </authors>
+        <title>Synthetic imagery for fuzzy object detection: A comparative study</title>
+            <categories>cs.CV</categories>
+            <journal-ref>IEEE Access, Early Access, 2026</journal-ref>
+            <doi>10.1109/ACCESS.2026.3756886</doi>
+            <license>http://creativecommons.org/licenses/by-nc-sa/4.0/</license>
+            <abstract>The fuzzy object detection is a challenging field of research in computer vision (CV). Distinguishing between fuzzy and non-fuzzy object detection in CV is important. Fuzzy objects such as fire, smoke, mist, and steam present significantly greater complexities in terms of visual features, blurred edges, varying shapes, opacity, and volume compared to non-fuzzy objects such as trees and cars. Collection of a balanced and diverse dataset and accurate annotation is crucial to achieve better ML models for fuzzy objects, however, the task of collection and annotation is still highly manual. In this research, we propose and leverage an alternative method of generating and automatically annotating fully synthetic fire images based on 3D models for training an object detection model. Moreover, the performance, and efficiency of the trained ML models on synthetic images is compared with ML models trained on real imagery and mixed imagery. Findings proved the effectiveness of the synthetic data for fire detection, while the performance improves as the test dataset covers a broader spectrum of real fires. Our findings illustrates that when synthetic imagery and real imagery is utilized in a mixed training set the resulting ML model outperforms models trained on real imagery as well as models trained on synthetic imagery for detection of a broad spectrum of fires. The proposed method for automating the annotation of synthetic fuzzy objects imagery carries substantial implications for reducing both time and cost in creating computer vision models specifically tailored for detecting fuzzy objects.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+<record>
+                <header>
+        <identifier>oai:arXiv.org:2410.14816</identifier>
+        <datestamp>2026-11-26</datestamp>
+            <setSpec>cs:cs:IT</setSpec>
+            <setSpec>math:math:IT</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2410.14816</id>
+        <created>2026-11-25</created>
+            <updated>2026-11-26</updated>
+        <authors>
+                <author>
+                    <keyname>Lin</keyname>
+                        <forenames>Fangyuan</forenames>
+                </author>
+        </authors>
+        <title>Revisiting Unicity Distance: A Channel Transmission Perspective and Its Limits</title>
+            <categories>cs.IT math.IT</categories>
+            <msc-class>94A40, 94A60</msc-class>
+            <license>http://creativecommons.org/licenses/by/4.0/</license>
+            <abstract>This paper revisits the classical notion of unicity distance for substitution ciphers from an information-theoretic perspective. We frame simple-substitution encryption as a noisy transmission channel, in which the plaintext is the message, the unknown key is the noise, and the attacker is the receiver. Using typical sets to motivate the notion of meaningful plaintexts, we apply the channel coding theorem to blocks of plaintext encrypted with independent fresh keys. We show that a block length exceeding $H(K)/D$ permits reliable communication at the language&#39;s entropy rate using suitably chosen codebooks across many blocks. This provides a channel transmission interpretation of the classical unicity-distance formula. We then test how well this formula describes plaintext recovery when the message is a passage from six known novels. More than $99\%$ of the passages are uniquely identifiable at 18 letters, well before the classical estimate of about 28. N-gram language models, based on the frequencies of short letter sequences, predict the recovery probabilities much more closely. Hellman (1977) warned that the classical estimate can overstate security, but not by how much. Here it is off by about ten letters.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+<record>
+                <header>
+        <identifier>oai:arXiv.org:2410.23386</identifier>
+        <datestamp>2026-11-26</datestamp>
+            <setSpec>physics:physics:med-ph</setSpec>
+            <setSpec>cs:cs:AI</setSpec>
+            <setSpec>cs:cs:CV</setSpec>
+            <setSpec>cs:cs:LG</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2410.23386</id>
+        <created>2024-10-30</created>
+            <updated>2026-11-26</updated>
+        <authors>
+                <author>
+                    <keyname>Fernández-Martín</keyname>
+                        <forenames>Raquel</forenames>
+                </author>
+                <author>
+                    <keyname>Gijón</keyname>
+                        <forenames>Alfonso</forenames>
+                </author>
+                <author>
+                    <keyname>Feys</keyname>
+                        <forenames>Odile</forenames>
+                </author>
+                <author>
+                    <keyname>Juvené</keyname>
+                        <forenames>Elodie</forenames>
+                </author>
+                <author>
+                    <keyname>Aeby</keyname>
+                        <forenames>Alec</forenames>
+                </author>
+                <author>
+                    <keyname>Urbain</keyname>
+                        <forenames>Charline</forenames>
+                </author>
+                <author>
+                    <keyname>De Tiège</keyname>
+                        <forenames>Xavier</forenames>
+                </author>
+                <author>
+                    <keyname>Wens</keyname>
+                        <forenames>Vincent</forenames>
+                </author>
+        </authors>
+        <title>STIED: A deep learning model for the SpatioTemporal detection of focal Interictal Epileptiform Discharges with MEG</title>
+            <categories>physics.med-ph cs.AI cs.CV cs.LG</categories>
+            <comments>10 pages, 7 figures</comments>
+            <journal-ref>Sci. Rep. 15, 21017 (2025)</journal-ref>
+            <doi>10.1038/s41598-025-03880-1</doi>
+            <license>http://creativecommons.org/licenses/by-nc-nd/4.0/</license>
+            <abstract>Magnetoencephalography (MEG) allows the non-invasive detection of interictal epileptiform discharges (IEDs). Clinical MEG analysis in epileptic patients traditionally relies on the visual identification of IEDs, which is time consuming and partially subjective. Automatic, data-driven detection methods exist but show limited performance. Still, the rise of deep learning (DL)-with its ability to reproduce human-like abilities-could revolutionize clinical MEG practice. Here, we developed and validated STIED, a simple yet powerful supervised DL algorithm combining two convolutional neural networks with temporal (1D time-course) and spatial (2D topography) features of MEG signals inspired from current clinical guidelines. Our DL model enabled both temporal and spatial localization of IEDs in patients suffering from focal epilepsy with frequent and high amplitude spikes (FE group), with high-performance metrics-accuracy, specificity, and sensitivity all exceeding 85%-when learning from spatiotemporal features of IEDs. This performance can be attributed to our handling of input data, which mimics established clinical MEG practice. Reverse engineering further revealed that STIED encodes fine spatiotemporal features of IEDs rather than their mere amplitude. The model trained on the FE group also showed promising results when applied to a separate group of presurgical patients with different types of refractory focal epilepsy, though further work is needed to distinguish IEDs from physiological transients. This study paves the way of incorporating STIED and DL algorithms into the routine clinical MEG evaluation of epilepsy.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+<record>
+                <header>
+        <identifier>oai:arXiv.org:2411.09459</identifier>
+        <datestamp>2026-11-26</datestamp>
+            <setSpec>cs:cs:LG</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2411.09459</id>
+        <created>2026-11-25</created>
+            <updated>2026-11-26</updated>
+        <authors>
+                <author>
+                    <keyname>Shalev</keyname>
+                        <forenames>Guy</forenames>
+                </author>
+                <author>
+                    <keyname>Kratzert</keyname>
+                        <forenames>Frederik</forenames>
+                </author>
+        </authors>
+        <title>Caravan MultiMet: Extending Caravan with Multiple Weather Nowcasts and Forecasts</title>
+            <categories>cs.LG</categories>
+            <license>http://creativecommons.org/licenses/by/4.0/</license>
+            <abstract>The Caravan large-sample hydrology dataset (Kratzert et al., 2023) was created to standardize and harmonize streamflow data from various regional datasets, combined with globally available meteorological forcing and catchment attributes. This community-driven project also allows researchers to conveniently extend the dataset for additional basins, as done 6 times to date (see https://github.com/kratzert/Caravan/discussions/10). We present a novel extension to Caravan, focusing on enriching the meteorological forcing data. Our extension adds three precipitation nowcast products (CPC, IMERG v07 Early, and CHIRPS) and three weather forecast products (ECMWF IFS HRES, GraphCast, and CHIRPS-GEFS) to the existing ERA5-Land reanalysis data. The inclusion of diverse data sources, particularly weather forecasts, enables more robust evaluation and benchmarking of hydrological models, especially for real-time forecasting scenarios. To the best of our knowledge, this extension makes Caravan the first large-sample hydrology dataset to incorporate weather forecast data, significantly enhancing its capabilities and fostering advancements in hydrological research, benchmarking, and real-time hydrologic forecasting. The data is publicly available under a CC-BY-4.0 license on Zenodo in two parts (https://zenodo.org/records/14161235, https://zenodo.org/records/14161281) and on Google Cloud Platform (GCP) - see more under the Data Availability chapter.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+<record>
+                <header>
+        <identifier>oai:arXiv.org:2412.08534</identifier>
+        <datestamp>2026-11-26</datestamp>
+            <setSpec>cs:cs:DC</setSpec>
+            <setSpec>cs:cs:CR</setSpec>
+            <setSpec>cs:cs:LG</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2412.08534</id>
+        <created>2026-11-25</created>
+            <updated>2026-11-26</updated>
+        <authors>
+                <author>
+                    <keyname>Chen</keyname>
+                        <forenames>Dong</forenames>
+                </author>
+                <author>
+                    <keyname>Dethise</keyname>
+                        <forenames>Alice</forenames>
+                </author>
+                <author>
+                    <keyname>Akkus</keyname>
+                        <forenames>Istemi Ekin</forenames>
+                </author>
+                <author>
+                    <keyname>Rimac</keyname>
+                        <forenames>Ivica</forenames>
+                </author>
+                <author>
+                    <keyname>Koskela</keyname>
+                        <forenames>Antti</forenames>
+                </author>
+                <author>
+                    <keyname>Canini</keyname>
+                        <forenames>Marco</forenames>
+                </author>
+                <author>
+                    <keyname>Wang</keyname>
+                        <forenames>Wei</forenames>
+                </author>
+                <author>
+                    <keyname>Chen</keyname>
+                        <forenames>Ruichuan</forenames>
+                </author>
+        </authors>
+        <title>Protecting Confidentiality, Privacy and Integrity in Collaborative Learning</title>
+            <categories>cs.DC cs.CR cs.LG</categories>
+            <license>http://creativecommons.org/licenses/by-nc-nd/4.0/</license>
+            <abstract>A collaboration between dataset owners and model owners is needed for effective machine learning (ML) training. During this collaboration, however, dataset owners and model owners want to protect the confidentiality of their respective assets (i.e., datasets, models and training code), with the dataset owners also caring about the privacy of individual users whose data is in the datasets. Existing solutions provide limited confidentiality for models and training code, suffer from data privacy issues, or incur unacceptable performance.
+  We present Citadel++, a collaborative ML training system to simultaneously protect the confidentiality of datasets, models and training code as well as the privacy of individual user data. Specifically, Citadel++ takes a chained approach. First, we employ the Virtual Machine-level Trusted Execution Environments (TEEs) as the training runtime to provide confidentiality protections for datasets, model and training code. Second, we create a privacy barrier that improves upon differential privacy techniques to safeguard the privacy of individual user data while maintaining model utility. Third, we construct and optimize a Virtual Machine Privilege Level (VMPL)-enforced fine-grained sandbox to regulate the dataflow in the system to ensure that our privacy barrier is always applied even when the model and training code maybe maliciously designed. Finally, we employ specific TEE capabilities to ensure the integrity of our privacy barrier and sandboxing mechanisms for their correct execution.
+  To our knowledge, Citadel++ is the first collaborative training system providing strong confidentiality and privacy protections for dataset owners and model owners simultaneously. We analyze Citadel++ security properties and implement a full prototype. Our evaluation shows that Citadel++ provides strong guarantees with modest overheads.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+<record>
+                <header>
+        <identifier>oai:arXiv.org:2412.09969</identifier>
+        <datestamp>2026-11-26</datestamp>
+            <setSpec>math:math:CO</setSpec>
+            <setSpec>cs:cs:DM</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2412.09969</id>
+        <created>2026-11-24</created>
+            <updated>2026-11-26</updated>
+        <authors>
+                <author>
+                    <keyname>Daneels</keyname>
+                        <forenames>Matias</forenames>
+                </author>
+                <author>
+                    <keyname>Goedgebeur</keyname>
+                        <forenames>Jan</forenames>
+                </author>
+                <author>
+                    <keyname>Renders</keyname>
+                        <forenames>Jarne</forenames>
+                </author>
+        </authors>
+        <title>Infinite families of planar graphs of a given injective chromatic number</title>
+            <categories>math.CO cs.DM</categories>
+            <comments>15 pages</comments>
+            <msc-class>05C10, 05C15, 05C85, 68R10, 90C35</msc-class>
+            <license>http://arxiv.org/licenses/nonexclusive-distrib/1.0/</license>
+            <abstract>An injective colouring of a graph is a colouring in which every two vertices sharing a common neighbour receive a different colour. Chen, Hahn, Raspaud and Wang conjectured that every planar graph of maximum degree $Δ\ge 3$ admits an injective colouring with at most $\lceil 3Δ/2\rceil$ colours. This was later disproved by Lužar and Škrekovski for certain small and even values of $Δ$ and they proposed a new refined conjecture. Using an algorithm for determining the injective chromatic number of a graph, i.e. the smallest number of colours for which the graph admits an injective colouring, we give computational evidence for Lužar and Škrekovski&#39;s conjecture and extend their results by presenting an infinite family of $3$-connected planar graphs for each $Δ$ (except for $4$) attaining their bound, whereas they only gave a finite amount of examples for each $Δ$. Hence, together with another infinite family of maximum degree $4$, we provide infinitely many counterexamples to the conjecture by Chen et al. for each $Δ$ if $4\le Δ\le 7$ and every even $Δ\ge 8$. We provide similar evidence for analogous conjectures by La and Štorgel and Lužar, Škrekovski and Tancer when the girth is restricted as well. Also in these cases we provide infinite families of $3$-connected planar graphs attaining the bounds of these conjectures for certain maximum degrees $Δ\geq 3$.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+<record>
+                <header>
+        <identifier>oai:arXiv.org:2412.14199</identifier>
+        <datestamp>2026-11-26</datestamp>
+            <setSpec>cs:cs:HC</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2412.14199</id>
+        <created>2026-11-25</created>
+            <updated>2026-11-26</updated>
+        <authors>
+                <author>
+                    <keyname>Hosanagar</keyname>
+                        <forenames>Kartik</forenames>
+                </author>
+                <author>
+                    <keyname>Ahn</keyname>
+                        <forenames>Daehwan</forenames>
+                </author>
+        </authors>
+        <title>Designing human and generative AI collaboration: Trade-offs in productivity, satisfaction, and creative diversity</title>
+            <categories>cs.HC</categories>
+            <comments>Published in PNAS Nexus 5(11), pgag353 (2026). Supplementary Information is available with the published article at https://doi.org/10.1093/pnasnexus/pgag353</comments>
+            <journal-ref>PNAS Nexus 5(11), pgag353 (2026)</journal-ref>
+            <doi>10.1093/pnasnexus/pgag353</doi>
+            <license>http://creativecommons.org/licenses/by/4.0/</license>
+            <abstract>Rapid advances in generative AI have raised hopes for major productivity gains but recent research has also raised concerns about declining worker satisfaction and reduced creative diversity. While prior research has documented each of these effects individually, it remains unclear how collaboration design shapes the costs that accompany AI-enabled productivity gains. We address this question through a human-subjects experiment on a 1,000-word creative writing task, comparing three human-AI collaboration designs. Completion time was similar across the three designs but quality, satisfaction, and diversity differed across them. The Human Confirmation design, in which AI led ideation, outlining, drafting, and editing while humans primarily confirmed or rejected output, showed the clearest downsides: lower quality and satisfaction, and lower aggregate genre and semantic diversity. By contrast, designs that preserved human involvement in preproduction or throughout the writing process avoided the clearest quality and satisfaction losses without requiring longer overall completion times. Preserving active human involvement in preproduction was also associated with lower aggregate similarity in content than Human Confirmation. These findings show that collaboration design substantially reshapes trade-offs between efficiency, quality, satisfaction, and diversity, suggesting that the central challenge is not whether to adopt AI, but how to allocate creative control between humans and AI. That choice shapes not only the output of creative work but the experience of creative agency.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+<record>
+                <header>
+        <identifier>oai:arXiv.org:2412.16780</identifier>
+        <datestamp>2026-11-26</datestamp>
+            <setSpec>cs:cs:LG</setSpec>
+            <setSpec>cs:cs:CV</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2412.16780</id>
+        <created>2026-11-24</created>
+            <updated>2026-11-26</updated>
+        <authors>
+                <author>
+                    <keyname>Sun</keyname>
+                        <forenames>Changchang</forenames>
+                </author>
+                <author>
+                    <keyname>Wang</keyname>
+                        <forenames>Ren</forenames>
+                </author>
+                <author>
+                    <keyname>Zhang</keyname>
+                        <forenames>Yihua</forenames>
+                </author>
+                <author>
+                    <keyname>Jia</keyname>
+                        <forenames>Jinghan</forenames>
+                </author>
+                <author>
+                    <keyname>Liu</keyname>
+                        <forenames>Jiancheng</forenames>
+                </author>
+                <author>
+                    <keyname>Liu</keyname>
+                        <forenames>Gaowen</forenames>
+                </author>
+                <author>
+                    <keyname>Yan</keyname>
+                        <forenames>Yan</forenames>
+                </author>
+                <author>
+                    <keyname>Liu</keyname>
+                        <forenames>Sijia</forenames>
+                </author>
+        </authors>
+        <title>Forget Vectors at Play: Universal Input Perturbations Driving Machine Unlearning in Image Classification and Generation</title>
+            <categories>cs.LG cs.CV</categories>
+            <license>http://arxiv.org/licenses/nonexclusive-distrib/1.0/</license>
+            <abstract>Machine unlearning (MU), which seeks to erase the influence of specific unwanted data from already-trained models, is becoming increasingly vital in model editing, particularly to comply with evolving data regulations like the &#34;right to be forgotten&#34;. Conventional MU approaches are predominantly model-based, typically requiring retraining or fine-tuning the model&#39;s weights to meet unlearning requirements. In this work, we approach the MU problem from an input perturbation-based perspective, where the model weights remain intact throughout the unlearning process. We demonstrate the existence of a proactive input-based unlearning strategy, referred to forget vector, which can be generated as an input-agnostic data perturbation and remains as effective as model-based approximate unlearning approaches in both image classification and image generation. For image classification, we demonstrate that forget vector can induce effective class-wise and random data forgetting in frozen classifiers while preserving performance on retained data. We also explore forget vector arithmetic, whereby multiple class-specific forget vectors can be combined through simple operations (e.g., linear combinations) to generate new forget vectors for unseen unlearning tasks, such as forgetting arbitrary subsets across classes. For image generation, we extend forget vector to conditional diffusion models by jointly perturbing the noisy input and conditioning embeddings of frozen denoisers, enabling targeted removal of unwanted classes and concepts from generated outputs. Extensive experiments on both image classification and image generation validate the effectiveness and adaptability of the forget vector, showcasing its competitive performance relative to state-of-the-art model-based methods while achieving superior parameter efficiency.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+<record>
+                <header>
+        <identifier>oai:arXiv.org:2501.03095</identifier>
+        <datestamp>2026-11-26</datestamp>
+            <setSpec>cs:cs:CV</setSpec>
+            <setSpec>cs:cs:NE</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2501.03095</id>
+        <created>2026-11-24</created>
+            <updated>2026-11-26</updated>
+        <authors>
+                <author>
+                    <keyname>Khosrowshahli</keyname>
+                        <forenames>Rasa</forenames>
+                </author>
+                <author>
+                    <keyname>Rahnamayan</keyname>
+                        <forenames>Shahryar</forenames>
+                </author>
+                <author>
+                    <keyname>Ombuki-Berman</keyname>
+                        <forenames>Beatrice</forenames>
+                </author>
+        </authors>
+        <title>A Structure-Agnostic Multi-Objective Evolutionary Weight-Sharing Compression Framework for Deep Neural Networks</title>
+            <categories>cs.CV cs.NE</categories>
+            <comments>Accepted for publication in IEEE Transactions on Big Data</comments>
+            <doi>10.1109/TBDATA.2026.3744883</doi>
+            <license>http://arxiv.org/licenses/nonexclusive-distrib/1.0/</license>
+            <abstract>Deep neural networks (DNNs) have large parameter sets that are costly to store and to deploy on resource-constrained devices. Weight-sharing compression replaces the many distinct weight values of a network with a small codebook of shared values, called codewords. Prior methods build the codebook by clustering, typically with K-means, which is expensive on models with millions of parameters and must be refit for every codebook size. To stay tractable, clustering is often applied per layer, which requires the network&#39;s layer boundaries, tensor shapes, and channel counts. We propose Uniform-Binned Entropy-Constrained Scalar Quantization (UB-ECSQ) with NSGA-II, a retraining- and gradient-free, structure-agnostic, multi-objective compression framework that treats the network as a closed-box. It flattens all parameters into a single vector that shares one codebook. Uniform Binning Quantization (UBQ) maps the vector onto equal-width uniform bins in linear time and represents each occupied bin by its centroid. Entropy-Constrained Scalar Quantization (ECSQ) then merges neighboring bins, trading the added distortion against the entropy of bin occupancy. Dynamic programming finds the optimal merge from bin statistics alone, without any forward or backward pass. NSGA-II searches over only two variables, the number of bins and the merge ratio, and returns a Pareto front of compressed models that trade accuracy against compression ratio (CR). Within a 1% drop in accuracy, and averaged over five seeds, our Pareto fronts reach CRs of 20.8 and 12.9 for ResNet-18 on CIFAR-10 and CIFAR-100, 10.4 to 12.3 for ResNet-18/34/50/101 on ImageNet-1K, 18.4 for VGG16-BN, and 9.0 for ViT-B/16. At this budget, our framework attains a higher CR than every baseline evaluated in each setting. Over the whole objective space, our final Pareto front also achieves the highest hypervolume in all eight settings.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+<resumptionToken cursor="0" completeListSize="2600">TESTTOKEN</resumptionToken>
+</ListRecords>
+</OAI-PMH>

@@ -33,6 +33,30 @@ services:
       retries: 10
       start_period: 30s
 
+  # Scheduled graph updater (build_graph/updater). Not started by `up` — it
+  # only runs on demand via the `update` profile, e.g. from the systemd timer
+  # in deploy/systemd/:
+  #   docker compose --profile update run --rm updater                      # weekly update
+  #   docker compose --profile update run --rm updater updater.refresh_counts --max-batches 600
+  # Talks to Neo4j over the internal compose network (no TLS, nothing exposed).
+  updater:
+    build:
+      context: .
+      dockerfile: build_graph/Dockerfile
+    profiles: ["update"]
+    depends_on:
+      neo4j:
+        condition: service_healthy
+    environment:
+      NEO4J_URI: bolt://neo4j:7687
+      NEO4J_USER: neo4j
+      NEO4J_PASSWORD: "${NEO4J_PASSWORD:?set NEO4J_PASSWORD in .env}"
+    volumes:
+      - ./data/updater:/state
+    # Measured ~330MB peak for global PageRank over 1.1M nodes / 4.4M edges.
+    # The cap keeps a runaway run from taking memory from Neo4j/Paperverse.
+    mem_limit: 768m
+
 volumes:
   neo4j_data:
   neo4j_logs:

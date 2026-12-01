@@ -4,18 +4,18 @@ import pandas as pd
 
 def load_processed_paper_ids(filename="data/references_complete.jsonl"):
     if not os.path.exists(filename):
-        return set()
+        return {}
 
     cited_paper_ids = {}
     with open(filename, 'r') as f:
         for line in f:
             citation = json.loads(line)
+            # Each line is one reference: citedPaper is the referenced paper.
+            # Lines without citingPaperId are skipped (previously they re-used
+            # the previous line's values, or crashed on the first line).
             if 'citingPaperId' in citation:
-                processed_paper_id = citation['citedPaper']['paperId']
-                citationCount = citation['citedPaper']['citationCount']
-                year = citation['citedPaper']['year']
-            
-            cited_paper_ids[processed_paper_id] = (citationCount, year)
+                cited_paper = citation['citedPaper']
+                cited_paper_ids[cited_paper['paperId']] = (cited_paper['citationCount'], cited_paper['year'])
 
     return cited_paper_ids
 

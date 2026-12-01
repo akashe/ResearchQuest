@@ -1,0 +1,12 @@
+[Unit]
+Description=Run the ResearchQuest graph update weekly
+
+[Timer]
+# Sundays 03:17 UTC (quiet hours). Persistent: if the VM was down at that
+# time, run once at next boot.
+OnCalendar=Sun *-*-* 03:17:00 UTC
+Persistent=true
+RandomizedDelaySec=10m
+
+[Install]
+WantedBy=timers.target

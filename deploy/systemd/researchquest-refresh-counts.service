@@ -1,0 +1,14 @@
+[Unit]
+Description=ResearchQuest citation-count refresh (resumable)
+After=docker.service
+Requires=docker.service
+
+[Service]
+Type=oneshot
+WorkingDirectory=/opt/researchquest
+# ~600 batches x 500 papers per run; the walk over ~1.1M papers resumes where
+# it stopped, so the whole graph is refreshed every few runs.
+ExecStart=/usr/bin/docker compose -f docker-compose.yml -f docker-compose.prod.yml --profile update run --rm updater updater.refresh_counts --max-batches 600
+Nice=10
+IOSchedulingClass=idle
+TimeoutStartSec=8h

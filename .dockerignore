@@ -1,0 +1,8 @@
+.git
+data
+logs
+.venv
+**/__pycache__
+build_graph/tests
+build_graph/citation_network_new
+terraform

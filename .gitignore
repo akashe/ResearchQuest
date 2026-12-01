@@ -23,3 +23,5 @@ terraform/*.auto.tfvars
 llm_sessions/claude_code_session_28th_jul_26.md
 llm_sessions/temp_readme.md
 .claude/*
+build_graph/tests/.pytest_cache/
+.pytest_cache/

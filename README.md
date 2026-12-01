@@ -29,8 +29,13 @@ state-of-the-art summary or answers a custom question over the results.
 - `app.py`, `genai.py`, `neo4j_operations.py` — the Streamlit app
 - `mcp_server.py`, `neo4j_operations_mcp.py` — the MCP server (no Streamlit
   dependency; same graph, exposed as tools for Claude Code)
-- `build_graph/` — the ingestion pipeline: arXiv metadata → Semantic Scholar
-  paper/citation lookup → pruning → graph export (nodes/edges CSVs)
+- `build_graph/` — the initial offline build (arXiv metadata → Semantic Scholar
+  reference lookup → pruning → graph export) and `build_graph/updater/`, the
+  scheduled incremental updater (arXiv OAI-PMH → Semantic Scholar batch API →
+  Neo4j, weekly via systemd on the VM). See `build_graph/README.md`.
+- `topic_subgraph.py` — topic subgraph + PageRank builder shared by the app,
+  the MCP server and the updater
+- `deploy/systemd/` — timers that run the updater on the VM
 - `docker-compose.yml` / `docker-compose.prod.yml` / `nginx/` — Neo4j+GDS
   deployment and its TLS bolt proxy (see **Deployment** below)
 - `terraform/` — provisions the Hetzner VM this runs on
@@ -115,6 +120,14 @@ renewal, so the proxy always picks up the new cert without anyone watching it.
 See `llm_sessions/temp_readme.md` for the full phase-by-phase deployment log,
 including a symlink-mounting gotcha with certbot's directory layout that's
 worth knowing about if this ever needs rebuilding from scratch.
+
+## Keeping the graph current
+
+`build_graph/updater` runs weekly on the VM (`deploy/systemd/`): it harvests new
+arXiv papers, resolves them and their references through Semantic Scholar's
+batch API (no API key needed), merges them into Neo4j, recomputes global
+PageRank and rebuilds registered topics. Setup and the deploy runbook are in
+`build_graph/README.md`.
 
 ## Known constraints
 

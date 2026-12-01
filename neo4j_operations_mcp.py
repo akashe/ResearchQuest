@@ -11,6 +11,7 @@ from tqdm import tqdm
 import os
 from pathlib import Path
 from dotenv import load_dotenv
+from topic_subgraph import create_topic_subgraph as _create_topic_subgraph
 
 load_dotenv(Path(__file__).parent / ".env")
 
@@ -138,59 +139,10 @@ def load_data_if_missing():
         logger.info("Data already exists in Neo4j.")
 
 
-def create_topic_subgraph(topic, topic_name, graph_name, validate_relationships):
-    index_check = 'SHOW FULLTEXT INDEXES WHERE name = "paperAbstractIndex"'
-    check_index_results = run_query(index_check)
-
-    if len(check_index_results) == 0:
-        logger.info("Creating fulltext index for paper abstracts.")
-        run_query('CREATE FULLTEXT INDEX paperAbstractIndex FOR (p:Paper) ON EACH [p.label, p.abstract];')
-        # CREATE FULLTEXT INDEX only kicks off background population — querying
-        # it immediately (gds.graph.project.cypher does, via
-        # db.index.fulltext.queryNodes) can fail with "Expected index to come
-        # online within a reasonable time" over ~1.1M nodes. Block until ready.
-        logger.info("Waiting for fulltext index to come online...")
-        run_query("CALL db.awaitIndex('paperAbstractIndex', 300)")
-
-    graph_name = f"subgraph_{topic_name.replace(' ', '_')}"
-
-    exists_q = f'CALL gds.graph.exists("{graph_name}") YIELD exists RETURN exists'
-    exists = run_query(exists_q)
-    if exists and exists[0]['exists']:
-        logger.info(f"Subgraph {graph_name} already exists. Dropping it.")
-        run_query(f"CALL gds.graph.drop('{graph_name}');")
-        run_query(f'MATCH (n) REMOVE n.{topic_name}, n.pageRank_{topic_name};')
-
-    topic_terms = [i.strip() for i in topic.split(",")]
-    topic_terms.extend([i.lower() for i in topic_terms])
-    lucene_query = '" OR "'.join(topic_terms)
-    lucene_query = f'"{lucene_query}"'
-    lucene_query = lucene_query.replace('"', '\\"')
-
-    proj_q = f'''
-    CALL gds.graph.project.cypher(
-      "{graph_name}",
-      "
-        CALL db.index.fulltext.queryNodes('paperAbstractIndex', \\'{lucene_query}\\')
-        YIELD node RETURN id(node) AS id
-      ",
-      "
-        CALL db.index.fulltext.queryNodes('paperAbstractIndex', \\'{lucene_query}\\')
-        YIELD node AS a
-        WITH collect(id(a)) AS ids
-        MATCH (x:Paper)-[:CITES]->(y:Paper)
-        WHERE id(x) IN ids AND id(y) IN ids
-        RETURN id(x) AS source, id(y) AS target
-      ",
-      {{ validateRelationships: {str(validate_relationships).lower()} }}
-    )
-    '''
-    logger.info(pformat(run_query(proj_q)))
-
-    pr_q = f'CALL gds.pageRank.write("{graph_name}", {{ writeProperty: "pageRank_{topic_name}" }});'
-    logger.info(pformat(run_query(pr_q)))
-  
-  
+def create_topic_subgraph(topic, topic_name, graph_name=None, validate_relationships=True):
+    """Build/rebuild a topic subgraph. graph_name is derived from topic_name and
+    kept only for call-site compatibility. See topic_subgraph.py."""
+    return _create_topic_subgraph(run_query, topic, topic_name, validate_relationships)
 
 
 def get_top_papers_per_year(topic_name, from_year=2022, papers_per_year=20):

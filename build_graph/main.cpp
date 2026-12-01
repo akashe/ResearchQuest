@@ -31,7 +31,7 @@ struct VertexProperties {
     string name;
     string url;
     string id;
-    int centrality;
+    int citation_count;
     int year;
     string abstract;
 };
@@ -59,7 +59,7 @@ int csv_lines_processed = 0;
 int csv_lines_skipped = 0;
 int json_lines_processed = 0;
 int json_lines_skipped = 0;
-int citing_nodes_created = 0;
+int unknown_paper_nodes_created = 0;
 
 std::string ReplaceAll(std::string str, const std::string& from, const std::string& to) {
     size_t start_pos = 0;
@@ -148,7 +148,7 @@ void load_paper_info(const string& csv_filename) {
             g[v].name = title;
             g[v].url = url;
             g[v].id = paperId; 
-            g[v].centrality = citationCountInt;
+            g[v].citation_count = citationCountInt;
             g[v].year = yearInt;
             g[v].abstract = abstract; // Store abstract in vertex properties
             csv_lines_processed++;
@@ -186,64 +186,65 @@ void parse_jsonl_file(const string& filename) {
         }
 
         // Get citingPaperId
-        auto citingPaperIdItr = d.FindMember("citingPaperId");
-        if (citingPaperIdItr == d.MemberEnd() || !citingPaperIdItr->value.IsString()) {
+        auto paperIdItr = d.FindMember("citingPaperId");
+        if (paperIdItr == d.MemberEnd() || !paperIdItr->value.IsString()) {
             cerr << "Skipping malformed JSON line: " << line << endl;
             json_lines_skipped++;
             continue;
         }
-        string citing_paper_id = citingPaperIdItr->value.GetString();
+        string paper_id = paperIdItr->value.GetString();
 
         // Get citedPaper object
-        auto citedPaperItr = d.FindMember("citedPaper");
-        if (citedPaperItr == d.MemberEnd() || !citedPaperItr->value.IsObject()) {
+        auto refPaperItr = d.FindMember("citedPaper");
+        if (refPaperItr == d.MemberEnd() || !refPaperItr->value.IsObject()) {
             cerr << "Skipping malformed JSON line: " << line << endl;
             json_lines_skipped++;
             continue;
         }
-        const Value& citedPaper = citedPaperItr->value;
+        const Value& refPaper = refPaperItr->value;
 
         // Extract citedPaper fields
-        string cited_paper_id = citedPaper.HasMember("paperId") && citedPaper["paperId"].IsString() ? citedPaper["paperId"].GetString() : "unknown";
-        string cited_paper_title = citedPaper.HasMember("title") && citedPaper["title"].IsString() ? escape_dot_string(citedPaper["title"].GetString()) : "unknown";
-        int cited_paper_year = citedPaper.HasMember("year") && citedPaper["year"].IsInt() ? citedPaper["year"].GetInt() : 0;
-        int cited_paper_citations = citedPaper.HasMember("citationCount") && citedPaper["citationCount"].IsInt() ? citedPaper["citationCount"].GetInt() : 0;
-        string cited_paper_abstract_old = citedPaper.HasMember("abstract") && citedPaper["abstract"].IsString() ? citedPaper["abstract"].GetString() : "";
-        string cited_paper_abstract = ReplaceAll(cited_paper_abstract_old, std::string("\n"), std::string(" "));
+        string ref_paper_id = refPaper.HasMember("paperId") && refPaper["paperId"].IsString() ? refPaper["paperId"].GetString() : "unknown";
+        string ref_paper_title = refPaper.HasMember("title") && refPaper["title"].IsString() ? escape_dot_string(refPaper["title"].GetString()) : "unknown";
+        int ref_paper_year = refPaper.HasMember("year") && refPaper["year"].IsInt() ? refPaper["year"].GetInt() : 0;
+        int ref_paper_citations = refPaper.HasMember("citationCount") && refPaper["citationCount"].IsInt() ? refPaper["citationCount"].GetInt() : 0;
+        string ref_paper_abstract_old = refPaper.HasMember("abstract") && refPaper["abstract"].IsString() ? refPaper["abstract"].GetString() : "";
+        string ref_paper_abstract = ReplaceAll(ref_paper_abstract_old, std::string("\n"), std::string(" "));
 
         string url_start = "https://www.semanticscholar.org/paper/";
 
         
         
         lock_guard<mutex> lock(mtx);
-        if (node_map.find(cited_paper_id) == node_map.end()) {
-            // If the cited paper is not in the initial set, add it as an isolated node
+        if (node_map.find(ref_paper_id) == node_map.end()) {
+            // Referenced paper not in the CSV paper set: add it as a node built from
+            // the reference's own metadata.
             Vertex v = add_vertex(g);
-            node_map[cited_paper_id] = v;
-            g[v].name = cited_paper_title;
-            g[v].url = url_start + cited_paper_id;
-            g[v].centrality = cited_paper_citations;
-            g[v].year = cited_paper_year;
-            g[v].abstract = cited_paper_abstract; 
-            g[v].id = cited_paper_id; 
+            node_map[ref_paper_id] = v;
+            g[v].name = ref_paper_title;
+            g[v].url = url_start + ref_paper_id;
+            g[v].citation_count = ref_paper_citations;
+            g[v].year = ref_paper_year;
+            g[v].abstract = ref_paper_abstract; 
+            g[v].id = ref_paper_id; 
         }
-        if (node_map.find(citing_paper_id) == node_map.end()) {
-            // If the citing paper is not in the initial set, add it as an isolated node
+        if (node_map.find(paper_id) == node_map.end()) {
+            // Paper whose references these are, but missing from the CSV set: add a
+            // placeholder node (after prune_data.py both ends are always in the set).
             Vertex v = add_vertex(g);
-            node_map[citing_paper_id] = v;
-            g[v].name = citing_paper_id;
-            g[v].url = url_start + citing_paper_id;
-            g[v].centrality = 0;
+            node_map[paper_id] = v;
+            g[v].name = paper_id;
+            g[v].url = url_start + paper_id;
+            g[v].citation_count = 0;
             g[v].year = 0;
             g[v].abstract = "";
-            g[v].id = citing_paper_id;
-            citing_nodes_created++;
+            g[v].id = paper_id;
+            unknown_paper_nodes_created++;
         }
 
-        // if ((node_map[citing_paper_id]["year"] - node_map[cited_paper_id]["year"]  == 1) || (node_map[citing_paper_id]["year"] - node_map[cited_paper_id]["year"]   == 0)) {
         
-        add_edge(node_map[citing_paper_id], node_map[cited_paper_id], g);
-        // add_edge(node_map[cited_paper_id], node_map[citing_paper_id], g);
+        // Edge direction: paper -> paper it references, i.e. (:Paper)-[:CITES]->(:Paper).
+        add_edge(node_map[paper_id], node_map[ref_paper_id], g);
 
         
 
@@ -266,7 +267,7 @@ public:
     void operator()(ostream& out, const VertexOrEdge& v) const {
         out << "[label=\"" << g[v].name << "\"";
         out << ", year=\"" << g[v].year << "\"";
-        out << ", citationCount=\"" << g[v].centrality << "\"";
+        out << ", citationCount=\"" << g[v].citation_count << "\"";
         out << ", url=\"" << g[v].url << "\"";
         out << ", id=\"" << g[v].id << "\"";
         out << ", abstract=\"" << escape_dot_string(g[v].abstract) << "\"";
@@ -278,6 +279,13 @@ private:
 };
 
 
+// NOTE: this ranking is not standard PageRank and runs against the citation
+// direction: adjacencyMatrix(source, target) = 1 for source -> target, and
+// ranks = A * ranks gives each paper the sum of the ranks of the papers it
+// *references*, without dividing by out-degree. Papers with long reference
+// lists rank highest. The graph updater replaces the stored pageRank with
+// standard PageRank (build_graph/updater/pagerank.py); after loading a graph
+// built by this program, run `python -m updater.recompute_pagerank`.
 void calculate_pagerank(const Graph& g, std::unordered_map<string, double>& pageRanks) {
     int numNodes = num_vertices(g);
     vector<Eigen::Triplet<double>> tripletList;
@@ -305,14 +313,14 @@ void calculate_pagerank(const Graph& g, std::unordered_map<string, double>& page
     // Find max citations for normalization
     int maxCitations = 0;
     for (tie(vi, vi_end) = vertices(g); vi != vi_end; ++vi) {
-        maxCitations = max(maxCitations, g[*vi].centrality);
+        maxCitations = max(maxCitations, g[*vi].citation_count);
     }
 
     // Initialize ranks with citation count bias (matching original)
     Eigen::VectorXd ranks(numNodes);
     for (tie(vi, vi_end) = vertices(g); vi != vi_end; ++vi) {
         int mappedId = idMapping[*vi];
-        double normalizedCitation = log(g[*vi].centrality + 1) / log(maxCitations + 1);
+        double normalizedCitation = log(g[*vi].citation_count + 1) / log(maxCitations + 1);
         ranks[mappedId] = normalizedCitation;
     }
     ranks /= ranks.sum();
@@ -381,7 +389,7 @@ void updateDotFile(const Graph& g, const std::unordered_map<string, double>& pag
         string id = to_string(*vi);
         outfile << id << "[label=\"" << g[*vi].name << "\"";
         outfile << ", year=\"" << g[*vi].year << "\"";
-        outfile << ", citationCount=\"" << g[*vi].centrality << "\"";
+        outfile << ", citationCount=\"" << g[*vi].citation_count << "\"";
         outfile << ", url=\"" << g[*vi].url << "\"";
         outfile << ", id=\"" << g[*vi].id << "\"";
         outfile << ", abstract=\"" << escape_dot_string(g[*vi].abstract) << "\"";
@@ -449,7 +457,7 @@ void store_all_data(const Graph& g, sqlite3* db, const std::unordered_map<string
         sqlite3_bind_text(node_stmt, 1, id.c_str(), -1, SQLITE_STATIC);
         sqlite3_bind_text(node_stmt, 2, g[*vi].name.c_str(), -1, SQLITE_STATIC);
         sqlite3_bind_int(node_stmt, 3, g[*vi].year);
-        sqlite3_bind_int(node_stmt, 4, g[*vi].centrality);
+        sqlite3_bind_int(node_stmt, 4, g[*vi].citation_count);
         sqlite3_bind_text(node_stmt, 5, g[*vi].url.c_str(), -1, SQLITE_STATIC);
         
         auto pageRankIt = pageRanks.find(to_string(*vi));
@@ -499,7 +507,7 @@ void export_graph_to_csv(const Graph& g, const std::unordered_map<string, double
         string id = g[*vi].id;
         string label = g[*vi].name;
         int year = g[*vi].year;
-        int citationCount = g[*vi].centrality;
+        int citationCount = g[*vi].citation_count;
         string url = g[*vi].url;
         double pageRankValue = 0.0;
         auto pageRankIt = pageRanks.find(to_string(*vi));
@@ -542,7 +550,7 @@ int main() {
     parse_jsonl_file(jsonl_filename);
 
     cout << "JSON lines processed: " << json_lines_processed << ", JSON lines skipped: " << json_lines_skipped << endl;
-    cout << "Citing nodes created (not present in initial graph): " << citing_nodes_created << endl;
+    cout << "Placeholder nodes created (papers missing from the CSV set): " << unknown_paper_nodes_created << endl;
 
     // Save the graph to a file with custom property writer
     ofstream dotfile("data/citation_network.dot");
