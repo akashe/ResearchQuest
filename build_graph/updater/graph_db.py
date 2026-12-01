@@ -70,12 +70,24 @@ def existing_ids(run_query, ids):
     return {r["id"] for r in rows}
 
 
-def passes_prune(year, citation_count, current_year=None):
-    """build_graph/prune_data.py's keep_paper() + prune_year, for one paper."""
+def passes_prune(year, citation_count, current_year=None, backfill=False):
+    """build_graph/prune_data.py's keep_paper() + prune_year, for one paper.
+
+    backfill=True treats the paper as age<=1 (keep unconditionally) as long
+    as it has a valid year >= PRUNE_MIN_YEAR. Age is normally computed against
+    today, which is correct for a paper discovered this week — but wrong for
+    a paper from a stale window being caught up on much later: by the time we
+    get to it, it may already have aged past the "keep everything" bracket
+    and need citations it hasn't had time to earn yet, even though it would
+    have been kept immediately had the updater been running back then. Use
+    this for a one-time backfill of a period the graph missed; leave it off
+    for the normal weekly run, where "age" and "just discovered" coincide."""
     if year is None:
         return False
     if year < config.PRUNE_MIN_YEAR:
         return False
+    if backfill:
+        return True
     current_year = current_year or date.today().year
     age = current_year - year
     c = citation_count or 0

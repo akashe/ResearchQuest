@@ -101,7 +101,7 @@ class FakeS2Session:
     def __init__(self, payload, fail_first=2):
         self.payload, self.fail_first, self.calls = payload, fail_first, 0
 
-    def post(self, url, params, json, headers, timeout):
+    def request(self, method, url, params=None, json=None, headers=None, timeout=None):
         self.calls += 1
         if self.calls <= self.fail_first:
             return FakeResp(status=429)
@@ -119,6 +119,44 @@ def test_s2_batch_retries_429_and_maps_ids():
     assert len(papers["2302.09019"]["references"]) == 339
 
 
+class FakeTruncatingSession:
+    """One paper's batch response under-reports references vs its own
+    referenceCount (what the live batch endpoint does for high-reference
+    papers); serves the rest via the paginated single-paper endpoint."""
+    def __init__(self):
+        self.requests = []
+
+    def request(self, method, url, params=None, json=None, headers=None, timeout=None):
+        self.requests.append((method, url, params, json))
+        if url.endswith("/paper/batch"):
+            return FakeResp(payload=[{"paperId": "big1", "year": 2020, "citationCount": 1,
+                                       "referenceCount": 2250,
+                                       "references": [{"paperId": f"r{i}"} for i in range(1000)]}])
+        assert url.endswith("/paper/big1/references")
+        offset = params["offset"]
+        if offset == 1000:
+            return FakeResp(payload={"data": [{"paperId": f"r{i}"} for i in range(1000, 1800)], "next": 1800})
+        if offset == 1800:
+            return FakeResp(payload={"data": [{"paperId": f"r{i}"} for i in range(1800, 2250)]})
+        raise AssertionError(f"unexpected offset {offset}")
+
+
+def test_s2_pages_references_past_the_batch_endpoints_cap():
+    client = S2Client(session=FakeTruncatingSession(), sleep=lambda s: None, min_interval=0)
+    papers = client.papers_by_arxiv_id(["2611.00001"], batch_size=10)
+    refs = papers["2611.00001"]["references"]
+    assert len(refs) == 2250 and refs[0]["paperId"] == "r0" and refs[-1]["paperId"] == "r2249"
+    assert [r[1].rsplit("/", 1)[-1] for r in client.session.requests] == ["batch", "references", "references"]
+
+
+def test_s2_no_pagination_when_batch_already_returned_everything():
+    fx = json.loads((FIXTURES / "s2_batch.json").read_text())
+    session = FakeS2Session(fx, fail_first=0)
+    client = S2Client(session=session, sleep=lambda s: None, min_interval=0)
+    client.papers_by_arxiv_id(fx["ids"], batch_size=len(fx["ids"]))
+    assert session.calls == 1  # no referenceCount in this fixture -> no follow-up GETs
+
+
 # ---------- row building / pruning ----------
 
 def test_passes_prune_matches_prune_data():
@@ -129,6 +167,17 @@ def test_passes_prune_matches_prune_data():
     assert not graph_db.passes_prune(2022, 50, y) and graph_db.passes_prune(2022, 51, y)
     assert not graph_db.passes_prune(2019, 100, y) and graph_db.passes_prune(2019, 101, y)
     assert not graph_db.passes_prune(2017, 10_000, y) and not graph_db.passes_prune(None, 5, y)
+
+
+def test_passes_prune_backfill_skips_age_based_thresholds():
+    # A paper from 2019 with 0 citations: today's age-based rule would prune
+    # it (age 7, needs >100), but a 2019 paper being caught up on today would
+    # have been kept unconditionally had the updater been running back then.
+    assert not graph_db.passes_prune(2019, 0, 2026, backfill=False)
+    assert graph_db.passes_prune(2019, 0, 2026, backfill=True)
+    # The year floor and missing-year rejection still apply regardless.
+    assert not graph_db.passes_prune(2017, 10_000, 2026, backfill=True)
+    assert not graph_db.passes_prune(None, 0, 2026, backfill=True)
 
 
 def test_build_rows_queue_and_prune():
@@ -152,6 +201,11 @@ def test_build_rows_queue_and_prune():
     assert stats["pruned"] == 1 and stats["no_refs_yet"] == 1
     assert "2611.00002" not in pending and stats["dropped_from_queue"] == 1  # hit max attempts
     assert pending["2611.00003"]["reason"] == "no_refs_yet"
+
+    # Same candidates, backfill=True: the low-cited 2021 paper (age 5, needs
+    # >100 citations normally) is kept instead of pruned.
+    rows_bf, _, stats_bf = update_graph.build_rows(cands, s2, set(), dict(pending), 2026, backfill=True)
+    assert [r["id"] for r in rows_bf] == ["p1", "p3", "p4"] and stats_bf["pruned"] == 0
 
 
 # ---------- PageRank ----------
@@ -187,7 +241,7 @@ def test_pagerank_matches_power_iteration_reference():
 
 def test_s2_outage_leaves_papers_queued_without_spending_attempts():
     class Down:
-        def post(self, *a, **k):
+        def request(self, *a, **k):
             return FakeResp(status=503)
     client = S2Client(session=Down(), sleep=lambda s: None, min_interval=0, max_attempts=3)
     assert client.papers_by_arxiv_id(["2611.00001", "2611.00002"]) == {}

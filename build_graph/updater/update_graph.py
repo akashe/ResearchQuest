@@ -60,7 +60,7 @@ def harvest_candidates(since, until, include_revisions=False, harvest_fn=arxiv_o
     return out, stats
 
 
-def build_rows(candidates, s2_papers, in_graph, pending, current_year=None, unresolved=frozenset()):
+def build_rows(candidates, s2_papers, in_graph, pending, current_year=None, unresolved=frozenset(), backfill=False):
     """Turn S2 results into node rows + edge pairs and update the pending queue.
     Pure function (no I/O) so it can be unit-tested."""
     node_rows, edges = [], []
@@ -94,7 +94,7 @@ def build_rows(candidates, s2_papers, in_graph, pending, current_year=None, unre
         ym = arxiv_oai.id_month(aid)
         year = paper.get("year") or (ym[0] if ym else None)
         citations = paper.get("citationCount") or 0
-        if pid not in in_graph and not graph_db.passes_prune(year, citations, current_year):
+        if pid not in in_graph and not graph_db.passes_prune(year, citations, current_year, backfill):
             stats["pruned"] += 1
             pending.pop(aid, None)
             continue
@@ -186,7 +186,7 @@ def run(args, driver=None, harvest_fn=arxiv_oai.harvest, s2_client=None, today=N
         in_graph = graph_db.existing_ids(run_query, [p["paperId"] for p in s2_papers.values()])
         pending = dict(state["pending"])
         node_rows, edges, row_stats = build_rows(candidates, s2_papers, in_graph, pending, today.year,
-                                                 getattr(s2, "failed_ids", frozenset()))
+                                                 getattr(s2, "failed_ids", frozenset()), args.backfill)
         stats.update(row_stats)
         stats["new_papers"] = sum(1 for r in node_rows if r["id"] not in in_graph)
         stats["updated_papers"] = len(node_rows) - stats["new_papers"]
@@ -237,6 +237,10 @@ def parse_args(argv=None):
     p.add_argument("--dry-run", action="store_true", help="Harvest + resolve, report, write nothing")
     p.add_argument("--include-revisions", action="store_true",
                    help="Also consider older papers that got a new version in the window (more S2 calls)")
+    p.add_argument("--backfill", action="store_true",
+                   help="Keep every new paper with a valid year (skip the citation-count thresholds that only "
+                        "make sense for a paper being evaluated at its own age, not years late). Use for a "
+                        "one-time catch-up on a stale window; leave off for the normal weekly run.")
     p.add_argument("--max-papers", type=int, help="Cap the number of candidates (testing)")
     p.add_argument("--skip-pagerank", action="store_true")
     p.add_argument("--skip-topics", action="store_true")
